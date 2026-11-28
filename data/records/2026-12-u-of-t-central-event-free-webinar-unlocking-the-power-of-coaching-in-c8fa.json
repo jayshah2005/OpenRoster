@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": true,
+  "cost": {
+    "kind": "free",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": null,
+  "first_seen": "2026-11-28T20:02:19.832905Z",
+  "geo": null,
+  "history": [],
+  "id": "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa",
+  "last_seen": "2026-11-28T20:02:19.832905Z",
+  "last_verified": "2026-11-28T20:02:19.832905Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "html"
+  ],
+  "organizer": "U of T central events aggregator",
+  "registration": {
+    "route": "public_link",
+    "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "html",
+      "fetched_at": "2026-11-28T20:02:19.832905Z",
+      "source_id": "uoft-central-events",
+      "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health"
+    }
+  ],
+  "start": "2026-12-01T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Free online event by U of T central events aggregator.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Free Webinar: Unlocking the Power of Coaching in",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

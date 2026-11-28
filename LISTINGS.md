@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-178 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+176 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -10,10 +10,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 1 | [Fall Engineering Outreach Programs](https://openroster-seven.vercel.app/o/2026-11-u-of-t-central-event-fall-engineering-outreach-programs-9ef4/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 27 | [K-DUB Hacks](https://openroster-seven.vercel.app/o/2026-11-waterloo-tech-adjace-k-dub-hacks-317f/) | Waterloo Tech (+adjacent) Events (Luma iCal) | Hackathon | Waterloo, ON | attend |
-| Not listed | Nov 27 | [Women in Computer Science Workshop](https://openroster-seven.vercel.app/o/2026-11-wilfrid-laurier-univ-women-in-computer-science-workshop-9711/) | Wilfrid Laurier University events calendar (iCal) | Workshop | Milton, ON | attend |
-| Not listed | Nov 27 | [Careers in Bio: Beyond the Lab](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-tremaine-visiting-speaker-series-physics-colloqui-78a5/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
-| Not listed | Nov 27 | [Forge Workshop 1 \| AI Ignite at York](https://openroster-seven.vercel.app/o/2026-11-yu-connect-campusgro-forge-workshop-1-ai-ignite-at-york-1023/) | YU Connect (CampusGroups) all public club events iCal | Workshop | TBA | attend |
-| Not listed | Nov 28 | [HerHacks Hackathon](https://openroster-seven.vercel.app/o/2026-11-bmo-herhacks-hackathon-597b/) | BMO | Hackathon | TBA | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
 | Not listed | Nov 28 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-11-careerin-tech-societ-vancouver-tech-community-coffee-meetup-c048/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Nov 29 | [Annual HER Case Competition: Public and Global Health in Action](https://openroster-seven.vercel.app/o/2026-11-career-education-annual-her-case-competition-public-and-global-heal-b4e2/) | Career Education | Case competition | Online | attend |
@@ -23,6 +19,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 30 | [Using Generative AI in Your Work: From Guidelines to Practice](https://openroster-seven.vercel.app/o/2026-11-carleton-university-using-generative-ai-in-your-work-from-guidelines-t-871e/) | Carleton University central events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Nov 30 | [Indigenous Student Career Skills Series: Resume Writing](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-indigenous-student-career-skills-series-resume-wr-c935/) | University of Guelph GryphLife (CampusGroups) public iCal | Workshop | Guelph, ON | attend |
 | Not listed | Dec 1 | [ChemE Master of Engineering (MEng) Online Application Support Drop-In](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-f85d/) | U of T central events aggregator | Other | Online | attend |
+| Not listed | Dec 1 | [Free Webinar: Unlocking the Power of Coaching in](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa/) | U of T central events aggregator | Other | Online | attend |
 | Not listed | Dec 1 | [Master’s Thesis Presentation • Software Engineering • Functional and Secure Code Generation](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-software-engineering-a7c7/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 1 | [Windsor Regional Hospital Career Fair](https://openroster-seven.vercel.app/o/2026-12-career-education-windsor-regional-hospital-career-fair-f760/) | Career Education | Career fair | Windsor, ON | attend |
 | Not listed | Dec 1 | [Microsoft Outlook: Master Your Inbox](https://openroster-seven.vercel.app/o/2026-12-western-university-e-microsoft-outlook-master-your-inbox-71aa/) | Western University events calendar (iCal) | Other | London, ON | attend |
@@ -81,6 +78,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 9 | [CivicTechWR Hacknight](https://openroster-seven.vercel.app/o/2026-12-waterloo-tech-adjace-civictechwr-hacknight-c9cd/) | Waterloo Tech (+adjacent) Events (Luma iCal) | Hackathon | TBA | attend |
 | Not listed | Dec 9 | [Science Café – Progress in the Cognitive Neurobiology of the Human Imagination: From Australopithecus to AI](https://openroster-seven.vercel.app/o/2026-12-carleton-university-science-caf-progress-in-the-cognitive-neurobiology-5870/) | Carleton University central events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Dec 10 | [AI In Action: Practical Skills for Your Daily Work](https://openroster-seven.vercel.app/o/2026-12-western-university-e-ai-in-action-practical-skills-for-your-daily-work-a43c/) | Western University events calendar (iCal) | Other | London, ON | attend |
+| Not listed | Dec 10 | [Guelph Engineering Leadership Holiday Get together](https://openroster-seven.vercel.app/o/2026-12-university-of-guelph-guelph-engineering-leadership-holiday-get-togethe-350a/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Dec 10 | [Landing an Interview](https://openroster-seven.vercel.app/o/2026-12-women-in-business-an-landing-an-interview-ea1b/) | Women in Business and Technology (TRC) | Workshop | Oakville, ON | attend |
 | Not listed | Dec 10 | [Vancouver Tech Community: Connect](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-vancouver-tech-community-connect-7fad/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Dec 12 | [Hack Peel](https://openroster-seven.vercel.app/o/2026-12-hack-peel-26d6/) | Hack Peel | Hackathon | Mississauga, ON | attend |

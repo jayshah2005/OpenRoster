@@ -144,7 +144,7 @@
     }
   ],
   "start": "2026-11-27T18:00:00-05:00",
-  "status": "cancelled",
+  "status": "past",
   "summary": "Workshop by Google Developer Group (All Campuses) in Oakville.",
   "tags": [],
   "timezone": "America/Toronto",
