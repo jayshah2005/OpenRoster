@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-174 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+176 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -65,6 +65,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 8 | [AI Fundamentals: Concepts and Guiding Principles](https://openroster-seven.vercel.app/o/2026-12-western-university-e-ai-fundamentals-concepts-and-guiding-principles-0d6f/) | Western University events calendar (iCal) | Other | London, ON | attend |
 | Not listed | Dec 8 | [PhD Seminar • Artificial Intelligence \| Machine Learning • Contracts for Agentic Delegation](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-40c4/) | Cheriton School of Computer Science events (iCal) | Tech talk | Online | attend |
 | Not listed | Dec 8 | [University of Waterloo Engineering and Mathematics Alumni Mixer \| Mountain View](https://openroster-seven.vercel.app/o/2026-12-waterloo-engineering-university-of-waterloo-engineering-and-mathematic-2507/) | Waterloo Engineering events (iCal) | Networking | Waterloo, ON | attend |
+| Not listed | Dec 9 | [Computer Science Project Showcase](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-computer-science-project-showcase-b94e/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Dec 9 | [2026 Fall First-Year Engineering Exam Jam](https://openroster-seven.vercel.app/o/2026-12-first-year-office-2026-fall-first-year-engineering-exam-jam-2562/) | First Year Office | Other | Toronto, ON | attend |
 | Not listed | Dec 9 | [Data Analytics and Data Science Programs Info Session](https://openroster-seven.vercel.app/o/2026-12-mcmaster-university-data-analytics-and-data-science-programs-info-sess-5ba3/) | McMaster University central events (news.mcmaster.ca, Events Manager) | Info session | TBA | attend |
 | Not listed | Dec 9 | [Don Tapscott \| Rebuilding Canada for the New Technology Order](https://openroster-seven.vercel.app/o/2026-12-queen-s-university-e-don-tapscott-rebuilding-canada-for-the-new-techno-8075/) | Queen's University events calendar (RSS) | Tech talk | Kingston, ON | attend |
@@ -172,6 +173,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 25 | [Chemical Structures as Search Terms? Searching Chemical Databases for Visual Learners](https://openroster-seven.vercel.app/o/2027-02-brock-library-chemical-structures-as-search-terms-searching-chem-8c47/) | Brock Library | Workshop | St. Catharines, ON | attend |
 | Not listed | Feb 27 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-6a27/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Mar 8 | [Using Generative AI in Your Work: From Guidelines to Practice](https://openroster-seven.vercel.app/o/2027-03-carleton-university-using-generative-ai-in-your-work-from-guidelines-t-1a86/) | Carleton University central events (WordPress REST) | Other | Ottawa, ON | attend |
+| Not listed | Mar 9 | [Brock Innovation Showcase 2027](https://openroster-seven.vercel.app/o/2027-03-brock-linc-brock-innovation-showcase-2027-9f32/) | Brock LINC | Tech talk | St. Catharines, ON | attend |
 | Not listed | Mar 10 | [Mature Student Webinar: Supports for Mature Durham College Students](https://openroster-seven.vercel.app/o/2027-03-durham-college-event-mature-student-webinar-supports-for-mature-durham-e63a/) | Durham College events calendar | Info session | Online | attend |
 | Not listed | Mar 13 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-03-careerin-tech-societ-richmond-tech-community-coffee-meetup-5340/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Mar 24 | [Mature Student Webinar: Overcoming Common Challenges](https://openroster-seven.vercel.app/o/2027-03-durham-college-event-mature-student-webinar-overcoming-common-challeng-4be8/) | Durham College events calendar | Workshop | Online | attend |

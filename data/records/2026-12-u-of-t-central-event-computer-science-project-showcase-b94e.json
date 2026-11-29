@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-u-of-t-central-event-computer-science-project-showcase-b94e",
-  "last_seen": "2026-11-28T07:49:05.046859Z",
-  "last_verified": "2026-11-28T07:49:05.046859Z",
+  "last_seen": "2026-11-29T20:31:48.005730Z",
+  "last_verified": "2026-11-29T20:31:48.005730Z",
   "location": {
     "city": null,
     "country": null,
@@ -31,17 +31,7 @@
     "route": "public_link",
     "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase"
   },
-  "review": {
-    "evidence": [
-      {
-        "text": "missing from the last 2 successful fetches",
-        "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase"
-      }
-    ],
-    "reasons": [
-      "no longer listed by its source (possibly cancelled or moved)"
-    ]
-  },
+  "review": null,
   "roles": [
     {
       "closes": null,
@@ -59,13 +49,13 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-11-28T07:49:05.046859Z",
+      "fetched_at": "2026-11-29T20:31:48.005730Z",
       "source_id": "uoft-central-events",
       "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase"
     }
   ],
   "start": "2026-12-09T00:00:00-05:00",
-  "status": "needs_review",
+  "status": "scheduled",
   "summary": "Event by U of T central events aggregator.",
   "tags": [],
   "timezone": "America/Toronto",
