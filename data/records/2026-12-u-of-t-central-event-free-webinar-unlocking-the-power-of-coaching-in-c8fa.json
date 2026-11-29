@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa",
-  "last_seen": "2026-11-28T20:02:19.832905Z",
-  "last_verified": "2026-11-28T20:02:19.832905Z",
+  "last_seen": "2026-11-29T07:28:04.331123Z",
+  "last_verified": "2026-11-29T07:28:04.331123Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-11-28T20:02:19.832905Z",
+      "fetched_at": "2026-11-29T07:28:04.331123Z",
       "source_id": "uoft-central-events",
       "url": "https://temertymedicine.utoronto.ca/event/free-webinar-unlocking-power-coaching-health"
     }

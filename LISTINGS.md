@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-176 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+174 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 27 | [K-DUB Hacks](https://openroster-seven.vercel.app/o/2026-11-waterloo-tech-adjace-k-dub-hacks-317f/) | Waterloo Tech (+adjacent) Events (Luma iCal) | Hackathon | Waterloo, ON | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
-| Not listed | Nov 28 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-11-careerin-tech-societ-vancouver-tech-community-coffee-meetup-c048/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Nov 29 | [Annual HER Case Competition: Public and Global Health in Action](https://openroster-seven.vercel.app/o/2026-11-career-education-annual-her-case-competition-public-and-global-heal-b4e2/) | Career Education | Case competition | Online | attend |
 | Not listed | Nov 30 | [Lecture \| Canada-European Cooperation for a Better World: Opportunities and Obstacles](https://openroster-seven.vercel.app/o/2026-11-u-of-t-central-event-lecture-canada-european-cooperation-for-a-better-8579/) | U of T central events aggregator | Tech talk | TBA | attend |
 | Not listed | Nov 30 | [Student Exchange Program \| Info Session Focus on UXD](https://openroster-seven.vercel.app/o/2026-11-wilfrid-laurier-univ-student-exchange-program-info-session-focus-on-ux-ec15/) | Wilfrid Laurier University events calendar (iCal) | Info session | TBA | attend |
@@ -66,7 +65,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 8 | [AI Fundamentals: Concepts and Guiding Principles](https://openroster-seven.vercel.app/o/2026-12-western-university-e-ai-fundamentals-concepts-and-guiding-principles-0d6f/) | Western University events calendar (iCal) | Other | London, ON | attend |
 | Not listed | Dec 8 | [PhD Seminar • Artificial Intelligence \| Machine Learning • Contracts for Agentic Delegation](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-40c4/) | Cheriton School of Computer Science events (iCal) | Tech talk | Online | attend |
 | Not listed | Dec 8 | [University of Waterloo Engineering and Mathematics Alumni Mixer \| Mountain View](https://openroster-seven.vercel.app/o/2026-12-waterloo-engineering-university-of-waterloo-engineering-and-mathematic-2507/) | Waterloo Engineering events (iCal) | Networking | Waterloo, ON | attend |
-| Not listed | Dec 9 | [Computer Science Project Showcase](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-computer-science-project-showcase-b94e/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Dec 9 | [2026 Fall First-Year Engineering Exam Jam](https://openroster-seven.vercel.app/o/2026-12-first-year-office-2026-fall-first-year-engineering-exam-jam-2562/) | First Year Office | Other | Toronto, ON | attend |
 | Not listed | Dec 9 | [Data Analytics and Data Science Programs Info Session](https://openroster-seven.vercel.app/o/2026-12-mcmaster-university-data-analytics-and-data-science-programs-info-sess-5ba3/) | McMaster University central events (news.mcmaster.ca, Events Manager) | Info session | TBA | attend |
 | Not listed | Dec 9 | [Don Tapscott \| Rebuilding Canada for the New Technology Order](https://openroster-seven.vercel.app/o/2026-12-queen-s-university-e-don-tapscott-rebuilding-canada-for-the-new-techno-8075/) | Queen's University events calendar (RSS) | Tech talk | Kingston, ON | attend |
