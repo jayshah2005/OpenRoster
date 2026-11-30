@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T18:17:42.427179+00:00",
+  "checked": "2026-11-30T22:53:55.166129+00:00",
   "dated_items_in_html": 0,
   "feeds": [],
   "http_status": 200,
@@ -7,15 +7,15 @@
   "known_verdict": null,
   "login_wall": false,
   "platform": "html_no_dates",
-  "reasons": [
-    "no terms-of-use link found on the page"
-  ],
+  "reasons": [],
   "robots": "allowed",
-  "sitemaps": [],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "sitemaps": [
+    "https://www.studentassociation.ca/sitemap_index.xml"
+  ],
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://www.studentassociation.ca/legal/",
   "url": "https://studentassociation.ca/events",
   "verdict": "allowed"
 }

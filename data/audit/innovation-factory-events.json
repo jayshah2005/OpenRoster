@@ -1,23 +1,21 @@
 {
-  "checked": "2026-11-29T18:17:47.801855+00:00",
-  "dated_items_in_html": 0,
+  "checked": "2026-11-30T22:54:00.957199+00:00",
+  "dated_items_in_html": 16,
   "feeds": [],
   "http_status": 200,
-  "jsonld_events": 0,
+  "jsonld_events": 12,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html_no_dates",
-  "reasons": [
-    "no terms-of-use link found on the page"
-  ],
+  "platform": "jsonld",
+  "reasons": [],
   "robots": "allowed",
   "sitemaps": [
     "https://innovationfactory.ca/sitemap_index.xml"
   ],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://innovationfactory.ca/events/legal-ip-mentorship-office-hours-with-robinson-banwatt-law/",
   "url": "https://www.innovationfactory.ca/events/",
   "verdict": "allowed"
 }

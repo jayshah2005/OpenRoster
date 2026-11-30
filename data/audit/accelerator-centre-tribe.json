@@ -1,17 +1,19 @@
 {
-  "checked": "2026-11-29T18:17:52.018685+00:00",
-  "dated_items_in_html": 0,
+  "checked": "2026-11-30T22:54:06.910665+00:00",
+  "dated_items_in_html": 2,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html_no_dates",
+  "platform": "html",
   "reasons": [
     "no terms-of-use link found on the page"
   ],
   "robots": "allowed",
-  "sitemaps": [],
+  "sitemaps": [
+    "https://www.acceleratorcentre.com/sitemap.xml"
+  ],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],

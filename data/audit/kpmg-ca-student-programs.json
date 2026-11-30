@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-24T05:35:16.882712+00:00",
+  "checked": "2026-11-30T22:53:41.775290+00:00",
   "dated_items_in_html": 0,
   "feeds": [],
   "http_status": 200,
@@ -12,7 +12,8 @@
   ],
   "robots": "allowed",
   "sitemaps": [
-    "https://kpmg.com/sitemap-index.xml"
+    "https://kpmg.com/sitemap-index.xml",
+    "https://kpmg.com/okf/sitemap.xml"
   ],
   "terms_forbid_automated": false,
   "terms_forbid_republish": true,
