@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-02-career-education-bmo-meet-our-team-ab7a",
-  "last_seen": "2026-11-29T07:28:04.331123Z",
-  "last_verified": "2026-11-29T07:28:04.331123Z",
+  "last_seen": "2026-11-30T08:22:54.171835Z",
+  "last_verified": "2026-11-30T08:22:54.171835Z",
   "location": {
     "city": "St. Catharines",
     "country": "CA",
@@ -134,7 +134,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-11-29T07:28:04.331123Z",
+      "fetched_at": "2026-11-30T08:22:54.171835Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/338585"
     }

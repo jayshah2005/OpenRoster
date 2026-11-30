@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-carleton-career-serv-design-build-career-expo-e8a7",
-  "last_seen": "2026-11-27T21:18:08.141019Z",
-  "last_verified": "2026-11-27T21:18:08.141019Z",
+  "last_seen": "2026-11-30T08:22:54.171835Z",
+  "last_verified": "2026-11-30T08:22:54.171835Z",
   "location": {
     "city": "Ottawa",
     "country": "CA",
@@ -70,7 +70,7 @@
   "sources": [
     {
       "adapter": "api",
-      "fetched_at": "2026-11-27T21:18:08.141019Z",
+      "fetched_at": "2026-11-30T08:22:54.171835Z",
       "source_id": "carleton-career-events-api",
       "url": "https://carleton.ca/career/event/design-build-career-expo-2/"
     }
