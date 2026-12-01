@@ -1,0 +1,195 @@
+{
+  "ai_suggested": [],
+  "all_day": true,
+  "cost": {
+    "kind": "free",
+    "note": null
+  },
+  "eligibility": [
+    "high_school"
+  ],
+  "end": null,
+  "first_seen": "2026-12-01T02:03:36.834526Z",
+  "geo": {
+    "lat": 43.70643,
+    "lon": -79.39864,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-01-utra-hacks-ebde",
+  "last_seen": "2026-12-01T02:03:36.834526Z",
+  "last_verified": "2026-12-01T02:03:36.834526Z",
+  "location": {
+    "city": "Toronto",
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": null
+  },
+  "mode": "in_person",
+  "near_schools": [
+    {
+      "km": 3.5,
+      "school_id": "georgebrown"
+    },
+    {
+      "km": 4.8,
+      "school_id": "uoft"
+    },
+    {
+      "km": 5.6,
+      "school_id": "tmu"
+    },
+    {
+      "km": 5.9,
+      "school_id": "centennial"
+    },
+    {
+      "km": 5.9,
+      "school_id": "ocadu"
+    },
+    {
+      "km": 10.7,
+      "school_id": "seneca"
+    },
+    {
+      "km": 11.2,
+      "school_id": "yorku"
+    },
+    {
+      "km": 15.5,
+      "school_id": "humber"
+    },
+    {
+      "km": 23.8,
+      "school_id": "sheridan"
+    },
+    {
+      "km": 29.1,
+      "school_id": "algoma"
+    },
+    {
+      "km": 41.6,
+      "school_id": "durham"
+    },
+    {
+      "km": 47.7,
+      "school_id": "ontariotechu"
+    },
+    {
+      "km": 48.2,
+      "school_id": "trent"
+    },
+    {
+      "km": 61.2,
+      "school_id": "mohawk"
+    },
+    {
+      "km": 62.4,
+      "school_id": "brock"
+    },
+    {
+      "km": 64.9,
+      "school_id": "mcmaster"
+    },
+    {
+      "km": 66.8,
+      "school_id": "niagara-college"
+    },
+    {
+      "km": 69.3,
+      "school_id": "uoguelph"
+    },
+    {
+      "km": 81.3,
+      "school_id": "georgian"
+    },
+    {
+      "km": 83.2,
+      "school_id": "conestoga"
+    },
+    {
+      "km": 90.3,
+      "school_id": "fleming"
+    },
+    {
+      "km": 94.1,
+      "school_id": "laurier"
+    },
+    {
+      "km": 95.9,
+      "school_id": "uwaterloo"
+    },
+    {
+      "km": 99.3,
+      "school_id": "lakehead"
+    }
+  ],
+  "obtained_via": [
+    "hackathon_site"
+  ],
+  "organizer": "UTRA Hacks",
+  "registration": {
+    "route": "public_link",
+    "url": "https://hackathon.utra.ca/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "open",
+      "url": "https://hackathon.utra.ca/"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Judge application ↗",
+      "opens": null,
+      "role": "judge",
+      "status": "unknown",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfXaFfcCvj-YR2JgdNku9bGIG1TL01CXht9L0N1SRKaEgQxWw/viewform?usp=dialog"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Mentor application ↗",
+      "opens": null,
+      "role": "mentor",
+      "status": "unknown",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeE84AzTD3RMOjynaV3dt9MP0-l2K5rYtzW8b0hZ1fPC0vf1w/viewform?usp=sharing&ouid=118021343831741824822"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Volunteer application ↗",
+      "opens": null,
+      "role": "volunteer",
+      "status": "unknown",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpnw_IOMEJNAAnmU-qM4FoOUBXOgYzHCOos28fsZaYrhBsuw/viewform?usp=dialog"
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "hackathon_site",
+      "fetched_at": "2026-12-01T02:03:36.834526Z",
+      "source_id": "hackathon:utra-hacks",
+      "url": "https://hackathon.utra.ca/"
+    }
+  ],
+  "start": "2027-01-30T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Free hackathon by UTRA Hacks in Toronto for high-school students. Beginners welcome. Also looking for judges, mentors and volunteers.",
+  "tags": [
+    "beginner_friendly"
+  ],
+  "timezone": "America/Toronto",
+  "title": "UTRA Hacks",
+  "travel_support": {
+    "note": null,
+    "stated": true
+  },
+  "type": "hackathon"
+}

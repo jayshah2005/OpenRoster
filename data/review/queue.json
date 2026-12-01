@@ -1,5 +1,7 @@
 {
-  "flagged_missing": [],
+  "flagged_missing": [
+    "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa"
+  ],
   "items": [
     {
       "evidence": " Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. BearHacks 2026 Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. Sheridan College",
@@ -265,17 +267,6 @@
       "url": "https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/"
     },
     {
-      "evidence": "Skip to main content Jump to Jump to Admissions About Waterloo Faculties & Academics Offices & Services Support Waterloo Open Search Location Search for Search Location On all sites On this site Women in Computer Science Menu Women in Computer Science Home About About Contacts WiCS Feedback Form His",
-      "key": "hackathon:technovation-waterloo-mini-hackathon-wics|hackathon:technovation-waterloo-mini-hackathon-wics",
-      "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
-      ],
-      "source_id": "hackathon:technovation-waterloo-mini-hackathon-wics",
-      "title": "Technovation Waterloo Mini-Hackathon (WiCS)",
-      "url": "https://uwaterloo.ca/women-in-computer-science/events"
-    },
-    {
       "evidence": "About Sponsors FAQ Team Contact Application Portal Click Here To Start August 1st - 3rd, 2025 Toronto Metropolitan University August 1st 2025 - August 3rd 2025 Hosted at Toronto Metropolitan University ABOUT TERRAHACKS Formed from the passion of making tech opportunities open to all, TerraHacks was ",
       "key": "hackathon:terrahacks|hackathon:terrahacks",
       "reasons": [
@@ -309,17 +300,6 @@
       "url": "https://uottahack.ca"
     },
     {
-      "evidence": "About Schedule FAQ Sponsors January 31 - February 1, 2026 • In-person event Login to Hacker Portal Interested in becoming a sponsor? Mentor Interest Form Volunteer Interest Form At UTRA, we aim to inspire creativity , enable collaboration , and foster skill development . Participants can connect fac",
-      "key": "hackathon:utra-hacks|hackathon:utra-hacks",
-      "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
-      ],
-      "source_id": "hackathon:utra-hacks",
-      "title": "UTRA Hacks",
-      "url": "https://hackathon.utra.ca/"
-    },
-    {
       "evidence": "Faculty/Staff Search First Name Last Name OR Department/Unit Search Search String Toggle navigation About Western Future Students Academics Campus Life Research Search Website QUICK LINKS: WebMail Directory Events Weather Updates OWL Brightspace Student Services Libraries Maps Parking Home 2026 Apri",
       "key": "hackathon:uworcs-western-university-research-in-computer-science-confe|hackathon:uworcs-western-university-research-in-computer-science-confe",
       "reasons": [
@@ -343,5 +323,8 @@
     }
   ],
   "possible_duplicates": [],
-  "role_calls": []
+  "role_calls": [
+    "2026-12-technovation-waterloo-mini-hackathon-wics-e90b",
+    "2027-01-utra-hacks-ebde"
+  ]
 }

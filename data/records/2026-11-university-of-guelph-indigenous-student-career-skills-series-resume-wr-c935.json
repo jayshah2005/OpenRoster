@@ -8,7 +8,7 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-11-30T19:30:00Z",
+  "end": "2026-12-04T18:00:00Z",
   "first_seen": "2026-10-24T16:53:41.410358Z",
   "geo": {
     "lat": 43.54594,
@@ -267,11 +267,17 @@
       "field": "start",
       "new": "2026-11-30T18:30:00+00:00",
       "old": "2026-11-30T18:00:00+00:00"
+    },
+    {
+      "at": "2026-12-01T02:03:36.834526Z",
+      "field": "start",
+      "new": "2026-11-30T18:00:00+00:00",
+      "old": "2026-11-30T18:30:00+00:00"
     }
   ],
   "id": "2026-11-university-of-guelph-indigenous-student-career-skills-series-resume-wr-c935",
-  "last_seen": "2026-11-30T08:22:54.171835Z",
-  "last_verified": "2026-11-30T08:22:54.171835Z",
+  "last_seen": "2026-12-01T02:03:36.834526Z",
+  "last_verified": "2026-12-01T02:03:36.834526Z",
   "location": {
     "city": "Guelph",
     "country": "CA",
@@ -359,7 +365,7 @@
   "organizer": "University of Guelph GryphLife (CampusGroups) public iCal",
   "registration": {
     "route": "public_link",
-    "url": "https://uoguelph.campusgroups.com/rsvp?id=375986"
+    "url": "https://uoguelph.campusgroups.com/rsvp?id=381094"
   },
   "review": null,
   "roles": [
@@ -385,23 +391,23 @@
     },
     {
       "adapter": "ics",
-      "fetched_at": "2026-11-30T08:22:54.171835Z",
+      "fetched_at": "2026-12-01T02:03:36.834526Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=381094"
     }
   ],
-  "start": "2026-11-30T18:30:00Z",
+  "start": "2026-11-30T18:00:00Z",
   "status": "moved",
-  "summary": "Workshop by University of Guelph GryphLife (CampusGroups) public iCal for Indigenous students.",
+  "summary": "Event by University of Guelph GryphLife (CampusGroups) public iCal in Guelph for women and non-binary students.",
   "tags": [
     "indigenous_students",
     "women_nonbinary"
   ],
   "timezone": "America/Toronto",
-  "title": "Indigenous Student Career Skills Series: Resume Writing",
+  "title": "December 6 Photo Mural: Remembering and Supporting Women in STEM",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "workshop"
+  "type": "other"
 }
