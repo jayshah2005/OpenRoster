@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-27T19:11:53.875298+00:00",
+  "checked": "2026-12-02T07:16:30.157440+00:00",
   "dated_items_in_html": 105,
   "feeds": [],
   "http_status": 200,
@@ -7,17 +7,15 @@
   "known_verdict": null,
   "login_wall": false,
   "platform": "html",
-  "reasons": [
-    "no terms-of-use link found on the page"
-  ],
+  "reasons": [],
   "robots": "allowed",
   "sitemaps": [
     "https://events.carleton.ca/sitemap_index.xml"
   ],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://events.carleton.ca/wp-json/wp/v2/\\\"https:\\/\\/forms.gle\\/wmHuKVoyjqjocd1q8\\\"",
   "url": "https://events.carleton.ca/wp-json/wp/v2/cu_event?per_page=100",
   "verdict": "allowed"
 }
