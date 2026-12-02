@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-nwhacks-9a63",
-  "last_seen": "2026-12-01T02:03:36.834526Z",
-  "last_verified": "2026-12-01T02:03:36.834526Z",
+  "last_seen": "2026-12-02T02:30:52.598887Z",
+  "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
     "city": "Vancouver",
     "country": "CA",
@@ -44,6 +44,22 @@
       "role": "participant",
       "status": "open",
       "url": "https://nwhacks.io"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Mentor",
+      "opens": null,
+      "role": "mentor",
+      "status": "unknown",
+      "url": "https://forms.gle/GvNS7zqGGsYcQ8Gv9"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Volunteer",
+      "opens": null,
+      "role": "volunteer",
+      "status": "unknown",
+      "url": "https://forms.gle/uSyW8aZnhpmneNK19"
     }
   ],
   "schools": [
@@ -53,16 +69,17 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-01T02:03:36.834526Z",
+      "fetched_at": "2026-12-02T02:30:52.598887Z",
       "source_id": "hackathon:nwhacks",
       "url": "https://nwhacks.io"
     }
   ],
   "start": "2027-01-16T00:00:00-05:00",
   "status": "scheduled",
-  "summary": "Hackathon by nwHacks in Vancouver for Indigenous students.",
+  "summary": "Hackathon by nwHacks in Vancouver for undergraduates. Beginners welcome. Also looking for mentors and volunteers.",
   "tags": [
-    "indigenous_students"
+    "indigenous_students",
+    "beginner_friendly"
   ],
   "timezone": "America/Toronto",
   "title": "nwHacks",

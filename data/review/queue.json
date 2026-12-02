@@ -1,6 +1,6 @@
 {
   "flagged_missing": [
-    "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa"
+    "2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-8925"
   ],
   "items": [
     {
@@ -190,7 +190,7 @@
       "url": "https://makeuoft.ca"
     },
     {
-      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Monday, November 30, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHIVE",
+      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Tuesday, December 1, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHIVE",
       "key": "hackathon:mother-of-all-game-jams|hackathon:mother-of-all-game-jams",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",
@@ -256,15 +256,25 @@
       "url": "https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/wiki/view/7685/annual-hackathons"
     },
     {
-      "evidence": "Skip to content Skip to main navigation Skip to search Welcome to Brock University Information for Future students Current students International Co-op Professional and Continuing Studies Community partners Alumni and donors Academics Faculties & Departments Graduate Studies and Postdocs Teaching & ",
-      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|hackathon:spooky-game-jam-centre-for-digital-humanities",
+      "evidence": "",
+      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/|nodate|spooky game jam (centre for digital humanities)",
       "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
+        "site could not be fetched: https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/: HTTP 403"
       ],
       "source_id": "hackathon:spooky-game-jam-centre-for-digital-humanities",
       "title": "Spooky Game Jam (Centre for Digital Humanities)",
       "url": "https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/"
+    },
+    {
+      "evidence": "Skip to main content Jump to Jump to Admissions About Waterloo Faculties & Academics Offices & Services Support Waterloo Open Search Location Search for Search Location On all sites On this site Women in Computer Science Menu Women in Computer Science Home About About Contacts WiCS Feedback Form His",
+      "key": "hackathon:technovation-waterloo-mini-hackathon-wics|hackathon:technovation-waterloo-mini-hackathon-wics",
+      "reasons": [
+        "no event date found with confidence (site may be JS-only or not updated)",
+        "no date could be parsed with confidence"
+      ],
+      "source_id": "hackathon:technovation-waterloo-mini-hackathon-wics",
+      "title": "Technovation Waterloo Mini-Hackathon (WiCS)",
+      "url": "https://uwaterloo.ca/women-in-computer-science/events"
     },
     {
       "evidence": "About Sponsors FAQ Team Contact Application Portal Click Here To Start August 1st - 3rd, 2025 Toronto Metropolitan University August 1st 2025 - August 3rd 2025 Hosted at Toronto Metropolitan University ABOUT TERRAHACKS Formed from the passion of making tech opportunities open to all, TerraHacks was ",
@@ -323,8 +333,5 @@
     }
   ],
   "possible_duplicates": [],
-  "role_calls": [
-    "2026-12-technovation-waterloo-mini-hackathon-wics-e90b",
-    "2027-01-utra-hacks-ebde"
-  ]
+  "role_calls": []
 }

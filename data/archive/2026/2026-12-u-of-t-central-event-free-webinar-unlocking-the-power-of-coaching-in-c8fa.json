@@ -65,7 +65,7 @@
     }
   ],
   "start": "2026-12-01T00:00:00-05:00",
-  "status": "needs_review",
+  "status": "past",
   "summary": "Free online event by U of T central events aggregator.",
   "tags": [],
   "timezone": "America/Toronto",

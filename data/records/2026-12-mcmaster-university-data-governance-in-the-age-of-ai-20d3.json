@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-mcmaster-university-data-governance-in-the-age-of-ai-20d3",
-  "last_seen": "2026-12-01T02:03:36.834526Z",
-  "last_verified": "2026-12-01T02:03:36.834526Z",
+  "last_seen": "2026-12-02T02:30:52.598887Z",
+  "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-01T02:03:36.834526Z",
+      "fetched_at": "2026-12-02T02:30:52.598887Z",
       "source_id": "mcmaster-news-events-ics",
       "url": "https://news.mcmaster.ca/events/2026-data-governance-in-the-age-of-ai/"
     }

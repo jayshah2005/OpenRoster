@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-11-30T12:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Info session by Wilfrid Laurier University events calendar (iCal).",
   "tags": [],
   "timezone": "America/New_York",

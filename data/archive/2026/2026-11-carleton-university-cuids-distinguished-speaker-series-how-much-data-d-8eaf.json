@@ -8,22 +8,22 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-11-30T15:00:00-05:00",
-  "first_seen": "2026-10-24T16:53:41.410358Z",
+  "end": "2026-11-30T14:00:00-05:00",
+  "first_seen": "2026-11-20T20:20:13.235614Z",
   "geo": {
     "lat": 45.41117,
     "lon": -75.69812,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-11-carleton-university-using-generative-ai-in-your-work-from-guidelines-t-871e",
+  "id": "2026-11-carleton-university-cuids-distinguished-speaker-series-how-much-data-d-8eaf",
   "last_seen": "2026-11-30T08:22:54.171835Z",
   "last_verified": "2026-11-30T08:22:54.171835Z",
   "location": {
     "city": "Ottawa",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "ML"
+    "venue_name": "HP"
   },
   "mode": "unknown",
   "near_schools": [
@@ -50,7 +50,7 @@
   "organizer": "Carleton University central events (WordPress REST)",
   "registration": {
     "route": "public_link",
-    "url": "https://carleton.ca/ssc/event/using-generative-ai-in-your-work-from-guidelines-to-practice/"
+    "url": "https://events.carleton.ca/event/cuids-distinguished-speaker-series-how-much-data-does-it-take-to-understand-a-human/"
   },
   "review": null,
   "roles": [
@@ -72,18 +72,18 @@
       "adapter": "api",
       "fetched_at": "2026-11-30T08:22:54.171835Z",
       "source_id": "carleton-events-api",
-      "url": "https://carleton.ca/ssc/event/using-generative-ai-in-your-work-from-guidelines-to-practice/"
+      "url": "https://events.carleton.ca/event/cuids-distinguished-speaker-series-how-much-data-does-it-take-to-understand-a-human/"
     }
   ],
   "start": "2026-11-30T13:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Event by Carleton University central events (WordPress REST) in Ottawa.",
+  "status": "past",
+  "summary": "Tech talk by Carleton University central events (WordPress REST) in Ottawa.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Using Generative AI in Your Work: From Guidelines to Practice",
+  "title": "CUIDS Distinguished Speaker Series : How Much Data Does It Take to Understand a Human?",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "other"
+  "type": "tech_talk"
 }
