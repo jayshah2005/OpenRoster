@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "free",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2026-12-04T14:00:00-05:00",
+  "first_seen": "2026-12-03T07:21:01.524602Z",
+  "geo": null,
+  "history": [],
+  "id": "2026-12-fanshawe-student-uni-club-event-fanshawe-hacks-2987",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "Canada Life Village Square"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Fanshawe Student Union events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.fsu.ca/eventInfo/clubs-ai-december4-2026"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "fsu-events-ics:2db2d370f49f",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "source_id": "fsu-events-ics",
+      "url": "https://www.fsu.ca/eventInfo/clubs-ai-december4-2026"
+    }
+  ],
+  "start": "2026-12-04T11:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Free hackathon by Fanshawe Student Union events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Club Event: Fanshawe Hacks",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "hackathon"
+}

@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-12-02T00:00:00Z",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Event by Waterloo Tech (+adjacent) Events (Luma iCal).",
   "tags": [],
   "timezone": "America/Toronto",

@@ -9,12 +9,12 @@
     "unknown"
   ],
   "end": null,
-  "first_seen": "2026-11-27T21:18:08.141019Z",
+  "first_seen": "2026-12-03T07:21:01.524602Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-u-of-t-central-event-u-of-t-startup-holiday-market-2026-f579",
-  "last_seen": "2026-12-02T02:30:52.598887Z",
-  "last_verified": "2026-12-02T02:30:52.598887Z",
+  "id": "2027-01-u-of-t-central-event-brn-academic-practice-lab-translating-your-resear-66a7",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
     "city": null,
     "country": null,
@@ -29,7 +29,7 @@
   "organizer": "U of T central events aggregator",
   "registration": {
     "route": "public_link",
-    "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/"
+    "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/"
   },
   "review": null,
   "roles": [
@@ -49,17 +49,17 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-12-02T02:30:52.598887Z",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
       "source_id": "uoft-central-events",
-      "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/"
+      "url": "https://brn.utoronto.ca/event/brn-academic-practice-lab-translating-your-research-skills-for-non-academic-careers/"
     }
   ],
-  "start": "2026-12-02T00:00:00-05:00",
+  "start": "2027-01-21T00:00:00-05:00",
   "status": "scheduled",
   "summary": "Event by U of T central events aggregator.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "U of T Startup Holiday Market 2026",
+  "title": "BRN Academic Practice Lab: Translating Your Research Skills for Non-Academic Careers",
   "travel_support": {
     "note": null,
     "stated": false

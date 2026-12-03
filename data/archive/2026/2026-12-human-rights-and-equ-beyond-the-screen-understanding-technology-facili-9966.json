@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-12-02T13:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Online workshop by Human Rights and Equity.",
   "tags": [],
   "timezone": "America/Toronto",

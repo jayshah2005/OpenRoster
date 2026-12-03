@@ -1,6 +1,6 @@
 {
   "ai_suggested": [],
-  "all_day": false,
+  "all_day": true,
   "cost": {
     "kind": "unknown",
     "note": null
@@ -8,11 +8,11 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-02T13:00:00-05:00",
-  "first_seen": "2026-11-20T20:20:13.235614Z",
+  "end": null,
+  "first_seen": "2026-11-01T06:05:26.098067Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-mcmaster-university-data-governance-in-the-age-of-ai-20d3",
+  "id": "2026-12-u-of-t-central-event-platform-extractivism-data-work-and-the-people-po-999e",
   "last_seen": "2026-12-02T02:30:52.598887Z",
   "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
@@ -24,12 +24,12 @@
   "mode": "unknown",
   "near_schools": [],
   "obtained_via": [
-    "ics"
+    "html"
   ],
-  "organizer": "McMaster University central events (news.mcmaster.ca, Events Manager)",
+  "organizer": "U of T central events aggregator",
   "registration": {
     "route": "public_link",
-    "url": "https://news.mcmaster.ca/events/2026-data-governance-in-the-age-of-ai/"
+    "url": "https://srinstitute.utoronto.ca/events-archive/platform-extractivism-posada"
   },
   "review": null,
   "roles": [
@@ -45,24 +45,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "mcmaster-news-events-ics:01b71e6c4c04",
+  "series_id": null,
   "sources": [
     {
-      "adapter": "ics",
+      "adapter": "html",
       "fetched_at": "2026-12-02T02:30:52.598887Z",
-      "source_id": "mcmaster-news-events-ics",
-      "url": "https://news.mcmaster.ca/events/2026-data-governance-in-the-age-of-ai/"
+      "source_id": "uoft-central-events",
+      "url": "https://srinstitute.utoronto.ca/events-archive/platform-extractivism-posada"
     }
   ],
-  "start": "2026-12-02T12:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Info session by McMaster University central events (news.mcmaster.ca, Events Manager).",
+  "start": "2026-12-02T00:00:00-05:00",
+  "status": "past",
+  "summary": "Event by U of T central events aggregator.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Data Governance in the Age of AI",
+  "title": "Platform Extractivism: Data Work and the People Powering Artificial Intelligence",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "info_session"
+  "type": "other"
 }

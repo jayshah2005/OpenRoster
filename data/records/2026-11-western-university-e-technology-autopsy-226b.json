@@ -24,8 +24,8 @@
     }
   ],
   "id": "2026-11-western-university-e-technology-autopsy-226b",
-  "last_seen": "2026-12-02T02:30:52.598887Z",
-  "last_verified": "2026-12-02T02:30:52.598887Z",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
     "city": "London",
     "country": "CA",
@@ -94,7 +94,7 @@
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-02T02:30:52.598887Z",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/technology-autopsy.html"
     }

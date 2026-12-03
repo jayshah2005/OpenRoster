@@ -276,8 +276,8 @@
     }
   ],
   "id": "2026-11-university-of-guelph-indigenous-student-career-skills-series-resume-wr-c935",
-  "last_seen": "2026-12-02T02:30:52.598887Z",
-  "last_verified": "2026-12-02T02:30:52.598887Z",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
     "city": "Guelph",
     "country": "CA",
@@ -391,7 +391,7 @@
     },
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-02T02:30:52.598887Z",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=381094"
     }

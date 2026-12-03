@@ -6,30 +6,30 @@
     "note": null
   },
   "eligibility": [
-    "school_only"
+    "unknown"
   ],
-  "end": "2026-12-02T14:00:00-05:00",
-  "first_seen": "2026-11-24T22:27:06.779809Z",
+  "end": "2026-12-02T13:00:00-05:00",
+  "first_seen": "2026-11-28T07:49:05.046859Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-durham-college-event-level-up-your-ai-generated-resum-and-cover-letter-10d5",
+  "id": "2026-12-u-of-t-faculty-of-ap-the-lab-of-the-future-how-ai-is-changing-the-way-6fd8",
   "last_seen": "2026-12-02T02:30:52.598887Z",
   "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
     "city": null,
     "country": null,
     "region": null,
-    "venue_name": "Virtual"
+    "venue_name": "Online"
   },
   "mode": "online",
   "near_schools": [],
   "obtained_via": [
     "tribe"
   ],
-  "organizer": "Durham College events calendar",
+  "organizer": "U of T Faculty of Applied Science & Engineering events",
   "registration": {
     "route": "public_link",
-    "url": "https://www.eventbrite.ca/e/level-up-your-aigenerated-resume-and-cover-letter-virtual-tickets-2005398315345?aff=oddtdtcreator"
+    "url": "https://alumni.engineering.utoronto.ca/event/ll-frankgu/"
   },
   "review": null,
   "roles": [
@@ -50,16 +50,16 @@
     {
       "adapter": "tribe",
       "fetched_at": "2026-12-02T02:30:52.598887Z",
-      "source_id": "durham-events",
-      "url": "https://durhamcollege.ca/event/level-up-your-ai-generated-resume-and-cover-letter-virtual"
+      "source_id": "uoft-engineering-events",
+      "url": "https://www.engineering.utoronto.ca/event/the-lab-of-the-future-how-ai-is-changing-the-way-we-develop-new-materials/"
     }
   ],
-  "start": "2026-12-02T13:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Online workshop by Durham College events calendar.",
+  "start": "2026-12-02T12:00:00-05:00",
+  "status": "past",
+  "summary": "Online workshop by U of T Faculty of Applied Science & Engineering events.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Level Up Your AI‑Generated Resumé and Cover Letter (Virtual)",
+  "title": "The lab of the future: How AI is changing the way we develop new materials",
   "travel_support": {
     "note": null,
     "stated": false

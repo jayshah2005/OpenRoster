@@ -9,10 +9,10 @@
     "unknown"
   ],
   "end": null,
-  "first_seen": "2026-11-01T06:05:26.098067Z",
+  "first_seen": "2026-11-27T21:18:08.141019Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-u-of-t-central-event-platform-extractivism-data-work-and-the-people-po-999e",
+  "id": "2026-12-u-of-t-central-event-u-of-t-startup-holiday-market-2026-f579",
   "last_seen": "2026-12-02T02:30:52.598887Z",
   "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
@@ -29,7 +29,7 @@
   "organizer": "U of T central events aggregator",
   "registration": {
     "route": "public_link",
-    "url": "https://srinstitute.utoronto.ca/events-archive/platform-extractivism-posada"
+    "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/"
   },
   "review": null,
   "roles": [
@@ -51,15 +51,15 @@
       "adapter": "html",
       "fetched_at": "2026-12-02T02:30:52.598887Z",
       "source_id": "uoft-central-events",
-      "url": "https://srinstitute.utoronto.ca/events-archive/platform-extractivism-posada"
+      "url": "https://entrepreneurs.utoronto.ca/event/uoft-startup-holiday-market-2026/"
     }
   ],
   "start": "2026-12-02T00:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Event by U of T central events aggregator.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Platform Extractivism: Data Work and the People Powering Artificial Intelligence",
+  "title": "U of T Startup Holiday Market 2026",
   "travel_support": {
     "note": null,
     "stated": false

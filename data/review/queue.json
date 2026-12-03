@@ -1,7 +1,5 @@
 {
-  "flagged_missing": [
-    "2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-8925"
-  ],
+  "flagged_missing": [],
   "items": [
     {
       "evidence": " Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. BearHacks 2026 Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. Sheridan College",
@@ -103,17 +101,6 @@
       "url": "https://genaigenesis.ca/"
     },
     {
-      "evidence": "﻿ Niagara College - Gamers unite at Niagara College for fourth annual Global Game Jam { \"@context\" : \"https://schema.org\", \"@type\" : \"Organization\", \"name\" : \"Education News Canada\", \"url\" : \"https://educationnewscanada.com\", \"logo\" : \"https://educationnewscanada.com/CE/top_logo_reseau.png\", \"sameAs",
-      "key": "hackathon:global-game-jam-site-game-development-program|hackathon:global-game-jam-site-game-development-program",
-      "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
-      ],
-      "source_id": "hackathon:global-game-jam-site-game-development-program",
-      "title": "Global Game Jam site (Game Development program)",
-      "url": "https://educationnewscanada.com/article/education/region/ontario/27/745152/niagara-collegejanuary-28-2019-gamers-unite-at-niagara-college-for-fourth-annual-global-game-jam.html"
-    },
-    {
       "evidence": "nlineEventAttendanceMode https://pixelforgehackathons.info/ 2026-08-15T04:00:00.000Z 2026-08-22T20:00:00.000Z In-Pers",
       "key": "hackathon:hack-club-events-canada|hackathon:hack-club-events-canada",
       "reasons": [
@@ -190,7 +177,7 @@
       "url": "https://makeuoft.ca"
     },
     {
-      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Tuesday, December 1, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHIVE",
+      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Thursday, December 3, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHIV",
       "key": "hackathon:mother-of-all-game-jams|hackathon:mother-of-all-game-jams",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",
@@ -256,10 +243,11 @@
       "url": "https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/wiki/view/7685/annual-hackathons"
     },
     {
-      "evidence": "",
-      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/|nodate|spooky game jam (centre for digital humanities)",
+      "evidence": "Skip to content Skip to main navigation Skip to search Welcome to Brock University Information for Future students Current students International Co-op Professional and Continuing Studies Community partners Alumni and donors Academics Faculties & Departments Graduate Studies and Postdocs Teaching & ",
+      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|hackathon:spooky-game-jam-centre-for-digital-humanities",
       "reasons": [
-        "site could not be fetched: https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/: HTTP 403"
+        "no event date found with confidence (site may be JS-only or not updated)",
+        "no date could be parsed with confidence"
       ],
       "source_id": "hackathon:spooky-game-jam-centre-for-digital-humanities",
       "title": "Spooky Game Jam (Centre for Digital Humanities)",

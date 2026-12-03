@@ -6,24 +6,24 @@
     "note": null
   },
   "eligibility": [
-    "grad"
+    "unknown"
   ],
-  "end": "2026-12-02T12:15:00-05:00",
-  "first_seen": "2026-10-26T22:41:06.261115Z",
+  "end": "2026-12-01T11:00:00-05:00",
+  "first_seen": "2026-11-23T23:54:02.010641Z",
   "geo": {
     "lat": 43.4668,
     "lon": -80.51639,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-cheriton-school-of-c-phd-defence-human-computer-interaction-the-role-o-7820",
-  "last_seen": "2026-11-02T06:03:08.068235Z",
-  "last_verified": "2026-11-02T06:03:08.068235Z",
+  "id": "2026-12-cheriton-school-of-c-master-s-thesis-presentation-software-engineering-a7c7",
+  "last_seen": "2026-12-01T02:03:36.834526Z",
+  "last_verified": "2026-12-01T02:03:36.834526Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Hybrid: DC 2314 | Online PhD defence Waterloo "
+    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Hybrid: DC 2310 | Online master’s thesis prese"
   },
   "mode": "hybrid",
   "near_schools": [
@@ -106,19 +106,9 @@
   "organizer": "Cheriton School of Computer Science events (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://uwaterloo.ca/computer-science/events/phd-defence-hci-the-role-of-context-in-human-llm-communication"
+    "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-se-functional-and-secure-code-generation-with-task-vectors"
   },
-  "review": {
-    "evidence": [
-      {
-        "text": "missing from the last 2 successful fetches",
-        "url": "https://uwaterloo.ca/computer-science/events/phd-defence-hci-the-role-of-context-in-human-llm-communication"
-      }
-    ],
-    "reasons": [
-      "no longer listed by its source (possibly cancelled or moved)"
-    ]
-  },
+  "review": null,
   "roles": [
     {
       "closes": null,
@@ -132,21 +122,21 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "uwaterloo-cs-events-ics:b9a9536cdda5",
+  "series_id": "uwaterloo-cs-events-ics:73de4c80d2b9",
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-11-02T06:03:08.068235Z",
+      "fetched_at": "2026-12-01T02:03:36.834526Z",
       "source_id": "uwaterloo-cs-events-ics",
-      "url": "https://uwaterloo.ca/computer-science/events/phd-defence-hci-the-role-of-context-in-human-llm-communication"
+      "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-se-functional-and-secure-code-generation-with-task-vectors"
     }
   ],
-  "start": "2026-12-02T09:15:00-05:00",
-  "status": "needs_review",
-  "summary": "Hybrid event by Cheriton School of Computer Science events (iCal) in Waterloo for graduate students.",
+  "start": "2026-12-01T10:00:00-05:00",
+  "status": "past",
+  "summary": "Hybrid event by Cheriton School of Computer Science events (iCal) in Waterloo.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "PhD Defence • Human–Computer Interaction • The Role of Context in Human–LLM Communication",
+  "title": "Master’s Thesis Presentation • Software Engineering • Functional and Secure Code Generation",
   "travel_support": {
     "note": null,
     "stated": false

@@ -1,0 +1,75 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-25T18:30:00-05:00",
+  "first_seen": "2026-12-03T07:21:01.524602Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-western-university-e-international-student-career-workshop-series-link-8095",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "Online"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "api",
+    "ics"
+  ],
+  "organizer": "Western University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.uwo.ca/events/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "western-events-ics:245eac1ced64",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "source_id": "western-events-ics",
+      "url": "https://www.uwo.ca/events/"
+    },
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "source_id": "western-events-json",
+      "url": "https://www.uwo.ca/events/2027/01/wi-international-student-career-workshop-series-linkedin.html"
+    }
+  ],
+  "start": "2027-01-25T16:30:00-05:00",
+  "status": "scheduled",
+  "summary": "Workshop by Western University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "International Student Career Workshop Series: LinkedIn - Setting up, Utilizing and Optimizing your Profile",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "workshop"
+}

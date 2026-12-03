@@ -56,7 +56,7 @@
     }
   ],
   "start": "2026-12-02T00:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Online info session by BMO for undergraduates and graduate students.",
   "tags": [],
   "timezone": "America/Toronto",
