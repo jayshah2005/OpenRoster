@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-02T07:17:03.772521+00:00",
+  "checked": "2026-12-03T12:04:01.855290+00:00",
   "dated_items_in_html": 139,
   "feeds": [],
   "http_status": 200,
-  "jsonld_events": 164,
+  "jsonld_events": 174,
   "known_verdict": null,
   "login_wall": false,
   "platform": "jsonld",
