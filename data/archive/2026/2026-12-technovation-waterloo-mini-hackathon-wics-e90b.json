@@ -6,9 +6,10 @@
     "note": null
   },
   "eligibility": [
-    "unknown"
+    "undergrad",
+    "grad"
   ],
-  "end": "2026-12-02T20:30:00-05:00",
+  "end": null,
   "first_seen": "2026-12-01T02:03:36.834526Z",
   "geo": {
     "lat": 43.4668,
@@ -16,16 +17,16 @@
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-waterloo-women-in-co-wics-x-wipl-x-pssa-cookie-decorating-1dfd",
+  "id": "2026-12-technovation-waterloo-mini-hackathon-wics-e90b",
   "last_seen": "2026-12-01T02:03:36.834526Z",
   "last_verified": "2026-12-01T02:03:36.834526Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Waterloo ON N2L 3G1 Canada"
+    "venue_name": null
   },
-  "mode": "unknown",
+  "mode": "in_person",
   "near_schools": [
     {
       "km": 1.2,
@@ -101,47 +102,73 @@
     }
   ],
   "obtained_via": [
-    "ics"
+    "hackathon_site"
   ],
-  "organizer": "Waterloo Women in Computer Science events (iCal)",
+  "organizer": "Technovation Waterloo Mini-Hackathon (WiCS)",
   "registration": {
     "route": "public_link",
-    "url": "https://uwaterloo.ca/women-in-computer-science/events/wics-x-wipl-x-pssa-cookie-decorating"
+    "url": "https://uwaterloo.ca/women-in-computer-science/events"
   },
   "review": null,
   "roles": [
     {
-      "closes": null,
-      "evidence": null,
+      "closes": "2026-09-21T23:59:00-04:00",
+      "evidence": "CLOSED. Graduate Student Applications Close: Monday, September 21st, 2026 @ 11:59 pm",
       "opens": null,
       "role": "participant",
+      "status": "closed",
+      "url": "https://uwaterloo.ca/women-in-computer-science/events"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Call for Graduate Mentors",
+      "opens": null,
+      "role": "mentor",
       "status": "unknown",
-      "url": null
+      "url": "https://uwaterloo.ca/women-in-computer-science/programs-events/early-undergraduate-research-experience-program-erepur2phd/ur2phd-call-graduate-mentors"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Partnership & Volunteer Opportunities",
+      "opens": null,
+      "role": "volunteer",
+      "status": "unknown",
+      "url": "https://uwaterloo.ca/women-in-computer-science/youth-programs/technovation/technovation-get-involved"
+    },
+    {
+      "closes": null,
+      "evidence": "link: Find out more about the judging process by clicking here",
+      "opens": null,
+      "role": "judge",
+      "status": "unknown",
+      "url": "https://technovationchallenge.org/get-involved/judges/"
     }
   ],
   "schools": [
     "open_to_all"
   ],
-  "series_id": "uwaterloo-wics-events-ics:72620b3074a1",
+  "series_id": null,
   "sources": [
     {
-      "adapter": "ics",
+      "adapter": "hackathon_site",
       "fetched_at": "2026-12-01T02:03:36.834526Z",
-      "source_id": "uwaterloo-wics-events-ics",
-      "url": "https://uwaterloo.ca/women-in-computer-science/events/wics-x-wipl-x-pssa-cookie-decorating"
+      "source_id": "hackathon:technovation-waterloo-mini-hackathon-wics",
+      "url": "https://uwaterloo.ca/women-in-computer-science/events"
     }
   ],
   "start": "2026-12-02T19:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Event by Waterloo Women in Computer Science events (iCal) in Waterloo for women and non-binary students.",
+  "status": "past",
+  "summary": "Hackathon by Technovation Waterloo Mini-Hackathon (WiCS) in Waterloo for women and non-binary students and Indigenous students. Apply by Sep 21. Also looking for mentors, volunteers and judges.",
   "tags": [
-    "women_nonbinary"
+    "women_nonbinary",
+    "indigenous_students",
+    "lgbtq"
   ],
   "timezone": "America/Toronto",
-  "title": "WiCS x WIPL x PSSA Cookie Decorating",
+  "title": "Technovation Waterloo Mini-Hackathon (WiCS)",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "other"
+  "type": "hackathon"
 }

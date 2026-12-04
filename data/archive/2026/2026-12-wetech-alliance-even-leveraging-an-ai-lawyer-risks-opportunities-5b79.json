@@ -2,17 +2,17 @@
   "ai_suggested": [],
   "all_day": false,
   "cost": {
-    "kind": "unknown",
+    "kind": "free",
     "note": null
   },
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-03T13:00:00-05:00",
-  "first_seen": "2026-11-02T15:53:31.954426Z",
+  "end": "2026-12-03T14:00:00-05:00",
+  "first_seen": "2026-12-02T02:30:52.598887Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-algonquin-students-a-ahren-belisle-stand-up-comedy-f8d4",
+  "id": "2026-12-wetech-alliance-even-leveraging-an-ai-lawyer-risks-opportunities-5b79",
   "last_seen": "2026-12-03T07:21:01.524602Z",
   "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
@@ -21,15 +21,15 @@
     "region": null,
     "venue_name": null
   },
-  "mode": "in_person",
+  "mode": "online",
   "near_schools": [],
   "obtained_via": [
     "tribe"
   ],
-  "organizer": "Algonquin Students' Association events (Tribe)",
+  "organizer": "WEtech Alliance events (Windsor-Essex)",
   "registration": {
     "route": "public_link",
-    "url": "https://www.algonquinsa.com/event/ahren-belisle-stand-up-comedy-2026-12-03/"
+    "url": "https://www.wetech-alliance.com/event/leveraging-an-ai-lawyer-risks-opportunities/"
   },
   "review": null,
   "roles": [
@@ -50,19 +50,22 @@
     {
       "adapter": "tribe",
       "fetched_at": "2026-12-03T07:21:01.524602Z",
-      "source_id": "algonquin-sa-events",
-      "url": "https://www.algonquinsa.com/event/ahren-belisle-stand-up-comedy-2026-12-03/"
+      "source_id": "wetech-alliance-events",
+      "url": "https://www.wetech-alliance.com/event/leveraging-an-ai-lawyer-risks-opportunities/"
     }
   ],
-  "start": "2026-12-03T12:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Networking event by Algonquin Students' Association events (Tribe).",
-  "tags": [],
-  "timezone": "America/Toronto",
-  "title": "Ahren Belisle Stand-Up Comedy",
+  "start": "2026-12-03T13:00:00-05:00",
+  "status": "past",
+  "summary": "Free online workshop by WEtech Alliance events (Windsor-Essex) for Indigenous students and 2SLGBTQIA+ students.",
+  "tags": [
+    "indigenous_students",
+    "lgbtq"
+  ],
+  "timezone": "America/Detroit",
+  "title": "Leveraging an AI Lawyer | Risks & Opportunities",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "networking"
+  "type": "workshop"
 }

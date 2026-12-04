@@ -1,0 +1,71 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "undergrad",
+    "grad"
+  ],
+  "end": "2027-03-04T12:45:00-05:00",
+  "first_seen": "2026-12-04T07:56:59.166857Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-03-bmo-kickstart-your-career-50de",
+  "last_seen": "2026-12-04T07:56:59.166857Z",
+  "last_verified": "2026-12-04T07:56:59.166857Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "html"
+  ],
+  "organizer": "BMO",
+  "registration": {
+    "route": "public_link",
+    "url": "https://jobs.bmo.com/ca/en/event/6af785d08d59321a470e0d89/Kickstart-Your-Career"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "bmo-virtual-workshops:d8b62067ba06",
+  "sources": [
+    {
+      "adapter": "html",
+      "fetched_at": "2026-12-04T07:56:59.166857Z",
+      "source_id": "bmo-virtual-workshops",
+      "url": "https://jobs.bmo.com/ca/en/event/6af785d08d59321a470e0d89/Kickstart-Your-Career"
+    }
+  ],
+  "start": "2027-03-04T12:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online tech talk by BMO for undergraduates and graduate students.",
+  "tags": [
+    "year_inferred"
+  ],
+  "timezone": "America/Toronto",
+  "title": "Kickstart your career",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "tech_talk"
+}

@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "school_only"
+  ],
+  "end": "2027-01-21T12:00:00-05:00",
+  "first_seen": "2026-12-04T07:56:59.166857Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-durham-college-event-from-cringe-to-confident-mastering-your-personal-df5c",
+  "last_seen": "2026-12-04T07:56:59.166857Z",
+  "last_verified": "2026-12-04T07:56:59.166857Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "Virtual or Online"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "tribe"
+  ],
+  "organizer": "Durham College events calendar",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.eventbrite.ca/e/from-cringe-to-confident-mastering-your-personal-pitch-virtual-tickets-2005510347436?aff=oddtdtcreator"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "tribe",
+      "fetched_at": "2026-12-04T07:56:59.166857Z",
+      "source_id": "durham-events",
+      "url": "https://durhamcollege.ca/event/from-cringe-to-confident-mastering-your-personal-pitch-virtual-2"
+    }
+  ],
+  "start": "2027-01-21T11:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online event by Durham College events calendar.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "From Cringe to Confident: Mastering Your Personal Pitch (Virtual)",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

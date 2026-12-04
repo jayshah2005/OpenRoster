@@ -6,15 +6,15 @@
     "note": null
   },
   "eligibility": [
-    "open_to_all"
+    "unknown"
   ],
-  "end": "2026-12-02T22:30:00Z",
-  "first_seen": "2026-10-27T05:06:07.386213Z",
+  "end": "2026-12-03T17:30:00Z",
+  "first_seen": "2026-10-24T17:14:00.319152Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-university-of-guelph-game-dev-weekly-meetings-6393",
-  "last_seen": "2026-12-02T02:30:52.598887Z",
-  "last_verified": "2026-12-02T02:30:52.598887Z",
+  "id": "2026-12-university-of-guelph-ignitelab-pitch-competiton-cea2",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
     "city": null,
     "country": null,
@@ -29,7 +29,7 @@
   "organizer": "University of Guelph GryphLife (CampusGroups) public iCal",
   "registration": {
     "route": "public_link",
-    "url": "https://uoguelph.campusgroups.com/rsvp?id=379900"
+    "url": "https://uoguelph.campusgroups.com/rsvp?id=376771"
   },
   "review": null,
   "roles": [
@@ -45,24 +45,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "uoguelph-gryphlife-campusgroups-ics:649a8662d94d",
+  "series_id": "uoguelph-gryphlife-campusgroups-ics:7ff1a733ac46",
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-02T02:30:52.598887Z",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
-      "url": "https://uoguelph.campusgroups.com/rsvp?id=379900"
+      "url": "https://uoguelph.campusgroups.com/rsvp?id=376771"
     }
   ],
-  "start": "2026-12-02T21:30:00Z",
-  "status": "scheduled",
-  "summary": "Event by University of Guelph GryphLife (CampusGroups) public iCal.",
+  "start": "2026-12-03T15:00:00Z",
+  "status": "past",
+  "summary": "Case competition by University of Guelph GryphLife (CampusGroups) public iCal.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Game Dev Weekly Meetings",
+  "title": "IgniteLab Pitch Competiton",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "other"
+  "type": "case_competition"
 }

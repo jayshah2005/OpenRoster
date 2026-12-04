@@ -156,7 +156,7 @@
     }
   ],
   "start": "2026-12-03T12:00:00Z",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Hackathon by Hack The Rex in Etobicoke for mostly high-school students.",
   "tags": [
     "mostly_high_school"

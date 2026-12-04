@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "school_only"
+  ],
+  "end": "2027-02-25T12:00:00-05:00",
+  "first_seen": "2026-12-04T07:56:59.166857Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-02-durham-college-event-level-up-your-ai-generated-resum-and-cover-letter-f8bb",
+  "last_seen": "2026-12-04T07:56:59.166857Z",
+  "last_verified": "2026-12-04T07:56:59.166857Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "Virtual or Online"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "tribe"
+  ],
+  "organizer": "Durham College events calendar",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.eventbrite.ca/e/level-up-your-aigenerated-resume-and-cover-letter-virtual-tickets-2005511979317?aff=oddtdtcreator"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "tribe",
+      "fetched_at": "2026-12-04T07:56:59.166857Z",
+      "source_id": "durham-events",
+      "url": "https://durhamcollege.ca/event/level-up-your-ai-generated-resume-and-cover-letter-virtual-2"
+    }
+  ],
+  "start": "2027-02-25T11:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online event by Durham College events calendar.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Level Up Your AI‑Generated Resumé and Cover Letter (Virtual)",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

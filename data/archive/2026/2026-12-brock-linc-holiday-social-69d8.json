@@ -2,28 +2,28 @@
   "ai_suggested": [],
   "all_day": false,
   "cost": {
-    "kind": "unknown",
+    "kind": "free",
     "note": null
   },
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-03T12:00:00-05:00",
-  "first_seen": "2026-11-03T00:58:30.695200Z",
+  "end": "2026-12-02T19:00:00-05:00",
+  "first_seen": "2026-11-06T06:50:46.295002Z",
   "geo": {
     "lat": 43.17126,
     "lon": -79.24267,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-co-op-education-recharge-reset-ad7a",
-  "last_seen": "2026-12-03T07:21:01.524602Z",
-  "last_verified": "2026-12-03T07:21:01.524602Z",
+  "id": "2026-12-brock-linc-holiday-social-69d8",
+  "last_seen": "2026-12-02T02:30:52.598887Z",
+  "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
     "city": "St. Catharines",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "Career education"
+    "venue_name": "Rankin Family Pavilion Level 300"
   },
   "mode": "unknown",
   "near_schools": [
@@ -111,10 +111,10 @@
   "obtained_via": [
     "rss"
   ],
-  "organizer": "Co-op Education",
+  "organizer": "Brock LINC",
   "registration": {
     "route": "school_portal_login",
-    "url": "https://experiencebu.brocku.ca/event/337256"
+    "url": "https://experiencebu.brocku.ca/event/337426"
   },
   "review": null,
   "roles": [
@@ -134,20 +134,20 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "fetched_at": "2026-12-02T02:30:52.598887Z",
       "source_id": "brock-experiencebu-rss",
-      "url": "https://experiencebu.brocku.ca/event/337256"
+      "url": "https://experiencebu.brocku.ca/event/337426"
     }
   ],
-  "start": "2026-12-03T10:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Networking event by Co-op Education in St. Catharines.",
+  "start": "2026-12-02T17:00:00-05:00",
+  "status": "past",
+  "summary": "Free tech talk by Brock LINC in St. Catharines.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Recharge & Reset",
+  "title": "Brock LINC Holiday Social",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "networking"
+  "type": "tech_talk"
 }

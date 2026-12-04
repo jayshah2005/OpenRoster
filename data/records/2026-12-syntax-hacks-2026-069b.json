@@ -1,0 +1,70 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "high_school"
+  ],
+  "end": "2027-01-17T22:00:00Z",
+  "first_seen": "2026-12-04T07:56:59.166857Z",
+  "geo": null,
+  "history": [],
+  "id": "2026-12-syntax-hacks-2026-069b",
+  "last_seen": "2026-12-04T07:56:59.166857Z",
+  "last_verified": "2026-12-04T07:56:59.166857Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "api"
+  ],
+  "organizer": "Syntax Hacks 2026",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.syntaxhacks.org"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-04T07:56:59.166857Z",
+      "source_id": "hackclub-hackathons-api-upcoming",
+      "url": "https://www.syntaxhacks.org"
+    }
+  ],
+  "start": "2026-12-14T05:00:00Z",
+  "status": "scheduled",
+  "summary": "Online hackathon by Syntax Hacks 2026 for mostly high-school students.",
+  "tags": [
+    "mostly_high_school"
+  ],
+  "timezone": "America/Toronto",
+  "title": "Syntax Hacks 2026",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "hackathon"
+}

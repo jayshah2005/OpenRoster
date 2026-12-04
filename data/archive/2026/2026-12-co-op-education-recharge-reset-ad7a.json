@@ -2,28 +2,28 @@
   "ai_suggested": [],
   "all_day": false,
   "cost": {
-    "kind": "free",
+    "kind": "unknown",
     "note": null
   },
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-02T19:00:00-05:00",
-  "first_seen": "2026-11-06T06:50:46.295002Z",
+  "end": "2026-12-03T12:00:00-05:00",
+  "first_seen": "2026-11-03T00:58:30.695200Z",
   "geo": {
     "lat": 43.17126,
     "lon": -79.24267,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-brock-linc-holiday-social-69d8",
-  "last_seen": "2026-12-02T02:30:52.598887Z",
-  "last_verified": "2026-12-02T02:30:52.598887Z",
+  "id": "2026-12-co-op-education-recharge-reset-ad7a",
+  "last_seen": "2026-12-03T07:21:01.524602Z",
+  "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
     "city": "St. Catharines",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "Rankin Family Pavilion Level 300"
+    "venue_name": "Career education"
   },
   "mode": "unknown",
   "near_schools": [
@@ -111,10 +111,10 @@
   "obtained_via": [
     "rss"
   ],
-  "organizer": "Brock LINC",
+  "organizer": "Co-op Education",
   "registration": {
     "route": "school_portal_login",
-    "url": "https://experiencebu.brocku.ca/event/337426"
+    "url": "https://experiencebu.brocku.ca/event/337256"
   },
   "review": null,
   "roles": [
@@ -134,20 +134,20 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-02T02:30:52.598887Z",
+      "fetched_at": "2026-12-03T07:21:01.524602Z",
       "source_id": "brock-experiencebu-rss",
-      "url": "https://experiencebu.brocku.ca/event/337426"
+      "url": "https://experiencebu.brocku.ca/event/337256"
     }
   ],
-  "start": "2026-12-02T17:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Free tech talk by Brock LINC in St. Catharines.",
+  "start": "2026-12-03T10:00:00-05:00",
+  "status": "past",
+  "summary": "Networking event by Co-op Education in St. Catharines.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Brock LINC Holiday Social",
+  "title": "Recharge & Reset",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "tech_talk"
+  "type": "networking"
 }

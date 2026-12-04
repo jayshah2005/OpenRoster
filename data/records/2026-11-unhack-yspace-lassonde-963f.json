@@ -18,8 +18,8 @@
   },
   "history": [],
   "id": "2026-11-unhack-yspace-lassonde-963f",
-  "last_seen": "2026-12-03T07:21:01.524602Z",
-  "last_verified": "2026-12-03T07:21:01.524602Z",
+  "last_seen": "2026-12-04T07:56:59.166857Z",
+  "last_verified": "2026-12-04T07:56:59.166857Z",
   "location": {
     "city": "Toronto",
     "country": "CA",
@@ -151,7 +151,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "fetched_at": "2026-12-04T07:56:59.166857Z",
       "source_id": "hackathon:unhack-yspace-lassonde",
       "url": "https://events.yorku.ca/"
     }

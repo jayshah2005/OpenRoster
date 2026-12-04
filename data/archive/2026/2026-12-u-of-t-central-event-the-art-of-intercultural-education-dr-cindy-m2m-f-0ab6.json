@@ -65,7 +65,7 @@
     }
   ],
   "start": "2026-12-03T00:00:00-05:00",
-  "status": "needs_review",
+  "status": "past",
   "summary": "Event by U of T central events aggregator. Apply by Dec 3.",
   "tags": [],
   "timezone": "America/Toronto",

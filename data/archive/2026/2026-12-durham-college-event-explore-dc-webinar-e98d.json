@@ -2,34 +2,34 @@
   "ai_suggested": [],
   "all_day": false,
   "cost": {
-    "kind": "unknown",
+    "kind": "free",
     "note": null
   },
   "eligibility": [
-    "unknown"
+    "undergrad"
   ],
-  "end": "2026-12-03T01:00:00Z",
+  "end": "2026-12-02T19:00:00-05:00",
   "first_seen": "2026-10-24T16:53:41.410358Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-waterloo-tech-adjace-civictechwr-hacknight-04f1",
+  "id": "2026-12-durham-college-event-explore-dc-webinar-e98d",
   "last_seen": "2026-12-02T02:30:52.598887Z",
   "last_verified": "2026-12-02T02:30:52.598887Z",
   "location": {
-    "city": null,
+    "city": "Online",
     "country": null,
     "region": null,
-    "venue_name": "https://luma.com/event/evt-qeHs8ZwsPUZH9dL"
+    "venue_name": "Online – webinar"
   },
-  "mode": "unknown",
+  "mode": "hybrid",
   "near_schools": [],
   "obtained_via": [
-    "ics"
+    "tribe"
   ],
-  "organizer": "Waterloo Tech (+adjacent) Events (Luma iCal)",
+  "organizer": "Durham College events calendar",
   "registration": {
     "route": "public_link",
-    "url": "https://luma.com/831us592"
+    "url": "https://us06web.zoom.us/meeting/register/mrKgaG5CTp-eYysEUm6pSw"
   },
   "review": null,
   "roles": [
@@ -45,24 +45,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "luma-waterloo-tech-adjacent-events:823cd1f3a07f",
+  "series_id": null,
   "sources": [
     {
-      "adapter": "ics",
+      "adapter": "tribe",
       "fetched_at": "2026-12-02T02:30:52.598887Z",
-      "source_id": "luma-waterloo-tech-adjacent-events",
-      "url": "https://luma.com/831us592"
+      "source_id": "durham-events",
+      "url": "https://durhamcollege.ca/event/explore-dc-webinar-2"
     }
   ],
-  "start": "2026-12-02T23:00:00Z",
-  "status": "scheduled",
-  "summary": "Hackathon by Waterloo Tech (+adjacent) Events (Luma iCal).",
+  "start": "2026-12-02T18:00:00-05:00",
+  "status": "past",
+  "summary": "Free hybrid event by Durham College events calendar in Online for undergraduates.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "CivicTechWR Hacknight",
+  "title": "Explore DC! Webinar",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "hackathon"
+  "type": "other"
 }
