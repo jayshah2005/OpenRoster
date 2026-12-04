@@ -1,18 +1,18 @@
 {
   "ai_suggested": [],
-  "all_day": false,
+  "all_day": true,
   "cost": {
-    "kind": "free",
+    "kind": "unknown",
     "note": null
   },
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-03T21:00:00-05:00",
-  "first_seen": "2026-12-02T02:30:52.598887Z",
+  "end": null,
+  "first_seen": "2026-11-06T06:50:46.295002Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-wetech-alliance-even-hackforge-lug-virtual-social-a238",
+  "id": "2026-12-u-of-t-central-event-brn-thought-leaders-approaches-to-ai-trust-and-co-c5a1",
   "last_seen": "2026-12-03T07:21:01.524602Z",
   "last_verified": "2026-12-03T07:21:01.524602Z",
   "location": {
@@ -21,15 +21,15 @@
     "region": null,
     "venue_name": null
   },
-  "mode": "online",
+  "mode": "unknown",
   "near_schools": [],
   "obtained_via": [
-    "tribe"
+    "html"
   ],
-  "organizer": "WEtech Alliance events (Windsor-Essex)",
+  "organizer": "U of T central events aggregator",
   "registration": {
     "route": "public_link",
-    "url": "https://www.wetech-alliance.com/event/hackforge-lug-virtual-social/"
+    "url": "https://brn.utoronto.ca/event/brn-thought-leaders-approaches-to-ai-trust-and-community/"
   },
   "review": null,
   "roles": [
@@ -48,21 +48,21 @@
   "series_id": null,
   "sources": [
     {
-      "adapter": "tribe",
+      "adapter": "html",
       "fetched_at": "2026-12-03T07:21:01.524602Z",
-      "source_id": "wetech-alliance-events",
-      "url": "https://www.wetech-alliance.com/event/hackforge-lug-virtual-social/"
+      "source_id": "uoft-central-events",
+      "url": "https://brn.utoronto.ca/event/brn-thought-leaders-approaches-to-ai-trust-and-community/"
     }
   ],
-  "start": "2026-12-03T19:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Free online networking event by WEtech Alliance events (Windsor-Essex).",
+  "start": "2026-12-04T00:00:00-05:00",
+  "status": "past",
+  "summary": "Event by U of T central events aggregator.",
   "tags": [],
-  "timezone": "America/Detroit",
-  "title": "Hackforge | LUG Virtual Social",
+  "timezone": "America/Toronto",
+  "title": "BRN Thought Leaders: Approaches to AI, Trust and Community",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "networking"
+  "type": "other"
 }

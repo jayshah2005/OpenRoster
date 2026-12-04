@@ -1,7 +1,5 @@
 {
-  "flagged_missing": [
-    "2026-12-torontoai-luma-ical-how-to-land-an-ai-engineer-job-in-2027-free-live-w-4d11"
-  ],
+  "flagged_missing": [],
   "items": [
     {
       "evidence": " Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. BearHacks 2026 Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. Sheridan College",
@@ -37,6 +35,17 @@
       "url": "https://conuhacks.io"
     },
     {
+      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events Dec 9 Professional Development Workshop - From Discov",
+      "key": "hackathon:cucai-canadian-undergraduate-conference-on-ai-run-by-qmind|hackathon:cucai-canadian-undergraduate-conference-on-ai-run-by-qmind",
+      "reasons": [
+        "no event date found with confidence (site may be JS-only or not updated)",
+        "no date could be parsed with confidence"
+      ],
+      "source_id": "hackathon:cucai-canadian-undergraduate-conference-on-ai-run-by-qmind",
+      "title": "CUCAI (Canadian Undergraduate Conference on AI, run by QMIND)",
+      "url": "https://www.cs.queensu.ca/calendar"
+    },
+    {
       "evidence": "Work in progress DeerHacks 2027 More coming soon Polishing antlers... We're putting together something new for UTM's premier hackathon. Follow us for dates, applications, and sneak peeks. (c) 2027 DeerHacks. Made with ♥️ at UTM. DeerHacks 2027 is under construction. Follow us for dates, applications",
       "key": "hackathon:deerhacks|hackathon:deerhacks",
       "reasons": [
@@ -46,6 +55,17 @@
       "source_id": "hackathon:deerhacks",
       "title": "DeerHacks",
       "url": "https://deerhacks.ca/"
+    },
+    {
+      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events Dec 9 Professional Development Workshop - From Discov",
+      "key": "hackathon:designathon-queen-s-ux-club|hackathon:designathon-queen-s-ux-club",
+      "reasons": [
+        "no event date found with confidence (site may be JS-only or not updated)",
+        "no date could be parsed with confidence"
+      ],
+      "source_id": "hackathon:designathon-queen-s-ux-club",
+      "title": "Designathon (Queen's UX Club)",
+      "url": "https://www.cs.queensu.ca/calendar"
     },
     {
       "evidence": "",
@@ -81,10 +101,11 @@
       "url": "https://genaigenesis.ca/"
     },
     {
-      "evidence": "",
-      "key": "hackathon:global-game-jam-site-game-development-program|https://educationnewscanada.com/article/education/region/ontario/27/745152/niagara-collegejanuary-28-2019-gamers-unite-at-niagara-college-for-fourth-annual-global-game-jam.html|nodate|global game jam site (game development program)",
+      "evidence": "﻿ Niagara College - Gamers unite at Niagara College for fourth annual Global Game Jam { \"@context\" : \"https://schema.org\", \"@type\" : \"Organization\", \"name\" : \"Education News Canada\", \"url\" : \"https://educationnewscanada.com\", \"logo\" : \"https://educationnewscanada.com/CE/top_logo_reseau.png\", \"sameAs",
+      "key": "hackathon:global-game-jam-site-game-development-program|hackathon:global-game-jam-site-game-development-program",
       "reasons": [
-        "site could not be fetched: https://educationnewscanada.com/article/education/region/ontario/27/745152/niagara-collegejanuary-28-2019-gamers-unite-at-niagara-college-for-fourth-a"
+        "no event date found with confidence (site may be JS-only or not updated)",
+        "no date could be parsed with confidence"
       ],
       "source_id": "hackathon:global-game-jam-site-game-development-program",
       "title": "Global Game Jam site (Game Development program)",

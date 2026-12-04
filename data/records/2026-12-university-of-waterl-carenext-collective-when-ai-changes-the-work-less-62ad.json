@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2026-12-11T13:00:00-05:00",
+  "first_seen": "2026-12-04T20:51:03.832066Z",
+  "geo": null,
+  "history": [],
+  "id": "2026-12-university-of-waterl-carenext-collective-when-ai-changes-the-work-less-62ad",
+  "last_seen": "2026-12-04T20:51:03.832066Z",
+  "last_verified": "2026-12-04T20:51:03.832066Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "University of Waterloo central events calendar (WCMS iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://uwaterloo.ca/events/events/carenext-collective-when-ai-changes-work-lessons-those-who"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "uwaterloo-central-events-ics:14ae7aed7b1b",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-04T20:51:03.832066Z",
+      "source_id": "uwaterloo-central-events-ics",
+      "url": "https://uwaterloo.ca/events/events/carenext-collective-when-ai-changes-work-lessons-those-who"
+    }
+  ],
+  "start": "2026-12-11T12:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by University of Waterloo central events calendar (WCMS iCal).",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "CareNext Collective: When AI Changes the Work - Lessons from Those Who Led the Way",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

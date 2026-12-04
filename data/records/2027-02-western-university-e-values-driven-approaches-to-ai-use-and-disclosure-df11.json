@@ -1,0 +1,100 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-02-08T15:30:00-05:00",
+  "first_seen": "2026-12-04T20:51:03.832066Z",
+  "geo": {
+    "lat": 42.98339,
+    "lon": -81.23304,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-02-western-university-e-values-driven-approaches-to-ai-use-and-disclosure-df11",
+  "last_seen": "2026-12-04T20:51:03.832066Z",
+  "last_verified": "2026-12-04T20:51:03.832066Z",
+  "location": {
+    "city": "London",
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "Register Now"
+  },
+  "mode": "unknown",
+  "near_schools": [
+    {
+      "km": 4.2,
+      "school_id": "fanshawe"
+    },
+    {
+      "km": 4.4,
+      "school_id": "western"
+    },
+    {
+      "km": 77.9,
+      "school_id": "uwaterloo"
+    },
+    {
+      "km": 79.0,
+      "school_id": "laurier"
+    },
+    {
+      "km": 80.0,
+      "school_id": "conestoga"
+    }
+  ],
+  "obtained_via": [
+    "api",
+    "ics"
+  ],
+  "organizer": "Western University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.uwo.ca/events/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "western-events-ics:a6b445cd6e3d",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-04T20:51:03.832066Z",
+      "source_id": "western-events-ics",
+      "url": "https://www.uwo.ca/events/"
+    },
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-04T20:51:03.832066Z",
+      "source_id": "western-events-json",
+      "url": "https://www.uwo.ca/events/2027/02/values-driven-approaches-to-ai-use-and-disclosure.html"
+    }
+  ],
+  "start": "2027-02-08T14:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by Western University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Values-Driven Approaches to AI Use and Disclosure",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

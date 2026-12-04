@@ -8,13 +8,13 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-03T17:00:00-05:00",
-  "first_seen": "2026-11-20T20:20:13.235614Z",
+  "end": "2026-12-16T18:00:00-05:00",
+  "first_seen": "2026-12-04T20:51:03.832066Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-career-education-insurance-career-connections-online-mock-interview-b2fd",
-  "last_seen": "2026-12-03T07:21:01.524602Z",
-  "last_verified": "2026-12-03T07:21:01.524602Z",
+  "id": "2026-12-career-education-kpmg-healthcare-and-life-sciences-information-sess-c1ae",
+  "last_seen": "2026-12-04T20:51:03.832066Z",
+  "last_verified": "2026-12-04T20:51:03.832066Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -29,7 +29,7 @@
   "organizer": "Career Education",
   "registration": {
     "route": "school_portal_login",
-    "url": "https://experiencebu.brocku.ca/event/338394"
+    "url": "https://experiencebu.brocku.ca/event/339346"
   },
   "review": null,
   "roles": [
@@ -49,20 +49,20 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-03T07:21:01.524602Z",
+      "fetched_at": "2026-12-04T20:51:03.832066Z",
       "source_id": "brock-experiencebu-rss",
-      "url": "https://experiencebu.brocku.ca/event/338394"
+      "url": "https://experiencebu.brocku.ca/event/339346"
     }
   ],
-  "start": "2026-12-03T14:00:00-05:00",
+  "start": "2026-12-16T17:00:00-05:00",
   "status": "scheduled",
-  "summary": "Online workshop by Career Education.",
+  "summary": "Online info session by Career Education.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Insurance Career Connections - Online Mock Interviews (Zoom)",
+  "title": "KPMG Healthcare and Life Sciences Information Session",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "workshop"
+  "type": "info_session"
 }
