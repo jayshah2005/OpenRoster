@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-30T22:53:46.789836+00:00",
-  "dated_items_in_html": 12,
+  "checked": "2026-12-04T18:21:47.483092+00:00",
+  "dated_items_in_html": 11,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
@@ -8,14 +8,14 @@
   "login_wall": false,
   "platform": "html",
   "reasons": [
-    "terms page not readable: https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/chem-eng.utoronto.ca\\/faculty-staff\\/faculty-members\\/frank-gu\\/\\\": HTTP 404"
+    "no terms-of-use link found on the page"
   ],
   "robots": "allowed",
   "sitemaps": [],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": "https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/chem-eng.utoronto.ca\\/faculty-staff\\/faculty-members\\/frank-gu\\/\\\"",
+  "terms_url": null,
   "url": "https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/events",
   "verdict": "allowed"
 }

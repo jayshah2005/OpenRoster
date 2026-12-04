@@ -1,21 +1,23 @@
 {
-  "checked": "2026-12-03T12:02:44.645155+00:00",
-  "dated_items_in_html": 0,
-  "feeds": [],
-  "http_status": null,
+  "checked": "2026-12-04T18:21:41.507149+00:00",
+  "dated_items_in_html": 28,
+  "feeds": [
+    "https://calendar.google.com/calendar/ical/nssp17qbbcimvjluc71msmvimc%40group.calendar.google.com/public/basic.ics"
+  ],
+  "http_status": 200,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "unknown",
+  "platform": "ics",
   "reasons": [
-    "robots.txt disallows this path for our user agent"
+    "no terms-of-use link found on the page"
   ],
-  "robots": "disallowed",
+  "robots": "allowed",
   "sitemaps": [],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
   "terms_url": null,
   "url": "https://www.cs.queensu.ca/calendar",
-  "verdict": "blocked"
+  "verdict": "allowed"
 }
