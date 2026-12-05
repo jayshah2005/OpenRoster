@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-12-04T11:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Free hackathon by Fanshawe Student Union events calendar (iCal).",
   "tags": [],
   "timezone": "America/Toronto",

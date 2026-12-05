@@ -68,7 +68,7 @@
     }
   ],
   "start": "2026-12-04T09:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Free workshop by WEtech Alliance events (Windsor-Essex) in Windsor.",
   "tags": [],
   "timezone": "America/Detroit",

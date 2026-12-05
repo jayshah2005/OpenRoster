@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-192 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+189 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -11,9 +11,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
 | Not listed | Nov 30 | [UNHACK (YSpace Lassonde)](https://openroster-seven.vercel.app/o/2026-11-unhack-yspace-lassonde-963f/) | UNHACK (YSpace Lassonde) | Hackathon | Toronto, ON | attend |
-| Not listed | Nov 30 | [December 6 Photo Mural: Remembering and Supporting Women in STEM](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-indigenous-student-career-skills-series-resume-wr-c935/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
-| Not listed | Dec 4 | [UofW Computer Science Demo Day](https://openroster-seven.vercel.app/o/2026-12-wetech-alliance-even-uofw-computer-science-demo-day-97a9/) | WEtech Alliance events (Windsor-Essex) | Workshop | Windsor, ON | attend |
-| Not listed | Dec 4 | [Club Event: Fanshawe Hacks](https://openroster-seven.vercel.app/o/2026-12-fanshawe-student-uni-club-event-fanshawe-hacks-2987/) | Fanshawe Student Union events calendar (iCal) | Hackathon | TBA | attend |
 | Not listed | Dec 4 | [Vintage Computing Open House](https://openroster-seven.vercel.app/o/2026-12-carleton-school-of-c-vintage-computing-open-house-5b2c/) | Carleton School of Computer Science events (WordPress REST) | Info session | Ottawa, ON | attend |
 | Not listed | Dec 4 | [Blender Workshop: Make Your Own Low-poly Pokémon](https://openroster-seven.vercel.app/o/2026-12-creative-technologie-blender-workshop-make-your-own-low-poly-pok-mon-74b3/) | Creative Technologies Club (Trafalgar) | Workshop | Oakville, ON | attend |
 | Not listed | Dec 5 | [Burnaby Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-burnaby-tech-community-coffee-meetup-dc18/) | Careerin Tech Society (Luma iCal) | Networking | Burnaby, BC | attend |
@@ -110,7 +107,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 16 | [nwHacks](https://openroster-seven.vercel.app/o/2027-01-nwhacks-9a63/) | nwHacks | Hackathon | Vancouver, BC | attend, mentor, volunteer |
 | Not listed | Jan 16 | [2027 Season Kick-Off Event](https://openroster-seven.vercel.app/o/2027-01-waterloo-women-in-co-2027-season-kick-off-event-5a71/) | Waterloo Women in Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Jan 16 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-01-careerin-tech-societ-richmond-tech-community-coffee-meetup-5ba6/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
-| Not listed | Jan 18 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-01-western-university-e-generative-ai-community-of-practice-bd83/) | Western University events calendar (iCal) | Other | ON | attend |
+| Not listed | Jan 18 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-01-western-university-e-generative-ai-community-of-practice-bd83/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 18 | [International Student Career Workshop Series: Canadian Career Realities](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-cana-644c/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 19 | [Lazaridis MSc in Management Analytics Information Session](https://openroster-seven.vercel.app/o/2027-01-wilfrid-laurier-univ-lazaridis-msc-in-management-analytics-information-4fe8/) | Wilfrid Laurier University events calendar (iCal) | Info session | TBA | attend |
 | Not listed | Jan 19 | [Interviewing 101](https://openroster-seven.vercel.app/o/2027-01-bmo-interviewing-101-846b/) | BMO | Workshop | Online | attend |
@@ -161,7 +158,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 4 | [Learn how to build a great resume](https://openroster-seven.vercel.app/o/2027-02-bmo-learn-how-to-build-a-great-resume-5a45/) | BMO | Workshop | Online | attend |
 | Not listed | Feb 5 | [Deadline to Submit Mentorship Requests for Winter Job Shadow Program (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-deadline-to-submit-mentorship-requests-for-winter-0edc/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Feb 8 | [Mentorship Requests Reviewed for Winter Job Shadow Program (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-mentorship-requests-reviewed-for-winter-job-shado-5d0c/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
-| Not listed | Feb 8 | [Values-Driven Approaches to AI Use and Disclosure](https://openroster-seven.vercel.app/o/2027-02-western-university-e-values-driven-approaches-to-ai-use-and-disclosure-df11/) | Western University events calendar (iCal) | Other | London, ON | attend |
+| Not listed | Feb 8 | [Values-Driven Approaches to AI Use and Disclosure](https://openroster-seven.vercel.app/o/2027-02-western-university-e-values-driven-approaches-to-ai-use-and-disclosure-df11/) | Western University events calendar (iCal) | Workshop | London, ON | attend |
 | Not listed | Feb 9 | [From Cringe to Confident: Mastering Your Personal Pitch (Virtual)](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-from-cringe-to-confident-mastering-your-personal-86ba/) | Durham College events calendar | Other | Online | attend |
 | Not listed | Feb 10 | [Tech Horizons Executive Forum](https://openroster-seven.vercel.app/o/2027-02-university-of-waterl-tech-horizons-executive-forum-19a7/) | University of Waterloo central events calendar (WCMS iCal) | Other | Toronto, ON | attend |
 | Not listed | Feb 10 | [Interviewing 101](https://openroster-seven.vercel.app/o/2027-02-bmo-interviewing-101-7301/) | BMO | Workshop | Online | attend |
@@ -176,7 +173,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 25 | [Level Up Your AI‑Generated Resumé and Cover Letter (Virtual)](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-level-up-your-ai-generated-resum-and-cover-letter-f8bb/) | Durham College events calendar | Other | Online | attend |
 | Not listed | Feb 25 | [Chemical Structures as Search Terms? Searching Chemical Databases for Visual Learners](https://openroster-seven.vercel.app/o/2027-02-brock-library-chemical-structures-as-search-terms-searching-chem-8c47/) | Brock Library | Workshop | St. Catharines, ON | attend |
 | Not listed | Feb 27 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-6a27/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
-| Not listed | Mar 1 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-03-western-university-e-generative-ai-community-of-practice-4578/) | Western University events calendar (iCal) | Other | ON | attend |
+| Not listed | Mar 1 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-03-western-university-e-generative-ai-community-of-practice-4578/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Mar 2 | [Meet our team](https://openroster-seven.vercel.app/o/2027-03-bmo-meet-our-team-0e1d/) | BMO | Info session | Online | attend |
 | Not listed | Mar 4 | [Kickstart your career](https://openroster-seven.vercel.app/o/2027-03-bmo-kickstart-your-career-50de/) | BMO | Tech talk | Online | attend |
 | Not listed | Mar 8 | [Using Generative AI in Your Work: From Guidelines to Practice](https://openroster-seven.vercel.app/o/2027-03-carleton-university-using-generative-ai-in-your-work-from-guidelines-t-1a86/) | Carleton University central events (WordPress REST) | Other | Ottawa, ON | attend |

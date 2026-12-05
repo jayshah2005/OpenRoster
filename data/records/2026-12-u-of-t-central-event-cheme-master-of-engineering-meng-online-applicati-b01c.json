@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b01c",
-  "last_seen": "2026-12-04T07:56:59.166857Z",
-  "last_verified": "2026-12-04T07:56:59.166857Z",
+  "last_seen": "2026-12-05T07:46:25.036472Z",
+  "last_verified": "2026-12-05T07:46:25.036472Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-12-04T07:56:59.166857Z",
+      "fetched_at": "2026-12-05T07:46:25.036472Z",
       "source_id": "uoft-central-events",
       "url": "https://www.engineering.utoronto.ca/event/cheme-master-of-engineering-meng-online-application-support-drop-in/2026-12-29/"
     }
