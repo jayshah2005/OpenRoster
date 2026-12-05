@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-20T18:01:30.559682+00:00",
+  "checked": "2026-12-05T18:25:46.379528+00:00",
   "dated_items_in_html": 11,
   "feeds": [],
   "http_status": 200,
@@ -7,17 +7,15 @@
   "known_verdict": null,
   "login_wall": false,
   "platform": "jsonld",
-  "reasons": [
-    "no terms-of-use link found on the page"
-  ],
+  "reasons": [],
   "robots": "allowed",
   "sitemaps": [
     "https://calgaryhacks.ca/sitemap.xml"
   ],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://calgaryhacks.ca/photos",
   "url": "https://calgaryhacks.ca",
   "verdict": "allowed"
 }
