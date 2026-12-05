@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-189 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+185 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -10,9 +10,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 1 | [Fall Engineering Outreach Programs](https://openroster-seven.vercel.app/o/2026-11-u-of-t-central-event-fall-engineering-outreach-programs-9ef4/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
-| Not listed | Nov 30 | [UNHACK (YSpace Lassonde)](https://openroster-seven.vercel.app/o/2026-11-unhack-yspace-lassonde-963f/) | UNHACK (YSpace Lassonde) | Hackathon | Toronto, ON | attend |
-| Not listed | Dec 4 | [Vintage Computing Open House](https://openroster-seven.vercel.app/o/2026-12-carleton-school-of-c-vintage-computing-open-house-5b2c/) | Carleton School of Computer Science events (WordPress REST) | Info session | Ottawa, ON | attend |
-| Not listed | Dec 4 | [Blender Workshop: Make Your Own Low-poly Pokémon](https://openroster-seven.vercel.app/o/2026-12-creative-technologie-blender-workshop-make-your-own-low-poly-pok-mon-74b3/) | Creative Technologies Club (Trafalgar) | Workshop | Oakville, ON | attend |
 | Not listed | Dec 5 | [Burnaby Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-burnaby-tech-community-coffee-meetup-dc18/) | Careerin Tech Society (Luma iCal) | Networking | Burnaby, BC | attend |
 | Not listed | Dec 5 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-richmond-tech-community-coffee-meetup-5315/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Dec 5 | [West Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-west-vancouver-tech-community-coffee-meetup-aeff/) | Careerin Tech Society (Luma iCal) | Networking | West Vancouver, BC | attend |
@@ -79,7 +76,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 29 | [Beyond the Connection Request: Mastering LinkedIn & Personal Branding](https://openroster-seven.vercel.app/o/2026-12-bmo-beyond-the-connection-request-mastering-linkedin-p-c42b/) | BMO | Workshop | Online | attend |
 | Not listed | Dec 30 | [Interviewing 101](https://openroster-seven.vercel.app/o/2026-12-bmo-interviewing-101-c7d3/) | BMO | Workshop | Online | attend |
 | Not listed | Dec 30 | [Interested in spending Summer 2027 at BMO?](https://openroster-seven.vercel.app/o/2026-12-career-education-interested-in-spending-summer-2027-at-bmo-2a2b/) | Career Education | Info session | Online | attend |
-| Not listed | Jan 2 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-01-careerin-tech-societ-richmond-tech-community-coffee-meetup-4928/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Jan 5 | [KPMG Ace the Case 2027 - Information Session](https://openroster-seven.vercel.app/o/2027-01-career-education-kpmg-ace-the-case-2027-information-session-2a73/) | Career Education | Case competition | St. Catharines, ON | attend |
 | Not listed | Jan 7 | [CUSEC 2027](https://openroster-seven.vercel.app/o/2027-01-carleton-school-of-c-cusec-2027-1d20/) | Carleton School of Computer Science events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Jan 7 | [Meet our team](https://openroster-seven.vercel.app/o/2027-01-bmo-meet-our-team-4a43/) | BMO | Info session | Online | attend |

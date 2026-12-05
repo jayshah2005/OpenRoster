@@ -271,7 +271,7 @@
     "2026-11-u-of-t-central-event-sri-seminar-series-lydia-t-liu-expertise-in-age-o-5686": 2,
     "2026-11-u-of-t-central-event-workshop-critical-approaches-on-the-social-and-en-dc43": 2,
     "2026-11-u-of-t-engineering-u-deadline-to-designate-fall-term-course-as-extra-3b87": 2,
-    "2026-11-unhack-yspace-lassonde-963f": 1,
+    "2026-11-unhack-yspace-lassonde-963f": 2,
     "2026-11-university-of-guelph-beyond-the-classroom-careers-c591": 2,
     "2026-11-university-of-guelph-business-technologies-guelph-booth-2374": 3,
     "2026-11-university-of-guelph-career-cafe-academic-networking-58e5": 2,
@@ -383,7 +383,10 @@
     "2026-12-career-education-gncc-business-after-5-28a1": 2,
     "2026-12-career-education-insurance-career-connections-online-mock-interview-b2fd": 2,
     "2026-12-career-education-windsor-regional-hospital-career-fair-f760": 2,
-    "2026-12-carleton-school-of-c-vintage-computing-open-house-5b2c": 1,
+    "2026-12-careerin-tech-societ-burnaby-tech-community-coffee-meetup-dc18": 1,
+    "2026-12-careerin-tech-societ-richmond-tech-community-coffee-meetup-5315": 1,
+    "2026-12-careerin-tech-societ-west-vancouver-tech-community-coffee-meetup-aeff": 1,
+    "2026-12-carleton-school-of-c-vintage-computing-open-house-5b2c": 2,
     "2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-8925": 2,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-algorithms-and-compl-374c": 2,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-human-computer-inter-3786": 2,
@@ -400,7 +403,7 @@
     "2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-5f87": 3,
     "2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-c04a": 2,
     "2026-12-co-op-education-recharge-reset-ad7a": 1,
-    "2026-12-creative-technologie-blender-workshop-make-your-own-low-poly-pok-mon-74b3": 1,
+    "2026-12-creative-technologie-blender-workshop-make-your-own-low-poly-pok-mon-74b3": 2,
     "2026-12-durham-college-event-explore-dc-webinar-e98d": 2,
     "2026-12-durham-college-event-level-up-your-ai-generated-resum-and-cover-letter-10d5": 1,
     "2026-12-fanshawe-student-uni-club-event-fanshawe-hacks-2987": 2,
@@ -436,17 +439,17 @@
     "2026-12-wetech-alliance-even-leveraging-an-ai-lawyer-risks-opportunities-5b79": 1,
     "2026-12-wetech-alliance-even-university-of-windsor-cs-demo-day-6c3b": 2,
     "2026-12-wetech-alliance-even-uofw-computer-science-demo-day-97a9": 2,
-    "2027-01-careerin-tech-societ-richmond-tech-community-coffee-meetup-4928": 1,
+    "2027-01-careerin-tech-societ-richmond-tech-community-coffee-meetup-4928": 2,
     "2027-01-u-of-t-engineering-u-first-day-of-2027-winter-term-classes-aef4": 2
   },
   "pipeline": {
     "approved": 106,
     "configured": 118,
-    "failing": 2,
+    "failing": 1,
     "held_for_review": 30,
     "last_run": "2026-12-05",
-    "listings": 202,
-    "runnable": 48
+    "listings": 199,
+    "runnable": 47
   },
   "sources": {
     "accelerator-centre-tribe": {
@@ -507,11 +510,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 504,
+      "last_nonzero": 506,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 504,
+      "raw_count": 506,
       "refused": false
     },
     "carleton-career-events-api": {
@@ -568,15 +571,15 @@
     },
     "fsu-events-ics": {
       "consecutive_failures": 0,
-      "count": 1,
+      "count": 0,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 8,
+      "last_nonzero": 7,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 8,
+      "raw_count": 7,
       "refused": false
     },
     "hackathon:bearhacks": {
@@ -749,14 +752,14 @@
       "refused": false
     },
     "hackathon:global-game-jam-site-game-development-program": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "count": 0,
-      "error": "https://educationnewscanada.com/article/education/region/ontario/27/745152/niagara-collegejanuary-28-2019-gamers-unite-at-niagara-college-for-fourth-annual-global-game-jam.html: disallowed by robots.txt",
+      "error": null,
       "fingerprint": null,
-      "healthy_streak": 0,
+      "healthy_streak": 1,
       "last_nonzero": 1,
-      "last_ok": "2026-12-04",
-      "ok": false,
+      "last_ok": "2026-12-05",
+      "ok": true,
       "prev_fingerprint": null,
       "raw_count": 1,
       "refused": false
@@ -1209,11 +1212,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 96,
+      "last_nonzero": 95,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 96,
+      "raw_count": 95,
       "refused": false
     },
     "loyalist-events-tribe": {
@@ -1244,15 +1247,15 @@
     },
     "luma-careerin-tech-society": {
       "consecutive_failures": 0,
-      "count": 15,
+      "count": 12,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 15,
+      "last_nonzero": 12,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 15,
+      "raw_count": 12,
       "refused": false
     },
     "luma-ottawa-tech-thursday": {
@@ -1386,7 +1389,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 99,
+      "consecutive_failures": 100,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-05&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1417,11 +1420,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 24,
+      "last_nonzero": 25,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 24,
+      "raw_count": 25,
       "refused": false
     },
     "scotiabank-campus-events": {
@@ -1517,15 +1520,15 @@
     },
     "uoguelph-gryphlife-campusgroups-ics": {
       "consecutive_failures": 0,
-      "count": 5,
+      "count": 4,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 762,
+      "last_nonzero": 756,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 762,
+      "raw_count": 756,
       "refused": false
     },
     "uoguelph-news-events-tribe": {
@@ -1625,11 +1628,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 203,
+      "last_nonzero": 198,
       "last_ok": "2026-12-05",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 203,
+      "raw_count": 198,
       "refused": false
     },
     "western-events-json": {

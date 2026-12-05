@@ -157,7 +157,7 @@
     }
   ],
   "start": "2026-11-30T00:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Hackathon by UNHACK (YSpace Lassonde) in Toronto for women and non-binary students.",
   "tags": [
     "women_nonbinary"
