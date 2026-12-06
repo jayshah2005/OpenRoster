@@ -8,29 +8,22 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-05T19:00:00Z",
+  "end": "2026-12-05T18:00:00Z",
   "first_seen": "2026-10-24T16:53:41.410358Z",
   "geo": {
-    "lat": 49.3286,
-    "lon": -123.16019,
+    "lat": 49.26636,
+    "lon": -122.95263,
     "source": "gazetteer"
   },
-  "history": [
-    {
-      "at": "2026-11-29T20:31:48.005730Z",
-      "field": "start",
-      "new": "2026-12-05T17:00:00+00:00",
-      "old": "2026-12-05T18:00:00+00:00"
-    }
-  ],
-  "id": "2026-12-careerin-tech-societ-west-vancouver-tech-community-coffee-meetup-aeff",
+  "history": [],
+  "id": "2026-12-careerin-tech-societ-burnaby-tech-community-coffee-meetup-dc18",
   "last_seen": "2026-12-05T07:46:25.036472Z",
   "last_verified": "2026-12-05T07:46:25.036472Z",
   "location": {
-    "city": "West Vancouver",
+    "city": "Burnaby",
     "country": "CA",
     "region": "CA-BC",
-    "venue_name": "Tesla West Vancouver - Park Royal, 860 Main St D3, West Vancouver, BC V7T 2Z3, Canada"
+    "venue_name": "Waves Coffee House - Kingsway, 4250 Kingsway #1, Burnaby, BC V5H 4T7, Canada"
   },
   "mode": "unknown",
   "near_schools": [],
@@ -40,7 +33,7 @@
   "organizer": "Careerin Tech Society (Luma iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://luma.com/WestVanTechCoffee2026Dec5"
+    "url": "https://luma.com/BurnabyTechCoffee2026Dec5"
   },
   "review": null,
   "roles": [
@@ -56,21 +49,21 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "luma-careerin-tech-society:582022ad2af5",
+  "series_id": "luma-careerin-tech-society:c25cd32135a1",
   "sources": [
     {
       "adapter": "ics",
       "fetched_at": "2026-12-05T07:46:25.036472Z",
       "source_id": "luma-careerin-tech-society",
-      "url": "https://luma.com/WestVanTechCoffee2026Dec5"
+      "url": "https://luma.com/BurnabyTechCoffee2026Dec5"
     }
   ],
-  "start": "2026-12-05T17:00:00Z",
-  "status": "moved",
-  "summary": "Networking event by Careerin Tech Society (Luma iCal) in West Vancouver.",
+  "start": "2026-12-05T16:00:00Z",
+  "status": "past",
+  "summary": "Networking event by Careerin Tech Society (Luma iCal) in Burnaby.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "West Vancouver Tech Community Coffee Meetup",
+  "title": "Burnaby Tech Community Coffee Meetup",
   "travel_support": {
     "note": null,
     "stated": false

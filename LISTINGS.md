@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-185 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+183 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -10,9 +10,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Nov 1 | [Fall Engineering Outreach Programs](https://openroster-seven.vercel.app/o/2026-11-u-of-t-central-event-fall-engineering-outreach-programs-9ef4/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
-| Not listed | Dec 5 | [Burnaby Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-burnaby-tech-community-coffee-meetup-dc18/) | Careerin Tech Society (Luma iCal) | Networking | Burnaby, BC | attend |
-| Not listed | Dec 5 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-richmond-tech-community-coffee-meetup-5315/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
-| Not listed | Dec 5 | [West Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-west-vancouver-tech-community-coffee-meetup-aeff/) | Careerin Tech Society (Luma iCal) | Networking | West Vancouver, BC | attend |
 | Not listed | Dec 7 | [Generative AI Community of Practice (December)](https://openroster-seven.vercel.app/o/2026-12-western-university-e-generative-ai-community-of-practice-december-db38/) | Western University events calendar (iCal) | Workshop | London, ON | attend |
 | Not listed | Dec 7 | [Master’s Research Paper Presentation • Artificial Intelligence \| Machine Learning • Context Compaction for Coding Agents: A Survey](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-research-paper-presentation-artificial-i-1229/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 7 | [Free Application Day](https://openroster-seven.vercel.app/o/2026-12-loyalist-college-eve-free-application-day-aa57/) | Loyalist College events (Tribe) | Networking | Belleville, ON | attend |
@@ -160,6 +157,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 10 | [Interviewing 101](https://openroster-seven.vercel.app/o/2027-02-bmo-interviewing-101-7301/) | BMO | Workshop | Online | attend |
 | Not listed | Feb 10 | [Mature Student Webinar: Exploring Flexible Learning Options at Durham College](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-mature-student-webinar-exploring-flexible-learnin-33f5/) | Durham College events calendar | Workshop | Online | attend |
 | Not listed | Feb 11 | [2027 Job Fair – Whitby Campus](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-2027-job-fair-whitby-campus-9c18/) | Durham College events calendar | Career fair | Whitby, ON | attend |
+| Not listed | Feb 13 | [MakeUofT](https://openroster-seven.vercel.app/o/2027-02-makeuoft-5c89/) | MakeUofT | Hackathon | Toronto, ON | attend |
 | Not listed | Feb 13 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-22a4/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Feb 15 | [Winter Job Shadow Program Mentorship Sessions (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-winter-job-shadow-program-mentorship-sessions-fas-ae4d/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Feb 18 | [AI Build Day](https://openroster-seven.vercel.app/o/2027-02-wetech-alliance-ai-build-day-d066/) | WEtech Alliance | Info session | Windsor, | attend |

@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-career-education-interested-in-spending-summer-2027-at-bmo-50ef",
-  "last_seen": "2026-12-05T07:46:25.036472Z",
-  "last_verified": "2026-12-05T07:46:25.036472Z",
+  "last_seen": "2026-12-06T07:33:30.634890Z",
+  "last_verified": "2026-12-06T07:33:30.634890Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -49,13 +49,13 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-05T07:46:25.036472Z",
+      "fetched_at": "2026-12-06T07:33:30.634890Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/338579"
     },
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-05T07:46:25.036472Z",
+      "fetched_at": "2026-12-06T07:33:30.634890Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/338580"
     }
