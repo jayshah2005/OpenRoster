@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-40c4",
-  "last_seen": "2026-12-06T07:33:30.634890Z",
-  "last_verified": "2026-12-06T07:33:30.634890Z",
+  "last_seen": "2026-12-07T08:12:04.125840Z",
+  "last_verified": "2026-12-07T08:12:04.125840Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-06T07:33:30.634890Z",
+      "fetched_at": "2026-12-07T08:12:04.125840Z",
       "source_id": "uwaterloo-cs-events-ics",
       "url": "https://uwaterloo.ca/computer-science/events/phd-seminar-artificial-intelligence-machine-learning-contracts-for-agentic-delegation"
     }

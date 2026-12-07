@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-183 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+184 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 8 | [ChemE Master of Engineering (MEng) Online Application Support Drop-In](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-8de9/) | U of T central events aggregator | Other | Online | attend |
 | Not listed | Dec 8 | [Last Day of Engineering Fall Classes](https://openroster-seven.vercel.app/o/2026-12-u-of-t-engineering-u-last-day-of-engineering-fall-classes-86f7/) | U of T Engineering undergraduate events (incl. PEY Co-op) | Other | TBA | attend |
 | Not listed | Dec 8 | [AI Fundamentals: Concepts and Guiding Principles](https://openroster-seven.vercel.app/o/2026-12-western-university-e-ai-fundamentals-concepts-and-guiding-principles-0d6f/) | Western University events calendar (iCal) | Other | London, ON | attend |
+| Not listed | Dec 8 | [AI at Work \| Practical AI Skills Workshop for SME’s](https://openroster-seven.vercel.app/o/2026-12-wetech-alliance-even-ai-at-work-practical-ai-skills-workshop-for-sme-s-0ca8/) | WEtech Alliance events (Windsor-Essex) | Info session | Toronto, ON | attend |
 | Not listed | Dec 8 | [PhD Seminar • Artificial Intelligence \| Machine Learning • Contracts for Agentic Delegation](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-40c4/) | Cheriton School of Computer Science events (iCal) | Tech talk | Online | attend |
 | Not listed | Dec 8 | [Centre for Theoretical Neuroscience Seminar • Inhibitory Control of Flexible Visual Perception](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-centre-for-theoretical-neuroscience-seminar-inhib-e3e3/) | Cheriton School of Computer Science events (iCal) | Tech talk | Waterloo, ON | attend |
 | Not listed | Dec 8 | [Public Lecture: AI and Mathematics - The Lighthouse, the Oracle, and the Centaur](https://openroster-seven.vercel.app/o/2026-12-western-university-e-public-lecture-ai-and-mathematics-the-lighthouse-c3ac/) | Western University events calendar (iCal) | Tech talk | London, ON | attend |
