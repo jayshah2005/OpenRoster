@@ -2,12 +2,11 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-184 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+186 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Oct 22 | [Fall Job Shadow Program Mentorship Sessions (FASS & FPGA)](https://openroster-seven.vercel.app/o/2026-10-carleton-career-serv-fall-job-shadow-program-mentorship-sessions-fass-d312/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
-| Not listed | Nov 1 | [Fall Engineering Outreach Programs](https://openroster-seven.vercel.app/o/2026-11-u-of-t-central-event-fall-engineering-outreach-programs-9ef4/) | U of T central events aggregator | Other | TBA | attend |
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Nov 28 | [Pixel Forge Mega Jam](https://openroster-seven.vercel.app/o/2026-11-pixel-forge-mega-jam-d2b3/) | Pixel Forge Mega Jam | Hackathon | Online | attend |
 | Not listed | Dec 7 | [Generative AI Community of Practice (December)](https://openroster-seven.vercel.app/o/2026-12-western-university-e-generative-ai-community-of-practice-december-db38/) | Western University events calendar (iCal) | Workshop | London, ON | attend |
@@ -39,8 +38,9 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 10 | [Landing an Interview](https://openroster-seven.vercel.app/o/2026-12-women-in-business-an-landing-an-interview-ea1b/) | Women in Business and Technology (TRC) | Workshop | Oakville, ON | attend |
 | Not listed | Dec 10 | [Vancouver Tech Community: Connect](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-vancouver-tech-community-connect-7fad/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Dec 11 | [CareNext Collective: When AI Changes the Work - Lessons from Those Who Led the Way](https://openroster-seven.vercel.app/o/2026-12-university-of-waterl-carenext-collective-when-ai-changes-the-work-less-62ad/) | University of Waterloo central events calendar (WCMS iCal) | Other | TBA | attend |
+| Not listed | Dec 11 | [Poster Session: Conversational AI Design and Uses](https://openroster-seven.vercel.app/o/2026-12-western-university-e-poster-session-conversational-ai-design-and-uses-9f2b/) | Western University events calendar (iCal) | Other | ON | attend |
 | Not listed | Dec 12 | [Hack Peel](https://openroster-seven.vercel.app/o/2026-12-hack-peel-26d6/) | Hack Peel | Hackathon | Mississauga, ON | attend |
-| Not listed | Dec 12 | [Black Boys Code Windsor \| Precision in Motion](https://openroster-seven.vercel.app/o/2026-12-black-boys-code-windsor-precision-in-motion-8faa/) | Black Boys Code | Info session | Windsor, ON | attend |
+| Not listed | Dec 12 | [Black Boys Code \| Precision in Motion](https://openroster-seven.vercel.app/o/2026-12-black-boys-code-windsor-precision-in-motion-8faa/) | Black Boys Code | Workshop | Windsor, ON | attend |
 | Not listed | Dec 12 | [Squamish Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-squamish-tech-community-coffee-meetup-8b8e/) | Careerin Tech Society (Luma iCal) | Networking | Squamish, BC | attend |
 | Not listed | Dec 12 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-vancouver-tech-community-coffee-meetup-5f0e/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
@@ -94,6 +94,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 13 | [Prepare for the Fair: Optimizing Your Networking Strategies and LinkedIn Profile](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-prepare-for-the-fair-optimizing-your-networking-s-79bf/) | Carleton Career Services events (WordPress REST) | Networking | Ottawa, ON | attend |
 | Not listed | Jan 13 | [Company Info Session – MLA Summer 2027 Cohort](https://openroster-seven.vercel.app/o/2027-01-vector-institute-eve-mla-program-14-cohort-company-cfp-info-session-1429/) | Vector Institute events (The Events Calendar REST) | Info session | Online | attend |
 | Not listed | Jan 13 | [Mature Student Webinar: How to Qualify for College as a Mature Student](https://openroster-seven.vercel.app/o/2027-01-durham-college-event-mature-student-webinar-how-to-qualify-for-college-7b81/) | Durham College events calendar | Info session | Online | attend |
+| Not listed | Jan 13 | [MBG Presents: Let's Talk Co-op & Work Study](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-mbg-presents-let-s-talk-co-op-work-study-1e78/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | TBA | attend |
 | Jan 13 | Nov 18 | [Siemens Healthineers Innovation Think Tank](https://openroster-seven.vercel.app/o/2026-11-brock-linc-siemens-healthineers-innovation-think-tank-b8e0/) | Brock LINC | Other | St. Catharines, ON | attend |
 | Not listed | Jan 14 | [Prepare for the Fair: Resume and Cover Letter Clinic](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-prepare-for-the-fair-resume-and-cover-letter-clin-e488/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Jan 14 | [Call for Participation – Enabling Canada’s AI Advantage on Sovereign AI Roundtable](https://openroster-seven.vercel.app/o/2027-01-vector-institute-eve-call-for-participation-enabling-canada-s-ai-advan-0bc6/) | Vector Institute events (The Events Calendar REST) | Info session | Online | attend |
@@ -148,6 +149,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 2 | [BMO: Meet our team](https://openroster-seven.vercel.app/o/2027-02-career-education-bmo-meet-our-team-ab7a/) | Career Education | Info session | St. Catharines, ON | attend |
 | Not listed | Feb 2 | [From Cringe to Confident: Mastering Your Personal Pitch (Oshawa)](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-from-cringe-to-confident-mastering-your-personal-61dd/) | Durham College events calendar | Other | Oshawa, ON | attend |
 | Not listed | Feb 3 | [Winter Career & Networking Fair](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-winter-career-networking-fair-be20/) | Carleton Career Services events (WordPress REST) | Networking | Ottawa, ON | attend |
+| Not listed | Feb 3 | [Brock University Teacher Recruitment Fair - Winter 2027](https://openroster-seven.vercel.app/o/2027-02-career-education-brock-university-teacher-recruitment-fair-winter-2-bb6d/) | Career Education | Career fair | Burlington, ON | attend |
 | Not listed | Feb 4 | [2027 Job Fair – Oshawa Campus](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-2027-job-fair-oshawa-campus-b2a6/) | Durham College events calendar | Career fair | Oshawa, ON | attend |
 | Not listed | Feb 4 | [Learn how to build a great resume](https://openroster-seven.vercel.app/o/2027-02-bmo-learn-how-to-build-a-great-resume-5a45/) | BMO | Workshop | Online | attend |
 | Not listed | Feb 5 | [Deadline to Submit Mentorship Requests for Winter Job Shadow Program (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-deadline-to-submit-mentorship-requests-for-winter-0edc/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |

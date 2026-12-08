@@ -24,8 +24,8 @@
     }
   ],
   "id": "2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-20-2-00-d41b",
-  "last_seen": "2026-12-07T08:12:04.125840Z",
-  "last_verified": "2026-12-07T08:12:04.125840Z",
+  "last_seen": "2026-12-08T02:00:12.555006Z",
+  "last_verified": "2026-12-08T02:00:12.555006Z",
   "location": {
     "city": "London",
     "country": "CA",
@@ -81,7 +81,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-07T08:12:04.125840Z",
+      "fetched_at": "2026-12-08T02:00:12.555006Z",
       "source_id": "algonquin-sa-events",
       "url": "https://www.algonquinsa.com/event/o-christmas-tea-a-british-comedy-december-20/"
     }

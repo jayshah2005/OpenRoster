@@ -213,11 +213,23 @@
       "field": "start",
       "new": "2027-01-22T10:00:00-05:00",
       "old": "2027-01-21T10:00:00-05:00"
+    },
+    {
+      "at": "2026-12-08T02:00:12.555006Z",
+      "field": "start",
+      "new": "2027-01-21T10:00:00-05:00",
+      "old": "2027-01-22T10:00:00-05:00"
+    },
+    {
+      "at": "2026-12-08T02:00:12.555006Z",
+      "field": "start",
+      "new": "2027-01-22T10:00:00-05:00",
+      "old": "2027-01-21T10:00:00-05:00"
     }
   ],
   "id": "2027-01-career-education-experience-expo-resume-cv-review-drop-in-f741",
-  "last_seen": "2026-12-07T08:12:04.125840Z",
-  "last_verified": "2026-12-07T08:12:04.125840Z",
+  "last_seen": "2026-12-08T02:00:12.555006Z",
+  "last_verified": "2026-12-08T02:00:12.555006Z",
   "location": {
     "city": "St. Catharines",
     "country": "CA",
@@ -333,13 +345,13 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-07T08:12:04.125840Z",
+      "fetched_at": "2026-12-08T02:00:12.555006Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/338894"
     },
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-07T08:12:04.125840Z",
+      "fetched_at": "2026-12-08T02:00:12.555006Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/338895"
     }

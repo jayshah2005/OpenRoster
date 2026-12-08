@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2026-12-careerin-tech-societ-vancouver-tech-community-coffee-meetup-5f0e",
-  "last_seen": "2026-12-07T08:12:04.125840Z",
-  "last_verified": "2026-12-07T08:12:04.125840Z",
+  "last_seen": "2026-12-08T02:00:12.555006Z",
+  "last_verified": "2026-12-08T02:00:12.555006Z",
   "location": {
     "city": "Vancouver",
     "country": "CA",
@@ -53,7 +53,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-07T08:12:04.125840Z",
+      "fetched_at": "2026-12-08T02:00:12.555006Z",
       "source_id": "luma-careerin-tech-society",
       "url": "https://luma.com/VanTechCoffee2026Dec12"
     }
