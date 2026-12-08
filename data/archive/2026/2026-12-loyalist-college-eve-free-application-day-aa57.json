@@ -80,7 +80,7 @@
     }
   ],
   "start": "2026-12-07T15:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Free hybrid networking event by Loyalist College events (Tribe) in Belleville for high-school students.",
   "tags": [],
   "timezone": "America/Toronto",

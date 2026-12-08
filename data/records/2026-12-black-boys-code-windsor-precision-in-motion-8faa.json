@@ -42,7 +42,7 @@
   "organizer": "Black Boys Code",
   "registration": {
     "route": "public_link",
-    "url": "https://www.wetech-alliance.com/event/black-boys-code-precision-in-motion/"
+    "url": "https://www.eventbrite.ca/e/black-boys-code-windsor-precision-in-motion-tickets-2005429664110?aff=erelpanelorg"
   },
   "review": null,
   "roles": [
@@ -75,15 +75,15 @@
   ],
   "start": "2026-12-12T11:00:00-05:00",
   "status": "scheduled",
-  "summary": "Free workshop by Black Boys Code in Windsor. Beginners welcome.",
+  "summary": "Free info session by Black Boys Code in Windsor. Beginners welcome.",
   "tags": [
     "beginner_friendly"
   ],
   "timezone": "America/Detroit",
-  "title": "Black Boys Code | Precision in Motion",
+  "title": "Black Boys Code Windsor | Precision in Motion",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "workshop"
+  "type": "info_session"
 }
