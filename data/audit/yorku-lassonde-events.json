@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-07T23:16:50.475014+00:00",
-  "dated_items_in_html": 13,
+  "checked": "2026-12-08T21:34:27.889571+00:00",
+  "dated_items_in_html": 12,
   "feeds": [
     "https://lassonde.yorku.ca/ical/"
   ],
   "http_status": 200,
-  "jsonld_events": 11,
+  "jsonld_events": 10,
   "known_verdict": null,
   "login_wall": false,
   "platform": "ics",
