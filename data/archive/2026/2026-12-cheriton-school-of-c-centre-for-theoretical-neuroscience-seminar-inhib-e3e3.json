@@ -6,26 +6,26 @@
     "note": null
   },
   "eligibility": [
-    "grad"
+    "unknown"
   ],
-  "end": "2026-12-08T12:00:00-05:00",
-  "first_seen": "2026-11-04T19:45:46.604144Z",
+  "end": "2026-12-08T16:30:00-05:00",
+  "first_seen": "2026-12-03T07:21:01.524602Z",
   "geo": {
     "lat": 43.4668,
     "lon": -80.51639,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-cheriton-school-of-c-phd-defence-scientific-computation-generative-pre-d0c3",
-  "last_seen": "2026-11-13T06:46:50.073219Z",
-  "last_verified": "2026-11-13T06:46:50.073219Z",
+  "id": "2026-12-cheriton-school-of-c-centre-for-theoretical-neuroscience-seminar-inhib-e3e3",
+  "last_seen": "2026-12-08T02:00:12.555006Z",
+  "last_verified": "2026-12-08T02:00:12.555006Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Hybrid: DC 2314 | Online PhD defence Waterloo "
+    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West DC 1304 Waterloo ON N2L 3G1 Canada"
   },
-  "mode": "hybrid",
+  "mode": "unknown",
   "near_schools": [
     {
       "km": 1.2,
@@ -106,19 +106,9 @@
   "organizer": "Cheriton School of Computer Science events (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://uwaterloo.ca/computer-science/events/phd-defence-scientific-computation-generative-predictive-coding-a-closer-look-into-the-brain-like-network"
+    "url": "https://uwaterloo.ca/computer-science/events/centre-theoretical-neuroscience-seminar-inhibitory-control-of-flexible-visual-perception"
   },
-  "review": {
-    "evidence": [
-      {
-        "text": "missing from the last 2 successful fetches",
-        "url": "https://uwaterloo.ca/computer-science/events/phd-defence-scientific-computation-generative-predictive-coding-a-closer-look-into-the-brain-like-network"
-      }
-    ],
-    "reasons": [
-      "no longer listed by its source (possibly cancelled or moved)"
-    ]
-  },
+  "review": null,
   "roles": [
     {
       "closes": null,
@@ -132,24 +122,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "uwaterloo-cs-events-ics:b2c88ea18f91",
+  "series_id": "uwaterloo-cs-events-ics:97e4413c7f47",
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-11-13T06:46:50.073219Z",
+      "fetched_at": "2026-12-08T02:00:12.555006Z",
       "source_id": "uwaterloo-cs-events-ics",
-      "url": "https://uwaterloo.ca/computer-science/events/phd-defence-scientific-computation-generative-predictive-coding-a-closer-look-into-the-brain-like-network"
+      "url": "https://uwaterloo.ca/computer-science/events/centre-theoretical-neuroscience-seminar-inhibitory-control-of-flexible-visual-perception"
     }
   ],
-  "start": "2026-12-08T09:00:00-05:00",
-  "status": "needs_review",
-  "summary": "Hybrid event by Cheriton School of Computer Science events (iCal) in Waterloo for graduate students.",
+  "start": "2026-12-08T15:30:00-05:00",
+  "status": "past",
+  "summary": "Tech talk by Cheriton School of Computer Science events (iCal) in Waterloo.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "PhD Defence • Scientific Computation • Generative Predictive Coding: A Closer Look into the Brain-Like Network",
+  "title": "Centre for Theoretical Neuroscience Seminar • Inhibitory Control of Flexible Visual Perception",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "other"
+  "type": "tech_talk"
 }

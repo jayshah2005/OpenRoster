@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-11-28T09:30:00Z",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Online hackathon by Pixel Forge Mega Jam for mostly high-school students.",
   "tags": [
     "mostly_high_school"
