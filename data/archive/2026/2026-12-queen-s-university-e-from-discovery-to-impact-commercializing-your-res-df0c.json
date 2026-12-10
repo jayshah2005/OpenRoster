@@ -76,7 +76,7 @@
     }
   ],
   "start": "2026-12-09T14:30:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Event by Queen's University events calendar (RSS) in Kingston for graduate students.",
   "tags": [],
   "timezone": "America/Toronto",

@@ -156,7 +156,7 @@
     }
   ],
   "start": "2026-12-09T10:00:00-05:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Free event by First Year Office in Toronto for first-year students.",
   "tags": [
     "first_year"

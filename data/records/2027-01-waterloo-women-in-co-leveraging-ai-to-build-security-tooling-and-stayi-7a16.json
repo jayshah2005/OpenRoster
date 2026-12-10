@@ -52,6 +52,12 @@
       "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "uwaterloo-wics-events-ics",
       "url": "https://uwaterloo.ca/women-in-computer-science/events/leveraging-ai-build-security-tooling-and-staying-employed"
+    },
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-10T22:45:54.910748Z",
+      "source_id": "uwaterloo-wics-events-ics",
+      "url": "https://uwaterloo.ca/women-in-computer-science/events/wics-x-okta-leveraging-ai-build-security-tooling-and-staying"
     }
   ],
   "start": "2027-01-21T16:30:00-05:00",

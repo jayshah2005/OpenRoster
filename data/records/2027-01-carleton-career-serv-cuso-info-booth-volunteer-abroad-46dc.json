@@ -1,0 +1,80 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-12T15:00:00-05:00",
+  "first_seen": "2026-12-10T22:45:54.910748Z",
+  "geo": {
+    "lat": 49.88505,
+    "lon": -97.26952,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-01-carleton-career-serv-cuso-info-booth-volunteer-abroad-46dc",
+  "last_seen": "2026-12-10T22:45:54.910748Z",
+  "last_verified": "2026-12-10T22:45:54.910748Z",
+  "location": {
+    "city": "Booth",
+    "country": "CA",
+    "region": "CA-MB",
+    "venue_name": "NN"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "api"
+  ],
+  "organizer": "Carleton Career Services events (WordPress REST)",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://carleton.ca/career/event/cuso-info-booth-volunteer-abroad/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    },
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "volunteer",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "carleton"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-10T22:45:54.910748Z",
+      "source_id": "carleton-career-events-api",
+      "url": "https://carleton.ca/career/event/cuso-info-booth-volunteer-abroad/"
+    }
+  ],
+  "start": "2027-01-12T09:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by Carleton Career Services events (WordPress REST) in Booth. Also looking for volunteers.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "CUSO Info Booth – Volunteer Abroad",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

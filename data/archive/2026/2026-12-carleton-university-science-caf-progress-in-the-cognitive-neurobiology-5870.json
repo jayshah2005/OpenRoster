@@ -8,22 +8,22 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-09T14:55:00-05:00",
-  "first_seen": "2026-12-08T18:27:26.589833Z",
+  "end": "2026-12-09T20:00:00-05:00",
+  "first_seen": "2026-10-29T22:45:46.003761Z",
   "geo": {
     "lat": 45.41117,
     "lon": -75.69812,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-carleton-s-master-s-in-cognitive-science-info-sess-772e",
+  "id": "2026-12-carleton-university-science-caf-progress-in-the-cognitive-neurobiology-5870",
   "last_seen": "2026-12-09T11:22:49.861360Z",
   "last_verified": "2026-12-09T11:22:49.861360Z",
   "location": {
     "city": "Ottawa",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "DT"
+    "venue_name": "False"
   },
   "mode": "unknown",
   "near_schools": [
@@ -47,10 +47,10 @@
   "obtained_via": [
     "api"
   ],
-  "organizer": "Carleton School of Computer Science events (WordPress REST)",
+  "organizer": "Carleton University central events (WordPress REST)",
   "registration": {
     "route": "public_link",
-    "url": "https://carleton.ca/scs/event/carletons-masters-in-cognitive-science-info-session-2/"
+    "url": "https://events.carleton.ca/event/science-cafe-progress-in-the-cognitive-neurobiology-of-the-human-imagination-from-australopithecus-to-ai/"
   },
   "review": null,
   "roles": [
@@ -71,19 +71,19 @@
     {
       "adapter": "api",
       "fetched_at": "2026-12-09T11:22:49.861360Z",
-      "source_id": "carleton-scs-events-api",
-      "url": "https://carleton.ca/scs/event/carletons-masters-in-cognitive-science-info-session-2/"
+      "source_id": "carleton-events-api",
+      "url": "https://events.carleton.ca/event/science-cafe-progress-in-the-cognitive-neurobiology-of-the-human-imagination-from-australopithecus-to-ai/"
     }
   ],
-  "start": "2026-12-09T14:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Info session by Carleton School of Computer Science events (WordPress REST) in Ottawa.",
+  "start": "2026-12-09T18:30:00-05:00",
+  "status": "past",
+  "summary": "Event by Carleton University central events (WordPress REST) in Ottawa.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Carleton’s Master’s in Cognitive Science Info Session",
+  "title": "Science Café – Progress in the Cognitive Neurobiology of the Human Imagination: From Australopithecus to AI",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "info_session"
+  "type": "other"
 }

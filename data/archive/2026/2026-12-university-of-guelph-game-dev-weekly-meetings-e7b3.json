@@ -6,30 +6,30 @@
     "note": null
   },
   "eligibility": [
-    "unknown"
+    "open_to_all"
   ],
-  "end": "2026-12-10T01:00:00Z",
-  "first_seen": "2026-10-24T16:53:41.410358Z",
+  "end": "2026-12-09T22:30:00Z",
+  "first_seen": "2026-10-27T05:06:07.386213Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-waterloo-tech-adjace-civictechwr-hacknight-c9cd",
+  "id": "2026-12-university-of-guelph-game-dev-weekly-meetings-e7b3",
   "last_seen": "2026-12-09T11:22:49.861360Z",
   "last_verified": "2026-12-09T11:22:49.861360Z",
   "location": {
     "city": null,
     "country": null,
     "region": null,
-    "venue_name": "https://luma.com/event/evt-RdnEh0echAwOCYB"
+    "venue_name": "Sign in to download the location"
   },
   "mode": "unknown",
   "near_schools": [],
   "obtained_via": [
     "ics"
   ],
-  "organizer": "Waterloo Tech (+adjacent) Events (Luma iCal)",
+  "organizer": "University of Guelph GryphLife (CampusGroups) public iCal",
   "registration": {
     "route": "public_link",
-    "url": "https://luma.com/t5upy7ig"
+    "url": "https://uoguelph.campusgroups.com/rsvp?id=379901"
   },
   "review": null,
   "roles": [
@@ -45,24 +45,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "luma-waterloo-tech-adjacent-events:b410acd8dced",
+  "series_id": "uoguelph-gryphlife-campusgroups-ics:86f327550649",
   "sources": [
     {
       "adapter": "ics",
       "fetched_at": "2026-12-09T11:22:49.861360Z",
-      "source_id": "luma-waterloo-tech-adjacent-events",
-      "url": "https://luma.com/t5upy7ig"
+      "source_id": "uoguelph-gryphlife-campusgroups-ics",
+      "url": "https://uoguelph.campusgroups.com/rsvp?id=379901"
     }
   ],
-  "start": "2026-12-09T23:00:00Z",
-  "status": "scheduled",
-  "summary": "Hackathon by Waterloo Tech (+adjacent) Events (Luma iCal).",
+  "start": "2026-12-09T21:30:00Z",
+  "status": "past",
+  "summary": "Event by University of Guelph GryphLife (CampusGroups) public iCal.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "CivicTechWR Hacknight",
+  "title": "Game Dev Weekly Meetings",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "hackathon"
+  "type": "other"
 }

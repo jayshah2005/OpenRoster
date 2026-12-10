@@ -6,24 +6,24 @@
     "note": null
   },
   "eligibility": [
-    "grad"
+    "unknown"
   ],
-  "end": "2026-12-09T13:00:00-05:00",
-  "first_seen": "2026-11-18T20:38:04.549794Z",
+  "end": "2026-12-22T10:30:00-05:00",
+  "first_seen": "2026-12-10T22:45:54.910748Z",
   "geo": {
     "lat": 43.4668,
     "lon": -80.51639,
     "source": "gazetteer"
   },
   "history": [],
-  "id": "2026-12-cheriton-school-of-c-phd-defence-bioinformatics-machine-learning-repre-f47b",
-  "last_seen": "2026-11-27T08:34:34.824610Z",
-  "last_verified": "2026-11-27T08:34:34.824610Z",
+  "id": "2026-12-cheriton-school-of-c-master-s-thesis-presentation-cryptography-securit-928e",
+  "last_seen": "2026-12-10T22:45:54.910748Z",
+  "last_verified": "2026-12-10T22:45:54.910748Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
     "region": "CA-ON",
-    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Hybrid: DC 3317 | Online PhD defence Waterloo "
+    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Hybrid: DC 3317 | Online master’s thesis prese"
   },
   "mode": "hybrid",
   "near_schools": [
@@ -106,19 +106,9 @@
   "organizer": "Cheriton School of Computer Science events (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://uwaterloo.ca/computer-science/events/phd-defence-bioinformatics-ml-representations-of-dna-sequences-from-species-identification-to-environmental-adaptation"
+    "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-crysp-linear-cost-constant-round-noise-sampling-in-three-party-computation"
   },
-  "review": {
-    "evidence": [
-      {
-        "text": "missing from the last 2 successful fetches",
-        "url": "https://uwaterloo.ca/computer-science/events/phd-defence-bioinformatics-ml-representations-of-dna-sequences-from-species-identification-to-environmental-adaptation"
-      }
-    ],
-    "reasons": [
-      "no longer listed by its source (possibly cancelled or moved)"
-    ]
-  },
+  "review": null,
   "roles": [
     {
       "closes": null,
@@ -132,21 +122,21 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "uwaterloo-cs-events-ics:6d9e27c0dcc6",
+  "series_id": "uwaterloo-cs-events-ics:b5decdd3b33c",
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-11-27T08:34:34.824610Z",
+      "fetched_at": "2026-12-10T22:45:54.910748Z",
       "source_id": "uwaterloo-cs-events-ics",
-      "url": "https://uwaterloo.ca/computer-science/events/phd-defence-bioinformatics-ml-representations-of-dna-sequences-from-species-identification-to-environmental-adaptation"
+      "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-crysp-linear-cost-constant-round-noise-sampling-in-three-party-computation"
     }
   ],
-  "start": "2026-12-09T10:00:00-05:00",
-  "status": "needs_review",
-  "summary": "Hybrid event by Cheriton School of Computer Science events (iCal) in Waterloo for graduate students.",
+  "start": "2026-12-22T09:30:00-05:00",
+  "status": "scheduled",
+  "summary": "Hybrid event by Cheriton School of Computer Science events (iCal) in Waterloo.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "PhD Defence • Bioinformatics • Machine Learning Representations of DNA Sequences: From Species Identification to Environmental Adaptation",
+  "title": "Master’s Thesis Presentation • Cryptography, Security, and Privacy (CrySP) • Linear-Cost, Constant-Round Noise Sampling in Three-Party Computation",
   "travel_support": {
     "note": null,
     "stated": false

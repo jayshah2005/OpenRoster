@@ -1,0 +1,89 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-18T14:30:00-05:00",
+  "first_seen": "2026-12-10T22:45:54.910748Z",
+  "geo": {
+    "lat": 45.41117,
+    "lon": -75.69812,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-01-carleton-university-cuids-distinguished-speaker-series-machine-learnin-ac48",
+  "last_seen": "2026-12-10T22:45:54.910748Z",
+  "last_verified": "2026-12-10T22:45:54.910748Z",
+  "location": {
+    "city": "Ottawa",
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "HP"
+  },
+  "mode": "unknown",
+  "near_schools": [
+    {
+      "km": 1.8,
+      "school_id": "uottawa"
+    },
+    {
+      "km": 2.6,
+      "school_id": "carleton"
+    },
+    {
+      "km": 8.2,
+      "school_id": "algonquin"
+    },
+    {
+      "km": 85.1,
+      "school_id": "stlawrence"
+    }
+  ],
+  "obtained_via": [
+    "api"
+  ],
+  "organizer": "Carleton University central events (WordPress REST)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://events.carleton.ca/event/cuids-distinguished-speaker-series-machine-learning-and-human-ai-collaboration-for-health-systems-transformation/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-10T22:45:54.910748Z",
+      "source_id": "carleton-events-api",
+      "url": "https://events.carleton.ca/event/cuids-distinguished-speaker-series-machine-learning-and-human-ai-collaboration-for-health-systems-transformation/"
+    }
+  ],
+  "start": "2027-01-18T13:30:00-05:00",
+  "status": "scheduled",
+  "summary": "Tech talk by Carleton University central events (WordPress REST) in Ottawa.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "CUIDS Distinguished Speaker Series: Machine Learning and Human-AI Collaboration for Health Systems Transformation",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "tech_talk"
+}
