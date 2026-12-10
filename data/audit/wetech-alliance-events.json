@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-07T23:17:33.450053+00:00",
-  "dated_items_in_html": 3,
+  "checked": "2026-12-10T00:22:37.164416+00:00",
+  "dated_items_in_html": 1,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
@@ -8,7 +8,7 @@
   "login_wall": false,
   "platform": "tribe",
   "reasons": [
-    "terms page not readable: https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/futurpreneur-general-info-session-09-28-2026-2\\/2026-12-07\\/\\\": HTTP 404"
+    "terms page not readable: https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/jingle-mingle-holiday-business-expo-12-09-2026\\/\\\": HTTP 404"
   ],
   "robots": "allowed",
   "sitemaps": [
@@ -17,7 +17,7 @@
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": "https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/futurpreneur-general-info-session-09-28-2026-2\\/2026-12-07\\/\\\"",
+  "terms_url": "https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/jingle-mingle-holiday-business-expo-12-09-2026\\/\\\"",
   "url": "https://www.wetech-alliance.com/wp-json/tribe/events/v1/events",
   "verdict": "allowed"
 }

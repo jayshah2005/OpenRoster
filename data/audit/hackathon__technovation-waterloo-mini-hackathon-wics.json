@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T21:34:04.392430+00:00",
+  "checked": "2026-12-10T00:21:31.351802+00:00",
   "dated_items_in_html": 3,
   "feeds": [
     "https://uwaterloo.ca/women-in-computer-science/events/ical?date%5Bvalue%5D=12/08/2026"
@@ -10,7 +10,7 @@
   "login_wall": false,
   "platform": "ics",
   "reasons": [],
-  "robots": "no_robots",
+  "robots": "allowed",
   "sitemaps": [],
   "terms_forbid_automated": false,
   "terms_forbid_republish": false,
