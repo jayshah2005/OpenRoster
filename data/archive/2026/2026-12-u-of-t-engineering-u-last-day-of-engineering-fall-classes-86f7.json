@@ -8,11 +8,11 @@
   "eligibility": [
     "unknown"
   ],
-  "end": null,
-  "first_seen": "2026-11-26T21:32:12.522036Z",
+  "end": "2026-12-08T23:59:59-05:00",
+  "first_seen": "2026-10-24T16:53:41.410358Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-u-of-t-central-event-computer-science-project-showcase-b94e",
+  "id": "2026-12-u-of-t-engineering-u-last-day-of-engineering-fall-classes-86f7",
   "last_seen": "2026-12-08T02:00:12.555006Z",
   "last_verified": "2026-12-08T02:00:12.555006Z",
   "location": {
@@ -24,12 +24,12 @@
   "mode": "unknown",
   "near_schools": [],
   "obtained_via": [
-    "html"
+    "tribe"
   ],
-  "organizer": "U of T central events aggregator",
+  "organizer": "U of T Engineering undergraduate events (incl. PEY Co-op)",
   "registration": {
     "route": "public_link",
-    "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase"
+    "url": "https://undergrad.engineering.utoronto.ca/event/last-day-of-fall-classes/"
   },
   "review": null,
   "roles": [
@@ -48,18 +48,18 @@
   "series_id": null,
   "sources": [
     {
-      "adapter": "html",
+      "adapter": "tribe",
       "fetched_at": "2026-12-08T02:00:12.555006Z",
-      "source_id": "uoft-central-events",
-      "url": "https://www.artsci.utoronto.ca/events/computer-science-project-showcase"
+      "source_id": "uoft-engineering-undergrad-events",
+      "url": "https://undergrad.engineering.utoronto.ca/event/last-day-of-fall-classes/"
     }
   ],
-  "start": "2026-12-09T00:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Event by U of T central events aggregator.",
+  "start": "2026-12-08T00:00:00-05:00",
+  "status": "past",
+  "summary": "Event by U of T Engineering undergraduate events (incl. PEY Co-op).",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Computer Science Project Showcase",
+  "title": "Last Day of Engineering Fall Classes",
   "travel_support": {
     "note": null,
     "stated": false

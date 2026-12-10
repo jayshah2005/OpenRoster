@@ -35,7 +35,7 @@
       "url": "https://conuhacks.io"
     },
     {
-      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events Dec 9 Professional Development Workshop - From Discov",
+      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events There are no events scheduled at this time. Please ch",
       "key": "hackathon:cucai-canadian-undergraduate-conference-on-ai-run-by-qmind|hackathon:cucai-canadian-undergraduate-conference-on-ai-run-by-qmind",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",
@@ -57,7 +57,7 @@
       "url": "https://deerhacks.ca/"
     },
     {
-      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events Dec 9 Professional Development Workshop - From Discov",
+      "evidence": "Skip to main content (Press Enter) Outlook MyQueensU onQ Toggle navigation About Contact Us 557 Goodwin Hall Queen's University Kingston, Ontario, Canada K7L 2N8 Phone: (613) 533-6050 Give to Computing The School Student Life Outreach EDII Events There are no events scheduled at this time. Please ch",
       "key": "hackathon:designathon-queen-s-ux-club|hackathon:designathon-queen-s-ux-club",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",
@@ -243,11 +243,10 @@
       "url": "https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/wiki/view/7685/annual-hackathons"
     },
     {
-      "evidence": "Skip to content Skip to main navigation Skip to search Welcome to Brock University Information for Future students Current students International Co-op Professional and Continuing Studies Community partners Alumni and donors Academics Faculties & Departments Graduate Studies and Postdocs Teaching & ",
-      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|hackathon:spooky-game-jam-centre-for-digital-humanities",
+      "evidence": "",
+      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/|nodate|spooky game jam (centre for digital humanities)",
       "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
+        "site could not be fetched: https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/: HTTP 403"
       ],
       "source_id": "hackathon:spooky-game-jam-centre-for-digital-humanities",
       "title": "Spooky Game Jam (Centre for Digital Humanities)",
@@ -320,6 +319,12 @@
       "url": "https://www.winhacks.ca"
     }
   ],
-  "possible_duplicates": [],
+  "possible_duplicates": [
+    {
+      "existing": "2027-03-durham-college-event-own-the-room-interview-skills-oshawa-062d",
+      "new": "2027-03-durham-college-event-own-the-room-interview-skills-online-966f",
+      "score": 89.2
+    }
+  ],
   "role_calls": []
 }

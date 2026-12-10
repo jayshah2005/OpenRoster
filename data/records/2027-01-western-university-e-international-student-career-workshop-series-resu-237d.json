@@ -20,8 +20,8 @@
     }
   ],
   "id": "2027-01-western-university-e-international-student-career-workshop-series-resu-237d",
-  "last_seen": "2026-12-09T11:22:49.861360Z",
-  "last_verified": "2026-12-09T11:22:49.861360Z",
+  "last_seen": "2026-12-10T03:02:28.835513Z",
+  "last_verified": "2026-12-10T03:02:28.835513Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -57,13 +57,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-09T11:22:49.861360Z",
+      "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-09T11:22:49.861360Z",
+      "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/wi-international-student-career-workshop-series-resumes-cover-letters-creating-compelling-correspondence.html"
     }

@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2026-12-cheriton-school-of-c-phd-seminar-computer-graphics-real-time-subsurfac-e1f9",
-  "last_seen": "2026-12-09T11:22:49.861360Z",
-  "last_verified": "2026-12-09T11:22:49.861360Z",
+  "last_seen": "2026-12-10T03:02:28.835513Z",
+  "last_verified": "2026-12-10T03:02:28.835513Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
@@ -126,7 +126,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-09T11:22:49.861360Z",
+      "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "uwaterloo-cs-events-ics",
       "url": "https://uwaterloo.ca/computer-science/events/phd-seminar-computer-graphics-real-time-subsurface-scattering-with-single-pass-variance-guided-adaptive-importance-sampling"
     }

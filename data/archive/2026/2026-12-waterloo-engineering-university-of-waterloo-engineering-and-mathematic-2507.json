@@ -132,7 +132,7 @@
     }
   ],
   "start": "2026-12-08T17:30:00-08:00",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Networking event by Waterloo Engineering events (iCal) in Waterloo.",
   "tags": [],
   "timezone": "America/Toronto",

@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-02-carleton-career-serv-mentorship-requests-reviewed-for-winter-job-shado-5d0c",
-  "last_seen": "2026-12-09T11:22:49.861360Z",
-  "last_verified": "2026-12-09T11:22:49.861360Z",
+  "last_seen": "2026-12-10T03:02:28.835513Z",
+  "last_verified": "2026-12-10T03:02:28.835513Z",
   "location": {
     "city": "Ottawa",
     "country": "CA",
@@ -70,7 +70,7 @@
   "sources": [
     {
       "adapter": "api",
-      "fetched_at": "2026-12-09T11:22:49.861360Z",
+      "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "carleton-career-events-api",
       "url": "https://carleton.ca/career/event/mentorship-requests-reviewed-for-winter-job-shadow-program-fass-fpga-science/"
     }

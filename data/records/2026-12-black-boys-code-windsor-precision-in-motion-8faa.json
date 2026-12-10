@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2026-12-black-boys-code-windsor-precision-in-motion-8faa",
-  "last_seen": "2026-12-09T11:22:49.861360Z",
-  "last_verified": "2026-12-09T11:22:49.861360Z",
+  "last_seen": "2026-12-10T03:02:28.835513Z",
+  "last_verified": "2026-12-10T03:02:28.835513Z",
   "location": {
     "city": "Windsor",
     "country": "CA",
@@ -62,7 +62,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-09T11:22:49.861360Z",
+      "fetched_at": "2026-12-10T03:02:28.835513Z",
       "source_id": "wetech-alliance-events",
       "url": "https://www.wetech-alliance.com/event/black-boys-code-windsor-precision-in-motion/"
     },
