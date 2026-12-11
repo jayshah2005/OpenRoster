@@ -132,7 +132,17 @@
     "route": "public_link",
     "url": "https://uwaterloo.ca/events/events/tech-horizons-executive-forum"
   },
-  "review": null,
+  "review": {
+    "evidence": [
+      {
+        "text": "missing from the last 2 successful fetches",
+        "url": "https://uwaterloo.ca/events/events/tech-horizons-executive-forum"
+      }
+    ],
+    "reasons": [
+      "no longer listed by its source (possibly cancelled or moved)"
+    ]
+  },
   "roles": [
     {
       "closes": null,
@@ -156,7 +166,7 @@
     }
   ],
   "start": "2027-02-10T08:00:00-05:00",
-  "status": "scheduled",
+  "status": "needs_review",
   "summary": "Event by University of Waterloo central events calendar (WCMS iCal) in Toronto.",
   "tags": [],
   "timezone": "America/Toronto",

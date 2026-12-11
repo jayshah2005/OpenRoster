@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-02-25T16:00:00-05:00",
+  "first_seen": "2026-12-11T15:06:50.367039Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-02-wilfrid-laurier-univ-economic-outlook-2027-today-s-decisions-and-tomor-47c0",
+  "last_seen": "2026-12-11T15:06:50.367039Z",
+  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Wilfrid Laurier University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://events.wlu.ca/index.html"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "laurier-events-ics:b73506d5875c",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "source_id": "laurier-events-ics",
+      "url": "https://events.wlu.ca/index.html"
+    }
+  ],
+  "start": "2027-02-25T14:30:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by Wilfrid Laurier University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Economic Outlook 2027: Today's decisions and tomorrow's predictions for the AI revolution",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

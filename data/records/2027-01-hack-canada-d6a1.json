@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-hack-canada-d6a1",
-  "last_seen": "2026-12-10T03:02:28.835513Z",
-  "last_verified": "2026-12-10T03:02:28.835513Z",
+  "last_seen": "2026-12-11T15:06:50.367039Z",
+  "last_verified": "2026-12-11T15:06:50.367039Z",
   "location": {
     "city": "Toronto",
     "country": "CA",
@@ -150,7 +150,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-10T03:02:28.835513Z",
+      "fetched_at": "2026-12-11T15:06:50.367039Z",
       "source_id": "hackathon:hack-canada",
       "url": "https://hackcanada.org"
     }

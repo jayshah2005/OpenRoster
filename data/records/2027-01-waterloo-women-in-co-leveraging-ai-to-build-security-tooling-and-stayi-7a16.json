@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-waterloo-women-in-co-leveraging-ai-to-build-security-tooling-and-stayi-7a16",
-  "last_seen": "2026-12-10T03:02:28.835513Z",
-  "last_verified": "2026-12-10T03:02:28.835513Z",
+  "last_seen": "2026-12-11T15:06:50.367039Z",
+  "last_verified": "2026-12-11T15:06:50.367039Z",
   "location": {
     "city": null,
     "country": null,
@@ -29,7 +29,7 @@
   "organizer": "Waterloo Women in Computer Science events (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://uwaterloo.ca/women-in-computer-science/events/leveraging-ai-build-security-tooling-and-staying-employed"
+    "url": "https://uwaterloo.ca/women-in-computer-science/events/wics-x-okta-leveraging-ai-build-security-tooling-and-staying"
   },
   "review": null,
   "roles": [
@@ -55,7 +55,7 @@
     },
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-10T22:45:54.910748Z",
+      "fetched_at": "2026-12-11T15:06:50.367039Z",
       "source_id": "uwaterloo-wics-events-ics",
       "url": "https://uwaterloo.ca/women-in-computer-science/events/wics-x-okta-leveraging-ai-build-security-tooling-and-staying"
     }
@@ -65,7 +65,7 @@
   "summary": "Event by Waterloo Women in Computer Science events (iCal).",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Leveraging AI to Build Security Tooling —and Staying Employed in the Process",
+  "title": "WiCS x Okta: Leveraging AI to Build Security Tooling —and Staying Employed in the Process",
   "travel_support": {
     "note": null,
     "stated": false

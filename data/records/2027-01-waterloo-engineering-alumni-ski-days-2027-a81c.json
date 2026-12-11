@@ -108,8 +108,8 @@
     }
   ],
   "id": "2027-01-waterloo-engineering-alumni-ski-days-2027-a81c",
-  "last_seen": "2026-12-10T03:02:28.835513Z",
-  "last_verified": "2026-12-10T03:02:28.835513Z",
+  "last_seen": "2026-12-11T15:06:50.367039Z",
+  "last_verified": "2026-12-11T15:06:50.367039Z",
   "location": {
     "city": "Collingwood",
     "country": "CA",
@@ -173,7 +173,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-10T03:02:28.835513Z",
+      "fetched_at": "2026-12-11T15:06:50.367039Z",
       "source_id": "uwaterloo-engineering-events-ics",
       "url": "https://uwaterloo.ca/engineering/events/waterloo-engineering-alumni-ski-days-2027"
     }

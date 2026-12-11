@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": true,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": null,
+  "first_seen": "2026-12-11T15:06:50.367039Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-u-of-t-central-event-hacking-higher-ed-2d5b",
+  "last_seen": "2026-12-11T15:06:50.367039Z",
+  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "html"
+  ],
+  "organizer": "U of T central events aggregator",
+  "registration": {
+    "route": "public_link",
+    "url": "https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "html",
+      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "source_id": "uoft-central-events",
+      "url": "https://entrepreneurs.utoronto.ca/event/hacking-higher-ed/"
+    }
+  ],
+  "start": "2027-01-30T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Hackathon by U of T central events aggregator.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Hacking Higher Ed",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "hackathon"
+}
