@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-10T00:22:37.164416+00:00",
-  "dated_items_in_html": 1,
+  "checked": "2026-12-11T02:54:20.663940+00:00",
+  "dated_items_in_html": 0,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "tribe",
+  "platform": "html_no_dates",
   "reasons": [
-    "terms page not readable: https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/jingle-mingle-holiday-business-expo-12-09-2026\\/\\\": HTTP 404"
+    "no terms-of-use link found on the page"
   ],
   "robots": "allowed",
   "sitemaps": [
@@ -17,7 +17,7 @@
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": "https://www.wetech-alliance.com/wp-json/tribe/events/v1/\\\"https:\\/\\/www.webusinesscentre.com\\/event\\/jingle-mingle-holiday-business-expo-12-09-2026\\/\\\"",
+  "terms_url": null,
   "url": "https://www.wetech-alliance.com/wp-json/tribe/events/v1/events",
   "verdict": "allowed"
 }

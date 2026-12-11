@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-10T00:21:31.351802+00:00",
+  "checked": "2026-12-11T02:53:11.436726+00:00",
   "dated_items_in_html": 3,
   "feeds": [
-    "https://uwaterloo.ca/women-in-computer-science/events/ical?date%5Bvalue%5D=12/08/2026"
+    "https://uwaterloo.ca/women-in-computer-science/events/ical?date%5Bvalue%5D=12/10/2026"
   ],
   "http_status": 200,
   "jsonld_events": 0,
