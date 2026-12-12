@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-03-u-of-t-central-event-quantum-colloquium-and-public-talk-by-physics-nob-2bed",
-  "last_seen": "2026-12-11T15:06:50.367039Z",
-  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "uoft-central-events",
       "url": "https://www.artsci.utoronto.ca/events/quantum-colloquium-and-public-talk-physics-nobel-laureate-michel-devoret"
     }

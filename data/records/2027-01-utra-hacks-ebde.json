@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-utra-hacks-ebde",
-  "last_seen": "2026-12-11T15:06:50.367039Z",
-  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
   "location": {
     "city": "Toronto",
     "country": "CA",
@@ -174,7 +174,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "hackathon:utra-hacks",
       "url": "https://hackathon.utra.ca/"
     }

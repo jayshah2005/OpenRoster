@@ -1,0 +1,71 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "free",
+    "note": null
+  },
+  "eligibility": [
+    "open_to_all",
+    "undergrad"
+  ],
+  "end": "2027-01-20T19:00:00-05:00",
+  "first_seen": "2026-12-12T09:35:17.482546Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-career-education-versafi-events-women-in-finance-speaker-series-bre-1e1b",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "Virtual Event"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "rss"
+  ],
+  "organizer": "Career Education",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://experiencebu.brocku.ca/event/339913"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "brock"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "rss",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "source_id": "brock-experiencebu-rss",
+      "url": "https://experiencebu.brocku.ca/event/339913"
+    }
+  ],
+  "start": "2027-01-20T18:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Free online info session by Career Education for women and non-binary students.",
+  "tags": [
+    "women_nonbinary"
+  ],
+  "timezone": "America/Toronto",
+  "title": "VersaFi Events: Women in Finance Speaker Series - Breaking into Banking: Pathways, Perspectives, and Possibilities",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "info_session"
+}

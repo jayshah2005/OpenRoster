@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-western-university-e-using-ai-tools-for-literature-searches-253f",
-  "last_seen": "2026-12-11T15:06:50.367039Z",
-  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -50,13 +50,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/libraries-using-ai-tools-for-literature-searches.html"
     }

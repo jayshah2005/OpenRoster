@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-03-western-university-e-writing-resumes-a15e",
-  "last_seen": "2026-12-11T15:06:50.367039Z",
-  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
   "location": {
     "city": "London",
     "country": "CA",
@@ -75,13 +75,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/03/undergrad-writing-seminars3.html"
     }

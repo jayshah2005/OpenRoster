@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": true,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": null,
+  "first_seen": "2026-12-12T09:35:17.482546Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-u-of-t-central-event-cracking-the-cancer-code-pathways-to-pathogenesis-97c2",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "html"
+  ],
+  "organizer": "U of T central events aggregator",
+  "registration": {
+    "route": "public_link",
+    "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "html",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "source_id": "uoft-central-events",
+      "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027"
+    }
+  ],
+  "start": "2027-01-16T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Conference by U of T central events aggregator.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "conference"
+}

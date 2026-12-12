@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-02-11T13:00:00-05:00",
+  "first_seen": "2026-12-12T09:35:17.482546Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-02-brock-library-documenting-data-with-confidence-2480",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "https://events.teams.microsoft.com/event/ec273aaa-12f2-4456-9822-ba989a0f7bda@76ae1115-1efc-4af2-a536-e2b2443af1a0?sourc"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "rss"
+  ],
+  "organizer": "Brock Library",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://experiencebu.brocku.ca/event/339892"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "brock"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "rss",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "source_id": "brock-experiencebu-rss",
+      "url": "https://experiencebu.brocku.ca/event/339892"
+    }
+  ],
+  "start": "2027-02-11T12:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online workshop by Brock Library.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Documenting Data with Confidence",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "workshop"
+}

@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-nwhacks-9a63",
-  "last_seen": "2026-12-11T15:06:50.367039Z",
-  "last_verified": "2026-12-11T15:06:50.367039Z",
+  "last_seen": "2026-12-12T09:35:17.482546Z",
+  "last_verified": "2026-12-12T09:35:17.482546Z",
   "location": {
     "city": "Vancouver",
     "country": "CA",
@@ -69,7 +69,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-11T15:06:50.367039Z",
+      "fetched_at": "2026-12-12T09:35:17.482546Z",
       "source_id": "hackathon:nwhacks",
       "url": "https://nwhacks.io"
     }
