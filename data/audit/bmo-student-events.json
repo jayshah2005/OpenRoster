@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T02:53:05.192024+00:00",
+  "checked": "2026-12-12T02:50:39.594957+00:00",
   "dated_items_in_html": 29,
   "feeds": [],
   "http_status": 200,
@@ -12,8 +12,8 @@
   ],
   "robots": "allowed",
   "sitemaps": [
-    "https://jobs.bmo.com/ca/fr/sitemap_index.xml",
     "https://jobs.bmo.com/global/en/sitemap_index.xml",
+    "https://jobs.bmo.com/ca/fr/sitemap_index.xml",
     "https://jobs.bmo.com/ca/en/sitemap_index.xml",
     "https://jobs.bmo.com/us/en/sitemap.xml"
   ],

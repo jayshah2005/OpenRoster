@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03T12:02:47.063242+00:00",
+  "checked": "2026-12-12T02:51:13.237016+00:00",
   "dated_items_in_html": 12,
   "feeds": [],
   "http_status": 200,
@@ -13,7 +13,7 @@
   "terms_forbid_automated": false,
   "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": "https://www.mohawkcollege.ca/events/international-student-events/legal-rightsresources-for-international-students",
+  "terms_url": "https://www.mohawkcollege.ca/faq/program-disclaimer",
   "url": "https://www.mohawkcollege.ca/events",
   "verdict": "allowed"
 }

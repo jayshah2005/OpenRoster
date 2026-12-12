@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T02:53:34.886383+00:00",
+  "checked": "2026-12-12T02:51:08.876112+00:00",
   "dated_items_in_html": 2,
   "feeds": [],
   "http_status": 200,
@@ -8,14 +8,14 @@
   "login_wall": false,
   "platform": "html",
   "reasons": [
-    "no terms-of-use link found on the page"
+    "terms page not readable: https://durhamcollege.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/map.durhamcollege.ca\\/tour\\\": HTTP 404"
   ],
   "robots": "allowed",
   "sitemaps": [],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://durhamcollege.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/map.durhamcollege.ca\\/tour\\\"",
   "url": "https://durhamcollege.ca/wp-json/tribe/events/v1/events?categories=academic",
   "verdict": "allowed"
 }
