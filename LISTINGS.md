@@ -2,15 +2,12 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-184 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+181 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Dec 12 | [Hack Peel](https://openroster-seven.vercel.app/o/2026-12-hack-peel-26d6/) | Hack Peel | Hackathon | Mississauga, ON | attend |
-| Not listed | Dec 12 | [Black Boys Code Windsor \| Precision in Motion](https://openroster-seven.vercel.app/o/2026-12-black-boys-code-windsor-precision-in-motion-8faa/) | Black Boys Code | Info session | Windsor, ON | attend |
-| Not listed | Dec 12 | [Squamish Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-squamish-tech-community-coffee-meetup-8b8e/) | Careerin Tech Society (Luma iCal) | Networking | Squamish, BC | attend |
-| Not listed | Dec 12 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-vancouver-tech-community-coffee-meetup-5f0e/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Dec 14 | [Master’s Thesis Presentation • Artificial Intelligence \| Machine Learning • CAPID: Context-Aware PII Detection for Question-Answering Systems](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-8cd3/) | Cheriton School of Computer Science events (iCal) | Other | Online | attend |
 | Dec 14 | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
