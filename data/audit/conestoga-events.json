@@ -1,19 +1,21 @@
 {
-  "checked": "2026-12-12T02:51:23.405294+00:00",
-  "dated_items_in_html": 11,
+  "checked": "2026-12-13T01:34:38.445540+00:00",
+  "dated_items_in_html": 0,
   "feeds": [],
-  "http_status": 200,
+  "http_status": null,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html",
-  "reasons": [],
-  "robots": "allowed",
+  "platform": "unknown",
+  "reasons": [
+    "robots.txt disallows this path for our user agent"
+  ],
+  "robots": "disallowed",
   "sitemaps": [],
-  "terms_forbid_automated": false,
-  "terms_forbid_republish": false,
+  "terms_forbid_automated": null,
+  "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": "https://www.conestogac.on.ca/admissions/registrar-office/terms-definitions",
+  "terms_url": null,
   "url": "https://blogs1.conestogac.on.ca/events",
-  "verdict": "allowed"
+  "verdict": "blocked"
 }
