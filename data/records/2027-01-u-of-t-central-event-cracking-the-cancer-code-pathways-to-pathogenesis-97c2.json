@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-u-of-t-central-event-cracking-the-cancer-code-pathways-to-pathogenesis-97c2",
-  "last_seen": "2026-12-12T09:35:17.482546Z",
-  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "last_seen": "2026-12-13T04:26:52.317287Z",
+  "last_verified": "2026-12-13T04:26:52.317287Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "fetched_at": "2026-12-13T04:26:52.317287Z",
       "source_id": "uoft-central-events",
       "url": "https://temertymedicine.utoronto.ca/event/cracking-cancer-code-pathways-pathogenesis-lmpsu-conference-2027"
     }

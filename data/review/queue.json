@@ -1,5 +1,7 @@
 {
-  "flagged_missing": [],
+  "flagged_missing": [
+    "2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-2b73"
+  ],
   "items": [
     {
       "evidence": " Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. BearHacks 2026 Sheridan College's largest hackathon this year, bringing students from across the GTA to come and build meaningful software together. Sheridan College",
@@ -46,7 +48,7 @@
       "url": "https://www.cs.queensu.ca/calendar"
     },
     {
-      "evidence": "Work in progress DeerHacks 2027 More coming soon Polishing antlers... We're putting together something new for UTM's premier hackathon. Follow us for dates, applications, and sneak peeks. (c) 2027 DeerHacks. Made with ♥️ at UTM. DeerHacks 2027 is under construction. Follow us for dates, applications",
+      "evidence": "Work in progress DeerHacks 2027 More coming soon Polishing antlers... We're putting together something new for UTM's premier hackathon. Follow us for dates, applications, and sneak peeks. Get notified when hacker applications open Notify me (c) 2027 DeerHacks. Made with ♥️ at UTM. DeerHacks 2027 is ",
       "key": "hackathon:deerhacks|hackathon:deerhacks",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",

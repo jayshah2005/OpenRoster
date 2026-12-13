@@ -2,11 +2,10 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-186 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+184 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
-| Not listed | Oct 22 | [Fall Job Shadow Program Mentorship Sessions (FASS & FPGA)](https://openroster-seven.vercel.app/o/2026-10-carleton-career-serv-fall-job-shadow-program-mentorship-sessions-fass-d312/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Dec 12 | [Hack Peel](https://openroster-seven.vercel.app/o/2026-12-hack-peel-26d6/) | Hack Peel | Hackathon | Mississauga, ON | attend |
 | Not listed | Dec 12 | [Black Boys Code Windsor \| Precision in Motion](https://openroster-seven.vercel.app/o/2026-12-black-boys-code-windsor-precision-in-motion-8faa/) | Black Boys Code | Info session | Windsor, ON | attend |
@@ -16,7 +15,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 14 | [Master’s Thesis Presentation • Artificial Intelligence \| Machine Learning • CAPID: Context-Aware PII Detection for Question-Answering Systems](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-8cd3/) | Cheriton School of Computer Science events (iCal) | Other | Online | attend |
 | Dec 14 | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
 | Not listed | Dec 15 | [ChemE Master of Engineering (MEng) Online Application Support Drop-In](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-1434/) | U of T central events aggregator | Other | Online | attend |
-| Not listed | Dec 15 | [Master’s Research Paper Presentation • Bioinformatics • Does Injecting Biology Help? Mechanistic Knowledge Improves Proarrhythmia Prediction Only When Channel Potencies Are Measured](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-2b73/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 15 | [Vector Business Insights: Emerging AI Applications and Year End Recap](https://openroster-seven.vercel.app/o/2026-12-vector-institute-eve-vector-business-insights-emerging-ai-applications-74fb/) | Vector Institute events (The Events Calendar REST) | Tech talk | Online | attend |
 | Not listed | Dec 15 | [KPMG Ace the Case 2027 - Information Session](https://openroster-seven.vercel.app/o/2026-12-career-education-kpmg-ace-the-case-2027-information-session-a16e/) | Career Education | Case competition | St. Catharines, ON | attend |
 | Not listed | Dec 16 | [Seminar • Algorithms and Complexity • Characterizing the Streaming Complexity of CSP Satisfiability](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-seminar-algorithms-and-complexity-characterizing-b083/) | Cheriton School of Computer Science events (iCal) | Tech talk | Waterloo, ON | attend |
@@ -123,7 +121,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 28 | [Endless Summer School: NeurIPS 2026 Conference Highlights](https://openroster-seven.vercel.app/o/2027-01-vector-institute-eve-endless-summer-school-neurips-2026-conference-hig-ff05/) | Vector Institute events (The Events Calendar REST) | Conference | Sydney, NS | attend |
 | Not listed | Jan 28 | [Kickstart your career](https://openroster-seven.vercel.app/o/2027-01-bmo-kickstart-your-career-fc52/) | BMO | Tech talk | Online | attend |
 | Not listed | Jan 28 | [BMO: Kickstart Your Career](https://openroster-seven.vercel.app/o/2027-01-career-education-bmo-kickstart-your-career-1ca5/) | Career Education | Info session | St. Catharines, ON | attend |
-| Not listed | Jan 28 | [Sex, Disability & Chronic Pain Webinar](https://openroster-seven.vercel.app/o/2027-01-western-university-e-sex-disability-chronic-pain-webinar-3bb6/) | Western University events calendar (iCal) | Other | Online | attend |
+| Not listed | Jan 28 | [Sex, Disability & Chronic Pain Webinar](https://openroster-seven.vercel.app/o/2027-01-western-university-e-sex-disability-chronic-pain-webinar-3bb6/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 28 | [Design & Build Career Expo](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-design-build-career-expo-e8a7/) | Carleton Career Services events (WordPress REST) | Career fair | Ottawa, ON | attend |
 | Not listed | Jan 28 | [International Student Career Workshop Series: Interviewing Excellence](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-inte-2281/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 28 | [International Student Career Workshop Series: Interviewing Excellence](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-inte-5281/) | Western University events calendar (iCal) | Workshop | TBA | attend |

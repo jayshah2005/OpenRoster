@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-brock-library-writing-a-data-management-plan-59bb",
-  "last_seen": "2026-12-12T09:35:17.482546Z",
-  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "last_seen": "2026-12-13T04:26:52.317287Z",
+  "last_verified": "2026-12-13T04:26:52.317287Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "fetched_at": "2026-12-13T04:26:52.317287Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/339811"
     }

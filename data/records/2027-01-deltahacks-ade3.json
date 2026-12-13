@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-deltahacks-ade3",
-  "last_seen": "2026-12-12T09:35:17.482546Z",
-  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "last_seen": "2026-12-13T04:26:52.317287Z",
+  "last_verified": "2026-12-13T04:26:52.317287Z",
   "location": {
     "city": "Hamilton",
     "country": "CA",
@@ -126,7 +126,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "fetched_at": "2026-12-13T04:26:52.317287Z",
       "source_id": "hackathon:deltahacks",
       "url": "https://deltahacks.com"
     }

@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-western-university-e-sex-disability-chronic-pain-webinar-3bb6",
-  "last_seen": "2026-12-12T09:35:17.482546Z",
-  "last_verified": "2026-12-12T09:35:17.482546Z",
+  "last_seen": "2026-12-13T04:26:52.317287Z",
+  "last_verified": "2026-12-13T04:26:52.317287Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -30,7 +30,7 @@
   "organizer": "Western University events calendar (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://www.uwo.ca/events/"
+    "url": "https://www.uwo.ca/events/2027/01/se-sex-disability-chronic-pain-webinar.html"
   },
   "review": null,
   "roles": [
@@ -50,20 +50,20 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "fetched_at": "2026-12-13T04:26:52.317287Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-12T09:35:17.482546Z",
+      "fetched_at": "2026-12-13T04:26:52.317287Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/se-sex-disability-chronic-pain-webinar.html"
     }
   ],
   "start": "2027-01-28T12:00:00-05:00",
   "status": "scheduled",
-  "summary": "Online event by Western University events calendar (iCal).",
+  "summary": "Online workshop by Western University events (JSON).",
   "tags": [],
   "timezone": "America/New_York",
   "title": "Sex, Disability & Chronic Pain Webinar",
@@ -71,5 +71,5 @@
     "note": null,
     "stated": false
   },
-  "type": "other"
+  "type": "workshop"
 }
