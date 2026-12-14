@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-western-university-e-international-student-career-workshop-series-you-9466",
-  "last_seen": "2026-12-13T04:26:52.317287Z",
-  "last_verified": "2026-12-13T04:26:52.317287Z",
+  "last_seen": "2026-12-14T14:05:25.924590Z",
+  "last_verified": "2026-12-14T14:05:25.924590Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-13T04:26:52.317287Z",
+      "fetched_at": "2026-12-14T14:05:25.924590Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     }

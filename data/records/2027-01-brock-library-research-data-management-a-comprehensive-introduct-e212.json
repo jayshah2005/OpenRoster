@@ -14,8 +14,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-brock-library-research-data-management-a-comprehensive-introduct-e212",
-  "last_seen": "2026-12-13T04:26:52.317287Z",
-  "last_verified": "2026-12-13T04:26:52.317287Z",
+  "last_seen": "2026-12-14T14:05:25.924590Z",
+  "last_verified": "2026-12-14T14:05:25.924590Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -50,7 +50,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-13T04:26:52.317287Z",
+      "fetched_at": "2026-12-14T14:05:25.924590Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/339808"
     }

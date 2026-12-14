@@ -148,7 +148,7 @@
     }
   ],
   "start": "2026-12-12T09:00:00Z",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Hackathon by Hack Peel in Mississauga for mostly high-school students.",
   "tags": [
     "mostly_high_school"
