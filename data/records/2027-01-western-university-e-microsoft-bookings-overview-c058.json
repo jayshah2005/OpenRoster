@@ -1,0 +1,75 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-27T15:00:00-05:00",
+  "first_seen": "2026-12-15T13:56:50.900291Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-western-university-e-microsoft-bookings-overview-c058",
+  "last_seen": "2026-12-15T13:56:50.900291Z",
+  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "Registration Required"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "api",
+    "ics"
+  ],
+  "organizer": "Western University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.uwo.ca/events/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "western-events-ics:2c553b65a4dd",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "source_id": "western-events-ics",
+      "url": "https://www.uwo.ca/events/"
+    },
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "source_id": "western-events-json",
+      "url": "https://www.uwo.ca/events/2027/01/wts-microsoft-bookings-overview.html"
+    }
+  ],
+  "start": "2027-01-27T14:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online event by Western University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Microsoft Bookings Overview",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

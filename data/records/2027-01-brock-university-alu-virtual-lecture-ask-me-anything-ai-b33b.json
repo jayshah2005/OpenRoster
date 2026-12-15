@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-14T20:00:00-05:00",
+  "first_seen": "2026-12-15T13:56:50.900291Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-brock-university-alu-virtual-lecture-ask-me-anything-ai-b33b",
+  "last_seen": "2026-12-15T13:56:50.900291Z",
+  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "https://brocku.ca/alumni/virtual-lecture-series/"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "rss"
+  ],
+  "organizer": "Brock University Alumni Relations",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://experiencebu.brocku.ca/event/339946"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "brock"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "rss",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "source_id": "brock-experiencebu-rss",
+      "url": "https://experiencebu.brocku.ca/event/339946"
+    }
+  ],
+  "start": "2027-01-14T19:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online tech talk by Brock University Alumni Relations.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Virtual Lecture: Ask Me Anything AI",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "tech_talk"
+}

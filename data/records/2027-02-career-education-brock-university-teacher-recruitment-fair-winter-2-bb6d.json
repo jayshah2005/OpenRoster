@@ -18,8 +18,8 @@
   },
   "history": [],
   "id": "2027-02-career-education-brock-university-teacher-recruitment-fair-winter-2-bb6d",
-  "last_seen": "2026-12-14T14:05:25.924590Z",
-  "last_verified": "2026-12-14T14:05:25.924590Z",
+  "last_seen": "2026-12-15T13:56:50.900291Z",
+  "last_verified": "2026-12-15T13:56:50.900291Z",
   "location": {
     "city": "Burlington",
     "country": "CA",
@@ -139,7 +139,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-14T14:05:25.924590Z",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/339375"
     }

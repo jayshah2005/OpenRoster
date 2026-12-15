@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-25T12:00:00Z",
+  "first_seen": "2026-12-15T13:56:50.900291Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-torontoai-luma-ical-own-your-ai-run-your-own-model-and-find-the-real-c-a955",
+  "last_seen": "2026-12-15T13:56:50.900291Z",
+  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "https://luma.com/event/evt-zlxzVZRb3cSPcjJ"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "TorontoAI (Luma iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://luma.com/r5xis5hb"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "luma-torontoai:8a7d61e95db1",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "source_id": "luma-torontoai",
+      "url": "https://luma.com/r5xis5hb"
+    }
+  ],
+  "start": "2027-01-25T11:00:00Z",
+  "status": "scheduled",
+  "summary": "Event by TorontoAI (Luma iCal).",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Own Your AI : Run Your Own Model and Find the Real Cost per Answer",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

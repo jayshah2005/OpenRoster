@@ -1,0 +1,70 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "undergrad"
+  ],
+  "end": "2026-12-21T00:00:00-05:00",
+  "first_seen": "2026-12-15T13:56:50.900291Z",
+  "geo": null,
+  "history": [],
+  "id": "2026-12-wilfrid-laurier-univ-deadline-to-apply-for-the-career-discovery-progra-4d05",
+  "last_seen": "2026-12-15T13:56:50.900291Z",
+  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Wilfrid Laurier University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://events.wlu.ca/index.html"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "laurier-events-ics:5e62f6b77c7c",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "source_id": "laurier-events-ics",
+      "url": "https://events.wlu.ca/index.html"
+    }
+  ],
+  "start": "2026-12-21T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Early-career program by Wilfrid Laurier University events calendar (iCal) for first-year students.",
+  "tags": [
+    "first_year"
+  ],
+  "timezone": "America/New_York",
+  "title": "Deadline to apply for the Career Discovery Program",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "early_career_program"
+}
