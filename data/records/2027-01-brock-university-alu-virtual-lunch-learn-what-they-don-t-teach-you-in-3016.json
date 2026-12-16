@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "undergrad"
+  ],
+  "end": "2027-01-28T13:00:00-05:00",
+  "first_seen": "2026-12-16T21:04:37.140440Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-brock-university-alu-virtual-lunch-learn-what-they-don-t-teach-you-in-3016",
+  "last_seen": "2026-12-16T21:04:37.140440Z",
+  "last_verified": "2026-12-16T21:04:37.140440Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "https://brocku.ca/alumni/webinar-registration/"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "rss"
+  ],
+  "organizer": "Brock University Alumni Relations",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://experiencebu.brocku.ca/event/340123"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "brock"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "rss",
+      "fetched_at": "2026-12-16T21:04:37.140440Z",
+      "source_id": "brock-experiencebu-rss",
+      "url": "https://experiencebu.brocku.ca/event/340123"
+    }
+  ],
+  "start": "2027-01-28T12:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online workshop by Brock University Alumni Relations for undergraduates.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Virtual Lunch & Learn: What They Don't Teach You in HR: The Judgement Gap. Why Being Human Matters More Than Ever in an Age of AI.",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "workshop"
+}
