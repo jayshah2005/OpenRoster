@@ -1,0 +1,75 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "free",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-02-11T11:30:00-05:00",
+  "first_seen": "2026-12-16T08:34:25.531366Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-02-western-university-e-locating-data-sources-at-western-libraries-cdb2",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
+  "location": {
+    "city": null,
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "Zoom"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "api",
+    "ics"
+  ],
+  "organizer": "Western University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.uwo.ca/events/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "western-events-ics:71200b093f1d",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
+      "source_id": "western-events-ics",
+      "url": "https://www.uwo.ca/events/"
+    },
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
+      "source_id": "western-events-json",
+      "url": "https://www.uwo.ca/events/2027/02/libraries-locating-data-sources-at-western-libraries.html"
+    }
+  ],
+  "start": "2027-02-11T10:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Free workshop by Western University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Locating data sources at Western Libraries",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "workshop"
+}

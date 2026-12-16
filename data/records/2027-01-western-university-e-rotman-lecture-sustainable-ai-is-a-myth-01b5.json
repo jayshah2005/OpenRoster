@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-western-university-e-rotman-lecture-sustainable-ai-is-a-myth-01b5",
-  "last_seen": "2026-12-15T13:56:50.900291Z",
-  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
     "city": "London",
     "country": "CA",
@@ -55,7 +55,7 @@
   "organizer": "Western University events calendar (iCal)",
   "registration": {
     "route": "public_link",
-    "url": "https://www.uwo.ca/events/"
+    "url": "https://www.uwo.ca/events/2027/01/sustainable-ai-is-a-myth.html"
   },
   "review": null,
   "roles": [
@@ -75,20 +75,20 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/sustainable-ai-is-a-myth.html"
     }
   ],
   "start": "2027-01-07T10:00:00-05:00",
   "status": "scheduled",
-  "summary": "Tech talk by Western University events calendar (iCal).",
+  "summary": "Tech talk by Western University events (JSON) in London.",
   "tags": [],
   "timezone": "America/New_York",
   "title": "Rotman Lecture: Sustainable AI is a Myth",

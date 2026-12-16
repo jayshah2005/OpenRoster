@@ -14,8 +14,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-bmo-kickstart-your-investments-97a5",
-  "last_seen": "2026-12-15T13:56:50.900291Z",
-  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
     "city": null,
     "country": null,
@@ -56,7 +56,7 @@
     },
     {
       "adapter": "html",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "bmo-virtual-workshops",
       "url": "https://jobs.bmo.com/ca/en/event/6af78569cc6394f7bca26c81/Kickstart-Your-Investments"
     }

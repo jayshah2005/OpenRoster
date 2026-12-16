@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2026-12-career-education-kpmg-healthcare-and-life-sciences-information-sess-c1ae",
-  "last_seen": "2026-12-15T13:56:50.900291Z",
-  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/339346"
     }

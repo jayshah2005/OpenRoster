@@ -18,8 +18,8 @@
   },
   "history": [],
   "id": "2027-02-makeuoft-5c89",
-  "last_seen": "2026-12-15T13:56:50.900291Z",
-  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
     "city": "Toronto",
     "country": "CA",
@@ -136,8 +136,8 @@
   "review": null,
   "roles": [
     {
-      "closes": null,
-      "evidence": null,
+      "closes": "2027-01-28T23:59:00-05:00",
+      "evidence": "Apply by January 28, 2027. About MakeUofT What’s a makeathon? Take a hackathon and ad",
       "opens": null,
       "role": "participant",
       "status": "open",
@@ -151,14 +151,14 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "hackathon:makeuoft",
       "url": "https://makeuoft.ca"
     }
   ],
   "start": "2027-02-13T00:00:00-05:00",
   "status": "scheduled",
-  "summary": "Hackathon by MakeUofT in Toronto for undergraduates and graduate students. Beginners welcome.",
+  "summary": "Hackathon by MakeUofT in Toronto for undergraduates. Beginners welcome. Apply by Jan 28.",
   "tags": [
     "beginner_friendly"
   ],

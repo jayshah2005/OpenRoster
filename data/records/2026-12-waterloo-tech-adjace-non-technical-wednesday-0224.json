@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2026-12-waterloo-tech-adjace-non-technical-wednesday-0224",
-  "last_seen": "2026-12-15T13:56:50.900291Z",
-  "last_verified": "2026-12-15T13:56:50.900291Z",
+  "last_seen": "2026-12-16T08:34:25.531366Z",
+  "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
     "city": "King",
     "country": "CA",
@@ -150,7 +150,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-15T13:56:50.900291Z",
+      "fetched_at": "2026-12-16T08:34:25.531366Z",
       "source_id": "luma-waterloo-tech-adjacent-events",
       "url": "https://luma.com/waterloo-pext"
     }
