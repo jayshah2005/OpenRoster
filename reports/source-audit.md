@@ -1,8 +1,8 @@
 # Source audit report
 
-Generated 2026-12-16 04:34 UTC by `openroster audit --all`. A source runs only when its verdict is **allowed** and the owner set `reviewed: true`.
+Generated 2026-12-16 19:41 UTC by `openroster audit --all`. A source runs only when its verdict is **allowed** and the owner set `reviewed: true`.
 
-Summary: allowed: 150, blocked: 27, unknown: 1
+Summary: allowed: 150, blocked: 28
 
 ## Known verdicts (always enforced in code)
 
@@ -56,11 +56,11 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `uoft-utsc-cms-events` | [UTSC Computer & Mathematical Sciences department events](https://utsc.utoronto.ca/cms/events) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-10-26 |
 | `uoft-central-events` | [U of T central events aggregator](https://www.utoronto.ca/events) | **allowed** | allowed | - | - | html | yes | 2026-12-16 |
 | `tmu-cs-seminar-calendar` | [TMU Computer Science student seminar calendar (Google Calendar)](https://calendar.google.com/calendar/ical/ryerson.ca_1889os4nvg1iujhlil4onene40e9k%40resource.calendar.google.com/public/basic.ics) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
-| `dmz-flagship-events` | [DMZ (TMU) flagship events and programs](https://dmz.torontomu.ca/) | **allowed** | allowed | [terms](https://dmz.torontomu.ca/dmz-slsc) | - | html | yes | 2026-12-02 |
+| `dmz-flagship-events` | [DMZ (TMU) flagship events and programs](https://dmz.torontomu.ca/) | **allowed** | allowed | [terms](https://dmz.torontomu.ca/dmz-slsc) | - | html | yes | 2026-12-16 |
 | `gdg-toronto` | [Google Developer Groups Toronto (GDG Toronto)](https://gdg.community.dev/gdg-toronto/) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
 | `gdg-on-campus-tmu` | [GDG on Campus Toronto Metropolitan University](https://gdg.community.dev/gdg-on-campus-toronto-metropolitan-university-toronto-canada/) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
 | `yorku-yuconnect-ical` | [YU Connect (CampusGroups) all public club events iCal](https://yuconnect.yorku.ca/ical/yorku/ical_yorku.ics) | **allowed** | allowed | - | - | html | yes | 2026-12-15 |
-| `yorku-lassonde-events` | [Lassonde School of Engineering events (incl. EECS)](https://lassonde.yorku.ca/events/) | **allowed** | allowed | [terms](https://www.yorku.ca/about/privacy-legal/) | terms: republishing | ics | yes | 2026-12-15 |
+| `yorku-lassonde-events` | [Lassonde School of Engineering events (incl. EECS)](https://lassonde.yorku.ca/events/) | **allowed** | allowed | [terms](https://www.yorku.ca/about/privacy-legal/) | terms: republishing | ics | yes | 2026-12-16 |
 | `ocadu-events` | [OCAD University events and exhibitions](https://www.ocadu.ca/events) | **allowed** | allowed | - | - | html | yes | 2026-12-15 |
 | `ontariotechu-events` | [Ontario Tech University events calendar](https://events.ontariotechu.ca/) | **allowed** | no_robots | - | - | js_only | yes | 2026-10-24 |
 | `seneca-mynews` | [Seneca student portal MyNews (Axero)](https://students.senecapolytechnic.ca/spaces/112/mynews/home) | **allowed** | allowed | - | - | html | yes | 2026-12-16 |
@@ -95,7 +95,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `laurier-gdg-on-campus` | [GDG on Campus Wilfrid Laurier University (Bevy chapter page)](https://gdg.community.dev/gdg-on-campus-wilfrid-laurier-university-waterloo-canada/) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
 | `uoguelph-news-events-tribe` | [University of Guelph central events (news.uoguelph.ca, The Events Calendar)](https://news.uoguelph.ca/wp-json/tribe/events/v1/events) | **allowed** | allowed | - | - | html | yes | 2026-12-12 |
 | `uoguelph-gryphlife-campusgroups-ics` | [University of Guelph GryphLife (CampusGroups) public iCal](https://uoguelph.campusgroups.com/ical/uoguelph/ical_uoguelph.ics) | **allowed** | allowed | - | - | html | yes | 2026-12-16 |
-| `uoguelph-computing-events` | [Guelph School of Computer Science / CCMPS events](https://www.uoguelph.ca/computing/events) | **allowed** | allowed | [terms](https://www.uoguelph.ca/web/terms/) | - | html | yes | 2026-12-15 |
+| `uoguelph-computing-events` | [Guelph School of Computer Science / CCMPS events](https://www.uoguelph.ca/computing/events) | **allowed** | allowed | [terms](https://www.uoguelph.ca/web/terms/) | - | html | yes | 2026-12-16 |
 | `conestoga-events` | [Conestoga College events](https://blogs1.conestogac.on.ca/events) | **blocked** | disallowed | - | - | unknown | yes | 2026-12-13 |
 | `conestoga-csi-events` | [Conestoga Students Inc. (CSI) events](https://www.conestogastudents.com/getinvolved/eventslist/) | **allowed** | allowed | [terms](https://mygradphotosconestoga.com/) | - | html_no_dates | yes | 2026-12-10 |
 | `conestoga-gdg-on-campus` | [GDG on Campus Conestoga College (Bevy chapter page)](https://gdg.community.dev/gdg-on-campus-conestoga-college-waterloo-campus-waterloo-canada/) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
@@ -106,7 +106,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `fsu-events-ics` | [Fanshawe Student Union events calendar (iCal)](https://www.fsu.ca/fsucalendar.ics) | **allowed** | no_robots | - | - | html_no_dates | yes | 2026-12-16 |
 | `fanshawe-career-services-events` | [Fanshawe Career Services events & workshops](https://www.fanshawec.ca/students/support/employment/career-services/events-workshops) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-11-17 |
 | `uwindsor-cs-event-calendar` | [UWindsor School of Computer Science event calendar](https://www.uwindsor.ca/science/computerscience/event-calendar) | **allowed** | allowed | [terms](https://www.uwindsor.ca/394207/terms-and-conditions) | - | ics | yes | 2026-12-02 |
-| `uwindsor-event-calendar` | [University of Windsor main event calendar](https://www.uwindsor.ca/event-calendar) | **allowed** | allowed | [terms](https://www.uwindsor.ca/394207/terms-and-conditions) | - | html | yes | 2026-12-02 |
+| `uwindsor-event-calendar` | [University of Windsor main event calendar](https://www.uwindsor.ca/event-calendar) | **allowed** | allowed | [terms](https://www.uwindsor.ca/394207/terms-and-conditions) | - | html | yes | 2026-12-16 |
 | `uwindsor-css-events` | [UWindsor Computer Science Society events](https://css.uwindsor.ca/events) | **allowed** | allowed | - | - | html | yes | 2026-11-24 |
 | `stclair-career-fairs` | [St. Clair College career fairs & industry events](https://stclaircollege.ca/career-fairs) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-10-24 |
 | `queens-computing-calendar-ics` | [Queen's School of Computing calendar (Google Calendar iCal)](https://calendar.google.com/calendar/ical/nssp17qbbcimvjluc71msmvimc%40group.calendar.google.com/public/basic.ics) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
@@ -120,7 +120,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `algonquin-sa-events` | [Algonquin Students' Association events (Tribe)](https://www.algonquinsa.com/wp-json/tribe/events/v1/events) | **allowed** | allowed | [terms](https://www.algonquinsa.com/wp-json/tribe/events/v1/\"https:\/\/www.algonquinsa.com\/services\/grad-photos\/\") | - | html | yes | 2026-12-16 |
 | `algonquin-student-support-events` | [Algonquin Student Support Services / AC Hub events](https://www.algonquincollege.com/studentsupportservices/events/) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-12-11 |
 | `algonquin-coop-career-fairs` | [Algonquin Co-op & Career Centre career fairs](https://www.algonquincollege.com/coop-career-centre/career-fairs/) | **allowed** | allowed | [terms](https://www.algonquincollege.com/coop-career-centre/terms-and-conditions/) | - | html_no_dates | yes | 2026-10-24 |
-| `algonquin-events` | [Algonquin College main events page](https://www.algonquincollege.com/events/) | **allowed** | allowed | - | - | html | yes | 2026-12-07 |
+| `algonquin-events` | [Algonquin College main events page](https://www.algonquincollege.com/events/) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-12-16 |
 | `laurentian-events` | [Laurentian University events](https://laurentian.ca/events) | **allowed** | allowed | [terms](https://laurentian.ca/academics/admissions/offers) | - | html | yes | 2026-12-16 |
 | `lakehead-events` | [Lakehead University events](https://www.lakeheadu.ca/about/news-and-events/events) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-12-02 |
 | `nipissing-events` | [Nipissing University events](https://www.nipissingu.ca/events) | **blocked** | allowed | - | - | unknown | no | 2026-10-24 |
@@ -158,7 +158,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `hackathon:gdg-hacks-guelph` | [GDG Hacks (Guelph)](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-guelph-guelph-canada-presents-gdg-hacks-3/) | **blocked** | not_checked | - | - | unknown | no | 2026-10-24 |
 | `hackathon:genai-genesis` | [GenAI Genesis](https://genaigenesis.ca/) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-10-24 |
 | `hackathon:global-game-jam-site-game-development-program` | [Global Game Jam site (Game Development program)](https://educationnewscanada.com/article/education/region/ontario/27/745152/niagara-collegejanuary-28-2019-gamers-unite-at-niagara-college-for-fourth-annual-global-game-jam.html) | **allowed** | allowed | - | - | html | yes | 2026-12-16 |
-| `hackathon:hack-canada` | [Hack Canada](https://hackcanada.org) | **allowed** | allowed | - | - | html | yes | 2026-10-24 |
+| `hackathon:hack-canada` | [Hack Canada](https://hackcanada.org) | **allowed** | allowed | - | - | html | yes | 2026-12-16 |
 | `hackathon:hack-club-events-canada` | [Hack Club events (Canada)](https://hackathons.hackclub.com/) | **allowed** | no_robots | [terms](https://www.losaltoshacks.com/) | - | html | yes | 2026-12-15 |
 | `hackathon:hack-peel` | [Hack Peel](https://hackpeel.ca) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-10-24 |
 | `hackathon:hack-the-6ix` | [Hack the 6ix](https://hackthe6ix.com) | **allowed** | allowed | - | - | html | yes | 2026-10-24 |
@@ -175,7 +175,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `hackathon:humber-student-hackathon-cican-skills-for-success` | [Humber Student Hackathon (CICan Skills for Success)](https://humber.ca/staff/node/20354) | **blocked** | no_robots | - | - | unknown | no | 2026-10-24 |
 | `hackathon:ignition-hacks` | [Ignition Hacks](https://www.ignitionhacks.org) | **allowed** | no_robots | - | - | html_no_dates | yes | 2026-10-24 |
 | `hackathon:jamhacks` | [JAMHacks](https://jamhacks.ca) | **allowed** | allowed | - | - | html | yes | 2026-10-24 |
-| `hackathon:makeuoft` | [MakeUofT](https://makeuoft.ca) | **allowed** | no_robots | [terms](https://github.com/MLH/mlh-policies/blob/main/contest-terms.md) | terms: republishing | html_no_dates | yes | 2026-12-06 |
+| `hackathon:makeuoft` | [MakeUofT](https://makeuoft.ca) | **allowed** | no_robots | - | - | html | yes | 2026-12-16 |
 | `hackathon:mathhacks` | [MathHacks](https://mathhacks.ca/) | **allowed** | allowed | - | - | jsonld | yes | 2026-10-24 |
 | `hackathon:mchacks` | [McHacks](https://mchacks.ca) | **allowed** | no_robots | - | - | html | yes | 2026-11-18 |
 | `hackathon:mcmaster-engineering-competition-mec` | [McMaster Engineering Competition (MEC)](https://macengsociety.ca/mec) | **blocked** | allowed | - | - | unknown | no | 2026-10-24 |
@@ -185,7 +185,7 @@ Summary: allowed: 150, blocked: 27, unknown: 1
 | `hackathon:onhacks` | [ONHacks](https://onhacks.ca) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-11-29 |
 | `hackathon:qhacks` | [QHacks](https://qhacks.io) | **allowed** | no_robots | - | - | html_no_dates | yes | 2026-10-24 |
 | `hackathon:redshifted-catalyst` | [Redshifted Catalyst](https://catalyst.redshifted.ca/) | **allowed** | allowed | - | - | html_no_dates | yes | 2026-10-24 |
-| `hackathon:ru-hacks` | [RU Hacks](https://ruhacks.com) | **unknown** | allowed | - | - | unknown | no | 2026-12-13 |
+| `hackathon:ru-hacks` | [RU Hacks](https://ruhacks.com) | **blocked** | disallowed | - | - | unknown | no | 2026-12-16 |
 | `hackathon:school-of-advanced-technology-technology-project-showcase` | [School of Advanced Technology Technology Project Showcase](https://www.algonquincollege.com/news/2026/08/06/algonquin-college-technology-project-showcase-highlights-creative-solutions-and-technical-problem-solving/) | **allowed** | allowed | - | - | html | yes | 2026-10-24 |
 | `hackathon:seneca-annual-hackathons-school-of-it-administration-securit` | [Seneca annual hackathons (School of IT Administration & Security)](https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/wiki/view/7685/annual-hackathons) | **allowed** | allowed | [terms](https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/albums) | - | html_no_dates | yes | 2026-12-12 |
 | `hackathon:sheridan-adobe-design-hackathon` | [Sheridan / Adobe Design Hackathon](https://www.sheridancollege.ca/events/2026/02/hackathon) | **allowed** | allowed | [terms](https://www.sheridancollege.ca/privacy-legal) | terms: republishing | html | yes | 2026-12-15 |

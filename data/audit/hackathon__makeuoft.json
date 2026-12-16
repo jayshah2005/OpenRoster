@@ -1,24 +1,21 @@
 {
-  "checked": "2026-12-06T18:16:14.314994+00:00",
-  "dated_items_in_html": 1,
+  "checked": "2026-12-16T19:40:22.809069+00:00",
+  "dated_items_in_html": 9,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html_no_dates",
+  "platform": "html",
   "reasons": [
-    "terms restrict republishing: store facts only, link to the original (already our policy)"
+    "no terms-of-use link found on the page"
   ],
   "robots": "no_robots",
   "sitemaps": [],
-  "terms_forbid_automated": false,
-  "terms_forbid_republish": true,
-  "terms_quotes": [
-    "Any redistribution(s) by an entrant of his/her/its Applications and/or description shall not include any reference to the Competition or, for those entrants that are selected as winners, include any references to the fact that the entrant w",
-    "Any redistribution(s) by an entrant of his/her/its Applications and/or description shall not include any reference to the Competition or, for those entrants that are selected as winners, include any references to the fact that the entrant w"
-  ],
-  "terms_url": "https://github.com/MLH/mlh-policies/blob/main/contest-terms.md",
+  "terms_forbid_automated": null,
+  "terms_forbid_republish": null,
+  "terms_quotes": [],
+  "terms_url": null,
   "url": "https://makeuoft.ca",
   "verdict": "allowed"
 }
