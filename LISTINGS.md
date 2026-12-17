@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-206 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+207 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -71,6 +71,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 14 | [Call for Participation – Enabling Canada’s AI Advantage on Sovereign AI Roundtable](https://openroster-seven.vercel.app/o/2027-01-vector-institute-eve-call-for-participation-enabling-canada-s-ai-advan-0bc6/) | Vector Institute events (The Events Calendar REST) | Info session | Online | attend |
 | Not listed | Jan 14 | [PhD Seminar • Artificial Intelligence \| Machine Learning • Learning to Execute Graph Algorithms Exactly](https://openroster-seven.vercel.app/o/2027-01-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-aad3/) | Cheriton School of Computer Science events (iCal) | Tech talk | Waterloo, ON | attend |
 | Not listed | Jan 14 | [Virtual Lecture: Ask Me Anything AI](https://openroster-seven.vercel.app/o/2027-01-brock-university-alu-virtual-lecture-ask-me-anything-ai-b33b/) | Brock University Alumni Relations | Tech talk | Online | attend |
+| Not listed | Jan 14 | [Vancouver Tech Community: Connect](https://openroster-seven.vercel.app/o/2027-01-careerin-tech-societ-vancouver-tech-community-connect-a8a8/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Jan 15 | [Launch Your Career Plan for MEng](https://openroster-seven.vercel.app/o/2027-01-u-of-t-faculty-of-ap-launch-your-career-plan-for-meng-9d82/) | U of T Faculty of Applied Science & Engineering events | Info session | Toronto, ON | attend |
 | Not listed | Jan 16 | [nwHacks](https://openroster-seven.vercel.app/o/2027-01-nwhacks-9a63/) | nwHacks | Hackathon | Vancouver, BC | attend, mentor, volunteer |
 | Not listed | Jan 16 | [Cracking the Cancer Code: Pathways to Pathogenesis (LMPSU Conference](https://openroster-seven.vercel.app/o/2027-01-u-of-t-central-event-cracking-the-cancer-code-pathways-to-pathogenesis-97c2/) | U of T central events aggregator | Conference | TBA | attend |

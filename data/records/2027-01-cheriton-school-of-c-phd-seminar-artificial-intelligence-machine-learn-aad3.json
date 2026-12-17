@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-cheriton-school-of-c-phd-seminar-artificial-intelligence-machine-learn-aad3",
-  "last_seen": "2026-12-16T08:34:25.531366Z",
-  "last_verified": "2026-12-16T08:34:25.531366Z",
+  "last_seen": "2026-12-17T05:52:56.286471Z",
+  "last_verified": "2026-12-17T05:52:56.286471Z",
   "location": {
     "city": "Waterloo",
     "country": "CA",
@@ -126,7 +126,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-16T08:34:25.531366Z",
+      "fetched_at": "2026-12-17T05:52:56.286471Z",
       "source_id": "uwaterloo-cs-events-ics",
       "url": "https://uwaterloo.ca/computer-science/events/phd-seminar-ai-ml-learning-to-execute-graph-algorithms-exactly-with-graph-neural-networks"
     }
