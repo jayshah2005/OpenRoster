@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-06T10:00:00-05:00",
+  "first_seen": "2026-12-17T22:05:43.913197Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-wilfrid-laurier-univ-webinar-study-permit-support-3f92",
+  "last_seen": "2026-12-17T22:05:43.913197Z",
+  "last_verified": "2026-12-17T22:05:43.913197Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": null
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Wilfrid Laurier University events calendar (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://events.wlu.ca/index.html"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "laurier-events-ics:d9e82b8e8a64",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-17T22:05:43.913197Z",
+      "source_id": "laurier-events-ics",
+      "url": "https://events.wlu.ca/index.html"
+    }
+  ],
+  "start": "2027-01-06T09:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online event by Wilfrid Laurier University events calendar (iCal).",
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Webinar: Study Permit Support",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

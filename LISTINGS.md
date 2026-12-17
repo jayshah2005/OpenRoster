@@ -2,13 +2,12 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-201 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+203 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
-| Not listed | Dec 16 | [Intel Developers' Meetup Toronto: Agents in Production](https://openroster-seven.vercel.app/o/2026-12-torontoai-luma-ical-intel-developers-meetup-toronto-agents-in-producti-0b86/) | TorontoAI (Luma iCal) | Networking | King, ON | attend |
 | Not listed | Dec 18 | [O Christmas Tea: A British Comedy – December 18 (3:00PM & 7:30PM)](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-18-5431/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
 | Not listed | Dec 18 | [Master’s Thesis Presentation • Formal Methods • RuSMT: An Executable Semantics as Conformance Oracle and Test Suite Synthesizer](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-formal-methods-rusmt-9978/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 18 | [Cosmo Hacks](https://openroster-seven.vercel.app/o/2026-12-cosmo-hacks-4c8d/) | Cosmo Hacks | Hackathon | Online | attend |
@@ -28,6 +27,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Dec 30 | [Interviewing 101](https://openroster-seven.vercel.app/o/2026-12-bmo-interviewing-101-c7d3/) | BMO | Workshop | Online | attend |
 | Not listed | Dec 30 | [Interested in spending Summer 2027 at BMO?](https://openroster-seven.vercel.app/o/2026-12-career-education-interested-in-spending-summer-2027-at-bmo-2a2b/) | Career Education | Info session | Online | attend |
 | Not listed | Jan 5 | [KPMG Ace the Case 2027 - Information Session](https://openroster-seven.vercel.app/o/2027-01-career-education-kpmg-ace-the-case-2027-information-session-2a73/) | Career Education | Case competition | St. Catharines, ON | attend |
+| Not listed | Jan 6 | [Webinar: Study Permit Support](https://openroster-seven.vercel.app/o/2027-01-wilfrid-laurier-univ-webinar-study-permit-support-3f92/) | Wilfrid Laurier University events calendar (iCal) | Other | Online | attend |
 | Not listed | Jan 7 | [CUSEC 2027](https://openroster-seven.vercel.app/o/2027-01-carleton-school-of-c-cusec-2027-1d20/) | Carleton School of Computer Science events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Jan 7 | [Rotman Lecture: Sustainable AI is a Myth](https://openroster-seven.vercel.app/o/2027-01-western-university-e-rotman-lecture-sustainable-ai-is-a-myth-01b5/) | Western University events calendar (iCal) | Tech talk | London, ON | attend |
 | Not listed | Jan 7 | [Python Basics](https://openroster-seven.vercel.app/o/2027-01-brock-economics-stud-python-basics-ecf6/) | Brock Economics Students' Association | Workshop | St. Catharines, ON | attend |
@@ -176,6 +176,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 27 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-6a27/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Mar 1 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-03-western-university-e-generative-ai-community-of-practice-4578/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Mar 2 | [Meet our team](https://openroster-seven.vercel.app/o/2027-03-bmo-meet-our-team-0e1d/) | BMO | Info session | Online | attend |
+| Not listed | Mar 3 | [Webinar: Study Permit Support](https://openroster-seven.vercel.app/o/2027-03-wilfrid-laurier-univ-webinar-study-permit-support-fa02/) | Wilfrid Laurier University events calendar (iCal) | Other | Online | attend |
 | Not listed | Mar 4 | [Kickstart your career](https://openroster-seven.vercel.app/o/2027-03-bmo-kickstart-your-career-50de/) | BMO | Tech talk | Online | attend |
 | Not listed | Mar 6 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-03-careerin-tech-societ-vancouver-tech-community-coffee-meetup-ea72/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Mar 8 | [Using Generative AI in Your Work: From Guidelines to Practice](https://openroster-seven.vercel.app/o/2027-03-carleton-university-using-generative-ai-in-your-work-from-guidelines-t-1a86/) | Carleton University central events (WordPress REST) | Other | Ottawa, ON | attend |
@@ -201,6 +202,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Apr 3 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-vancouver-tech-community-coffee-meetup-bdf9/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Apr 5 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-04-western-university-e-generative-ai-community-of-practice-8392/) | Western University events (JSON) | Workshop | Online | attend |
 | Not listed | Apr 5 | [Learn how to build a great resume](https://openroster-seven.vercel.app/o/2027-04-bmo-learn-how-to-build-a-great-resume-0133/) | BMO | Workshop | Online | attend |
+| Not listed | Apr 7 | [Webinar: Study Permit Support](https://openroster-seven.vercel.app/o/2027-04-wilfrid-laurier-univ-webinar-study-permit-support-ae2b/) | Wilfrid Laurier University events calendar (iCal) | Other | Online | attend |
 | Not listed | Apr 7 | [Meet our team](https://openroster-seven.vercel.app/o/2027-04-bmo-meet-our-team-9482/) | BMO | Info session | Online | attend |
 | Not listed | Apr 7 | [Mature Student Webinar: Newcomers to Canada](https://openroster-seven.vercel.app/o/2027-04-durham-college-event-mature-student-webinar-newcomers-to-canada-68ef/) | Durham College events calendar | Workshop | Online | attend |
 | Not listed | Apr 10 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-richmond-tech-community-coffee-meetup-6f20/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |

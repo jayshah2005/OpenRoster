@@ -69,10 +69,9 @@
     },
     {
       "evidence": "",
-      "key": "hackathon:ellehacks|hackathon:ellehacks",
+      "key": "hackathon:ellehacks|https://ellehacks.com|nodate|ellehacks",
       "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
+        "site could not be fetched: https://ellehacks.com: disallowed by robots.txt"
       ],
       "source_id": "hackathon:ellehacks",
       "title": "ElleHacks",
@@ -142,17 +141,6 @@
       "source_id": "hackathon:hack-the-6ix",
       "title": "Hack the 6ix",
       "url": "https://hackthe6ix.com"
-    },
-    {
-      "evidence": "Skip to Main Content Toggle navigation Toggle information Toggle search Search Site and People Info for Future Students Current Students Faculty and Staff Teachers and Counsellors Alumni Media Donors Future Students Current Students Faculty and Staff Teachers and Counsellors Alumni Media Donors Abou",
-      "key": "hackathon:hack-the-world-tmu|hackathon:hack-the-world-tmu",
-      "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
-      ],
-      "source_id": "hackathon:hack-the-world-tmu",
-      "title": "Hack the World (TMU)",
-      "url": "https://www.torontomu.ca/innovation-boost-zone/hacktheworld/"
     },
     {
       "evidence": "",
