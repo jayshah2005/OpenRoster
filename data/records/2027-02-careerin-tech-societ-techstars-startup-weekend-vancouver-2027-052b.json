@@ -1,0 +1,72 @@
+{
+  "ai_suggested": [],
+  "all_day": true,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-02-26T23:59:00-05:00",
+  "first_seen": "2026-12-17T13:05:04.118384Z",
+  "geo": {
+    "lat": 49.24966,
+    "lon": -123.11934,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-02-careerin-tech-societ-techstars-startup-weekend-vancouver-2027-052b",
+  "last_seen": "2026-12-17T13:05:04.118384Z",
+  "last_verified": "2026-12-17T13:05:04.118384Z",
+  "location": {
+    "city": "Vancouver",
+    "country": "CA",
+    "region": "CA-BC",
+    "venue_name": "Vancouver, BC, Canada"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Careerin Tech Society (Luma iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://luma.com/StartupWeekendVancouver2027Feb"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "luma-careerin-tech-society:361ed6d25824",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-17T13:05:04.118384Z",
+      "source_id": "luma-careerin-tech-society",
+      "url": "https://luma.com/StartupWeekendVancouver2027Feb"
+    }
+  ],
+  "start": "2027-02-19T00:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by Careerin Tech Society (Luma iCal) in Vancouver.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Techstars Startup Weekend Vancouver 2027",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

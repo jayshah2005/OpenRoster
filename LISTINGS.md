@@ -2,19 +2,12 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-207 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+201 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
-| Not listed | Nov 11 | [Game Dev Weekly Meetings](https://openroster-seven.vercel.app/o/2026-11-university-of-guelph-game-dev-weekly-meetings-f758/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
-| Not listed | Dec 16 | [Seminar • Algorithms and Complexity • Characterizing the Streaming Complexity of CSP Satisfiability](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-seminar-algorithms-and-complexity-characterizing-b083/) | Cheriton School of Computer Science events (iCal) | Tech talk | Waterloo, ON | attend |
-| Not listed | Dec 16 | [Border City Data \| Data Management Basics](https://openroster-seven.vercel.app/o/2026-12-hackforge-border-city-data-data-management-basics-7a59/) | Hackforge | Other | Windsor, ON | attend |
-| Not listed | Dec 16 | [Non-Technical Wednesday](https://openroster-seven.vercel.app/o/2026-12-waterloo-tech-adjace-non-technical-wednesday-0224/) | Waterloo Tech (+adjacent) Events (Luma iCal) | Other | King, ON | attend |
-| Not listed | Dec 16 | [Lazaridis MSc in Management Analytics Information Session](https://openroster-seven.vercel.app/o/2026-12-wilfrid-laurier-univ-lazaridis-msc-in-management-analytics-information-b39f/) | Wilfrid Laurier University events calendar (iCal) | Info session | TBA | attend |
-| Not listed | Dec 16 | [KPMG Healthcare and Life Sciences Information Session](https://openroster-seven.vercel.app/o/2026-12-career-education-kpmg-healthcare-and-life-sciences-information-sess-c1ae/) | Career Education | Info session | Online | attend |
-| Not listed | Dec 16 | [Mature Student Webinar: Newcomers to Canada](https://openroster-seven.vercel.app/o/2026-12-durham-college-event-mature-student-webinar-newcomers-to-canada-db29/) | Durham College events calendar | Workshop | Online | attend |
 | Not listed | Dec 16 | [Intel Developers' Meetup Toronto: Agents in Production](https://openroster-seven.vercel.app/o/2026-12-torontoai-luma-ical-intel-developers-meetup-toronto-agents-in-producti-0b86/) | TorontoAI (Luma iCal) | Networking | King, ON | attend |
 | Not listed | Dec 18 | [O Christmas Tea: A British Comedy – December 18 (3:00PM & 7:30PM)](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-18-5431/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
 | Not listed | Dec 18 | [Master’s Thesis Presentation • Formal Methods • RuSMT: An Executable Semantics as Conformance Oracle and Test Suite Synthesizer](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-formal-methods-rusmt-9978/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
@@ -169,6 +162,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 13 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-22a4/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Feb 15 | [Winter Job Shadow Program Mentorship Sessions (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-winter-job-shadow-program-mentorship-sessions-fas-ae4d/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Feb 18 | [AI Build Day](https://openroster-seven.vercel.app/o/2027-02-wetech-alliance-ai-build-day-d066/) | WEtech Alliance | Info session | Windsor, | attend |
+| Not listed | Feb 19 | [Techstars Startup Weekend Vancouver 2027](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-techstars-startup-weekend-vancouver-2027-052b/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Feb 20 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-vancouver-tech-community-coffee-meetup-dd84/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Feb 24 | [Lazaridis MSc in Management Analytics Information Session](https://openroster-seven.vercel.app/o/2027-02-wilfrid-laurier-univ-lazaridis-msc-in-management-analytics-information-8c81/) | Wilfrid Laurier University events calendar (iCal) | Info session | TBA | attend |
 | Not listed | Feb 24 | [Job Search Club (Oshawa)](https://openroster-seven.vercel.app/o/2027-02-durham-college-event-job-search-club-oshawa-de01/) | Durham College events calendar | Other | Oshawa, ON | attend |

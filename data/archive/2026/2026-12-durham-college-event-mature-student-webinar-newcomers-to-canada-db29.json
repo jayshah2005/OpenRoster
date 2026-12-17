@@ -2,34 +2,34 @@
   "ai_suggested": [],
   "all_day": false,
   "cost": {
-    "kind": "unknown",
+    "kind": "free",
     "note": null
   },
   "eligibility": [
     "unknown"
   ],
-  "end": "2026-12-16T13:00:00-05:00",
+  "end": "2026-12-16T19:00:00-05:00",
   "first_seen": "2026-10-24T16:53:41.410358Z",
   "geo": null,
   "history": [],
-  "id": "2026-12-wilfrid-laurier-univ-lazaridis-msc-in-management-analytics-information-b39f",
+  "id": "2026-12-durham-college-event-mature-student-webinar-newcomers-to-canada-db29",
   "last_seen": "2026-12-16T08:34:25.531366Z",
   "last_verified": "2026-12-16T08:34:25.531366Z",
   "location": {
-    "city": null,
+    "city": "Online",
     "country": null,
     "region": null,
-    "venue_name": null
+    "venue_name": "Online – webinar"
   },
-  "mode": "unknown",
+  "mode": "online",
   "near_schools": [],
   "obtained_via": [
-    "ics"
+    "tribe"
   ],
-  "organizer": "Wilfrid Laurier University events calendar (iCal)",
+  "organizer": "Durham College events calendar",
   "registration": {
     "route": "public_link",
-    "url": "https://events.wlu.ca/index.html"
+    "url": "https://us06web.zoom.us/meeting/register/5snJjl0USselxHkMxXnsyA"
   },
   "review": null,
   "roles": [
@@ -45,24 +45,24 @@
   "schools": [
     "open_to_all"
   ],
-  "series_id": "laurier-events-ics:029a96836fac",
+  "series_id": null,
   "sources": [
     {
-      "adapter": "ics",
+      "adapter": "tribe",
       "fetched_at": "2026-12-16T08:34:25.531366Z",
-      "source_id": "laurier-events-ics",
-      "url": "https://events.wlu.ca/index.html"
+      "source_id": "durham-events",
+      "url": "https://durhamcollege.ca/event/mature-student-webinar-newcomers-to-canada"
     }
   ],
-  "start": "2026-12-16T12:00:00-05:00",
-  "status": "scheduled",
-  "summary": "Info session by Wilfrid Laurier University events calendar (iCal).",
+  "start": "2026-12-16T18:00:00-05:00",
+  "status": "past",
+  "summary": "Free online workshop by Durham College events calendar.",
   "tags": [],
-  "timezone": "America/New_York",
-  "title": "Lazaridis MSc in Management Analytics Information Session",
+  "timezone": "America/Toronto",
+  "title": "Mature Student Webinar: Newcomers to Canada",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "info_session"
+  "type": "workshop"
 }
