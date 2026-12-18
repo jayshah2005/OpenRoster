@@ -15,7 +15,20 @@
     "lon": -80.25599,
     "source": "gazetteer"
   },
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-18T21:59:18.100180Z",
+      "field": "start",
+      "new": "2027-01-13T16:30:00+00:00",
+      "old": "2027-01-13T23:30:00+00:00"
+    },
+    {
+      "at": "2026-12-18T21:59:18.100180Z",
+      "field": "start",
+      "new": "2027-01-13T23:30:00+00:00",
+      "old": "2027-01-13T16:30:00+00:00"
+    }
+  ],
   "id": "2027-01-university-of-guelph-mbg-presents-let-s-talk-co-op-work-study-1e78",
   "last_seen": "2026-12-18T05:23:53.075300Z",
   "last_verified": "2026-12-18T05:23:53.075300Z",
@@ -25,7 +38,7 @@
     "region": "CA-ON",
     "venue_name": "Sign in to download the location"
   },
-  "mode": "unknown",
+  "mode": "in_person",
   "near_schools": [
     {
       "km": 2.9,
@@ -138,7 +151,7 @@
     }
   ],
   "start": "2027-01-13T23:30:00Z",
-  "status": "scheduled",
+  "status": "moved",
   "summary": "Free event by University of Guelph GryphLife (CampusGroups) public iCal.",
   "tags": [],
   "timezone": "America/Toronto",

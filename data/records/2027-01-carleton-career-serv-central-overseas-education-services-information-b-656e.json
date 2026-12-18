@@ -1,0 +1,145 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-12T16:00:00-05:00",
+  "first_seen": "2026-12-18T21:59:18.100180Z",
+  "geo": {
+    "lat": 43.46475,
+    "lon": -80.52185,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-01-carleton-career-serv-central-overseas-education-services-information-b-656e",
+  "last_seen": "2026-12-18T21:59:18.100180Z",
+  "last_verified": "2026-12-18T21:59:18.100180Z",
+  "location": {
+    "city": "Central",
+    "country": "CA",
+    "region": "CA-ON",
+    "venue_name": "NN"
+  },
+  "mode": "unknown",
+  "near_schools": [
+    {
+      "km": 1.1,
+      "school_id": "laurier"
+    },
+    {
+      "km": 1.6,
+      "school_id": "conestoga"
+    },
+    {
+      "km": 2.0,
+      "school_id": "uwaterloo"
+    },
+    {
+      "km": 25.1,
+      "school_id": "uoguelph"
+    },
+    {
+      "km": 53.7,
+      "school_id": "mcmaster"
+    },
+    {
+      "km": 54.6,
+      "school_id": "mohawk"
+    },
+    {
+      "km": 66.1,
+      "school_id": "algoma"
+    },
+    {
+      "km": 66.4,
+      "school_id": "sheridan"
+    },
+    {
+      "km": 69.9,
+      "school_id": "uoft"
+    },
+    {
+      "km": 74.4,
+      "school_id": "fanshawe"
+    },
+    {
+      "km": 79.2,
+      "school_id": "western"
+    },
+    {
+      "km": 79.3,
+      "school_id": "humber"
+    },
+    {
+      "km": 89.0,
+      "school_id": "yorku"
+    },
+    {
+      "km": 89.1,
+      "school_id": "seneca"
+    },
+    {
+      "km": 92.6,
+      "school_id": "georgebrown"
+    },
+    {
+      "km": 93.5,
+      "school_id": "ocadu"
+    },
+    {
+      "km": 94.6,
+      "school_id": "tmu"
+    },
+    {
+      "km": 99.3,
+      "school_id": "centennial"
+    }
+  ],
+  "obtained_via": [
+    "api"
+  ],
+  "organizer": "Carleton Career Services events (WordPress REST)",
+  "registration": {
+    "route": "school_portal_login",
+    "url": "https://carleton.ca/career/event/central-overseas-education-services-information-booth/"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "carleton"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "api",
+      "fetched_at": "2026-12-18T21:59:18.100180Z",
+      "source_id": "carleton-career-events-api",
+      "url": "https://carleton.ca/career/event/central-overseas-education-services-information-booth/"
+    }
+  ],
+  "start": "2027-01-12T10:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Event by Carleton Career Services events (WordPress REST) in Central.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Central Overseas Education Services Information Booth",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}
