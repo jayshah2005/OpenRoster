@@ -1,21 +1,21 @@
 {
-  "checked": "2026-12-17T16:04:07.685946+00:00",
-  "dated_items_in_html": 0,
+  "checked": "2026-12-18T15:57:50.651111+00:00",
+  "dated_items_in_html": 2,
   "feeds": [],
-  "http_status": null,
-  "jsonld_events": 0,
+  "http_status": 200,
+  "jsonld_events": 2,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "unknown",
-  "reasons": [
-    "robots.txt disallows this path for our user agent"
+  "platform": "jsonld",
+  "reasons": [],
+  "robots": "allowed",
+  "sitemaps": [
+    "https://www.techalliance.ca/sitemap_index.xml"
   ],
-  "robots": "disallowed",
-  "sitemaps": [],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": null,
+  "terms_url": "https://www.techalliance.ca/terms-conditions/",
   "url": "https://www.techalliance.ca/news/event-type/techalliance-events/",
-  "verdict": "blocked"
+  "verdict": "allowed"
 }

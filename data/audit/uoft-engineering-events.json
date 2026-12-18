@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-16T04:32:14.896289+00:00",
-  "dated_items_in_html": 7,
+  "checked": "2026-12-18T15:56:56.370644+00:00",
+  "dated_items_in_html": 12,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
@@ -8,14 +8,14 @@
   "login_wall": false,
   "platform": "html",
   "reasons": [
-    "terms page not readable: https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/istep.utoronto.ca\\/graduate\\/grad-co-curricular\\/options-program\\/#pp-toc-dphk1eafjgvw-anchor-0\\\": HTTP 404"
+    "terms page not readable: https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/engineering.calendar.utoronto.ca\\/sessional-dates\\\": HTTP 404"
   ],
   "robots": "allowed",
   "sitemaps": [],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
-  "terms_url": "https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/istep.utoronto.ca\\/graduate\\/grad-co-curricular\\/options-program\\/#pp-toc-dphk1eafjgvw-anchor-0\\\"",
+  "terms_url": "https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/\\\"https:\\/\\/engineering.calendar.utoronto.ca\\/sessional-dates\\\"",
   "url": "https://www.engineering.utoronto.ca/wp-json/tribe/events/v1/events",
   "verdict": "allowed"
 }

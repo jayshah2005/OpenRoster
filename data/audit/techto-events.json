@@ -1,23 +1,21 @@
 {
-  "checked": "2026-12-03T12:02:43.354870+00:00",
-  "dated_items_in_html": 1,
+  "checked": "2026-12-18T15:57:04.816202+00:00",
+  "dated_items_in_html": 116,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html_no_dates",
-  "reasons": [
-    "terms page not readable: https://docs.google.com/document/d/e/2PACX-1vQd_C_Nt9pwEy5bLQ075wA0QfHpXD922eHMN659rUTw32wK-IckCGhFisWCMI0W2a-Pq8gSd8YxEw4N/pub: link_only (Form hosts: link to them, never fetch or submit.)"
-  ],
+  "platform": "html",
+  "reasons": [],
   "robots": "allowed",
   "sitemaps": [
     "https://www.techto.org/sitemap.xml"
   ],
-  "terms_forbid_automated": null,
-  "terms_forbid_republish": null,
+  "terms_forbid_automated": false,
+  "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": "https://docs.google.com/document/d/e/2PACX-1vQd_C_Nt9pwEy5bLQ075wA0QfHpXD922eHMN659rUTw32wK-IckCGhFisWCMI0W2a-Pq8gSd8YxEw4N/pub",
+  "terms_url": "https://techto.org/event/the-founders-collective-nov-25-2026",
   "url": "https://techto.org/events",
   "verdict": "allowed"
 }
