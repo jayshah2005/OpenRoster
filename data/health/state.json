@@ -501,7 +501,7 @@
     "failing": 2,
     "held_for_review": 29,
     "last_run": "2026-12-18",
-    "listings": 212,
+    "listings": 217,
     "runnable": 47
   },
   "sources": {
@@ -524,11 +524,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 61,
+      "last_nonzero": 62,
       "last_ok": "2026-12-18",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 61,
+      "raw_count": 62,
       "refused": false
     },
     "bmo-student-events": {
@@ -563,11 +563,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 654,
+      "last_nonzero": 653,
       "last_ok": "2026-12-18",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 654,
+      "raw_count": 653,
       "refused": false
     },
     "carleton-career-events-api": {
@@ -757,7 +757,7 @@
       "count": 0,
       "error": null,
       "fingerprint": null,
-      "healthy_streak": 1,
+      "healthy_streak": 2,
       "last_nonzero": 1,
       "last_ok": "2026-12-18",
       "ok": true,
@@ -1442,7 +1442,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 120,
+      "consecutive_failures": 121,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-18&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1521,7 +1521,7 @@
     },
     "uoft-central-events": {
       "consecutive_failures": 0,
-      "count": 9,
+      "count": 10,
       "error": null,
       "fingerprint": "2582d80484a2",
       "healthy_streak": 2,
@@ -1533,7 +1533,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 17,
+      "consecutive_failures": 18,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1573,15 +1573,15 @@
     },
     "uoguelph-gryphlife-campusgroups-ics": {
       "consecutive_failures": 0,
-      "count": 1,
+      "count": 8,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 852,
+      "last_nonzero": 909,
       "last_ok": "2026-12-18",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 852,
+      "raw_count": 909,
       "refused": false
     },
     "uoguelph-news-events-tribe": {

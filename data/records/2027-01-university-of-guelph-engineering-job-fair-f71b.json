@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-19T19:30:00Z",
+  "first_seen": "2026-12-18T12:45:44.215841Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-university-of-guelph-engineering-job-fair-f71b",
+  "last_seen": "2026-12-18T12:45:44.215841Z",
+  "last_verified": "2026-12-18T12:45:44.215841Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "Sign in to download the location"
+  },
+  "mode": "in_person",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "University of Guelph GryphLife (CampusGroups) public iCal",
+  "registration": {
+    "route": "public_link",
+    "url": "https://uoguelph.campusgroups.com/rsvp?id=382262"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "uoguelph-gryphlife-campusgroups-ics:a4525d379783",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-18T12:45:44.215841Z",
+      "source_id": "uoguelph-gryphlife-campusgroups-ics",
+      "url": "https://uoguelph.campusgroups.com/rsvp?id=382262"
+    }
+  ],
+  "start": "2027-01-19T16:30:00Z",
+  "status": "scheduled",
+  "summary": "Career fair by University of Guelph GryphLife (CampusGroups) public iCal.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Engineering Job Fair",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "career_fair"
+}
