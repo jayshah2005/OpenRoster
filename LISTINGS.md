@@ -2,14 +2,13 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-217 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+216 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
 | Not listed | Dec 18 | [O Christmas Tea: A British Comedy – December 18 (3:00PM & 7:30PM)](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-18-5431/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
-| Not listed | Dec 18 | [Master’s Thesis Presentation • Formal Methods • RuSMT: An Executable Semantics as Conformance Oracle and Test Suite Synthesizer](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-formal-methods-rusmt-9978/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 18 | [Cosmo Hacks](https://openroster-seven.vercel.app/o/2026-12-cosmo-hacks-4c8d/) | Cosmo Hacks | Hackathon | Online | attend |
 | Not listed | Dec 18 | [Movie Night!](https://openroster-seven.vercel.app/o/2026-12-sheridan-robotics-cl-movie-night-6281/) | Sheridan Robotics Club (Davis) | Info session | Oakville, ON | attend |
 | Not listed | Dec 19 | [Toronto Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-toronto-tech-community-coffee-meetup-6dc9/) | Careerin Tech Society (Luma iCal) | Networking | Toronto, ON | attend |
