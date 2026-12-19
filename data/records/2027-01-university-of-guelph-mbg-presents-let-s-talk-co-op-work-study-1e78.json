@@ -27,11 +27,23 @@
       "field": "start",
       "new": "2027-01-13T23:30:00+00:00",
       "old": "2027-01-13T16:30:00+00:00"
+    },
+    {
+      "at": "2026-12-19T05:13:01.432217Z",
+      "field": "start",
+      "new": "2027-01-13T16:30:00+00:00",
+      "old": "2027-01-13T23:30:00+00:00"
+    },
+    {
+      "at": "2026-12-19T05:13:01.432217Z",
+      "field": "start",
+      "new": "2027-01-13T23:30:00+00:00",
+      "old": "2027-01-13T16:30:00+00:00"
     }
   ],
   "id": "2027-01-university-of-guelph-mbg-presents-let-s-talk-co-op-work-study-1e78",
-  "last_seen": "2026-12-18T05:23:53.075300Z",
-  "last_verified": "2026-12-18T05:23:53.075300Z",
+  "last_seen": "2026-12-19T05:13:01.432217Z",
+  "last_verified": "2026-12-19T05:13:01.432217Z",
   "location": {
     "city": "Guelph",
     "country": "CA",
@@ -139,13 +151,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-18T05:23:53.075300Z",
+      "fetched_at": "2026-12-19T05:13:01.432217Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=381322"
     },
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-18T12:45:44.215841Z",
+      "fetched_at": "2026-12-19T05:13:01.432217Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382263"
     }

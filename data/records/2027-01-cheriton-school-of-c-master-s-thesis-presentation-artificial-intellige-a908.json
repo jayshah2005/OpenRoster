@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-a908",
-  "last_seen": "2026-12-18T21:59:18.100180Z",
-  "last_verified": "2026-12-18T21:59:18.100180Z",
+  "last_seen": "2026-12-19T05:13:01.432217Z",
+  "last_verified": "2026-12-19T05:13:01.432217Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-18T21:59:18.100180Z",
+      "fetched_at": "2026-12-19T05:13:01.432217Z",
       "source_id": "uwaterloo-cs-events-ics",
       "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-ai-ml-from-user-intent-to-task-input-spatial-prompts-for-referring-image-segmentation"
     }
