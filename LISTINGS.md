@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-216 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+215 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
 | Not listed | Dec 18 | [O Christmas Tea: A British Comedy – December 18 (3:00PM & 7:30PM)](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-18-5431/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
 | Not listed | Dec 18 | [Cosmo Hacks](https://openroster-seven.vercel.app/o/2026-12-cosmo-hacks-4c8d/) | Cosmo Hacks | Hackathon | Online | attend |
-| Not listed | Dec 18 | [Movie Night!](https://openroster-seven.vercel.app/o/2026-12-sheridan-robotics-cl-movie-night-6281/) | Sheridan Robotics Club (Davis) | Info session | Oakville, ON | attend |
 | Not listed | Dec 19 | [Toronto Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-toronto-tech-community-coffee-meetup-6dc9/) | Careerin Tech Society (Luma iCal) | Networking | Toronto, ON | attend |
 | Not listed | Dec 19 | [Surrey Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-surrey-tech-community-coffee-meetup-dc3e/) | Careerin Tech Society (Luma iCal) | Networking | Central, ON | attend |
 | Not listed | Dec 19 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-richmond-tech-community-coffee-meetup-0081/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
