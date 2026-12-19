@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-18T15:57:04.816202+00:00",
-  "dated_items_in_html": 116,
+  "checked": "2026-12-19T15:11:03.484225+00:00",
+  "dated_items_in_html": 118,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
@@ -15,7 +15,7 @@
   "terms_forbid_automated": false,
   "terms_forbid_republish": false,
   "terms_quotes": [],
-  "terms_url": "https://techto.org/event/the-founders-collective-nov-25-2026",
+  "terms_url": "https://techto.org/event/yc-alumni-holiday-party-dec-2-2026",
   "url": "https://techto.org/events",
   "verdict": "allowed"
 }
