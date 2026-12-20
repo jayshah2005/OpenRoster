@@ -2,16 +2,13 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-213 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+210 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
 | Not listed | Dec 18 | [Cosmo Hacks](https://openroster-seven.vercel.app/o/2026-12-cosmo-hacks-4c8d/) | Cosmo Hacks | Hackathon | Online | attend |
-| Not listed | Dec 19 | [Surrey Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-surrey-tech-community-coffee-meetup-dc3e/) | Careerin Tech Society (Luma iCal) | Networking | Central, ON | attend |
-| Not listed | Dec 19 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2026-12-careerin-tech-societ-richmond-tech-community-coffee-meetup-0081/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
-| Not listed | Dec 19 | [O Christmas Tea: A British Comedy – December 19](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-19-6197/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
 | Not listed | Dec 20 | [O Christmas Tea: A British Comedy – December 20 (2:00PM & 6:30PM)](https://openroster-seven.vercel.app/o/2026-12-algonquin-students-a-o-christmas-tea-a-british-comedy-december-20-2-00-d41b/) | Algonquin Students' Association events (Tribe) | Other | London, ON | attend |
 | Not listed | Dec 21 | [Deadline to apply for the Career Discovery Program](https://openroster-seven.vercel.app/o/2026-12-wilfrid-laurier-univ-deadline-to-apply-for-the-career-discovery-progra-4d05/) | Wilfrid Laurier University events calendar (iCal) | Program | TBA | attend |
 | Not listed | Dec 22 | [ChemE Master of Engineering (MEng) Online Application Support Drop-In](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b3a4/) | U of T central events aggregator | Other | Online | attend |
