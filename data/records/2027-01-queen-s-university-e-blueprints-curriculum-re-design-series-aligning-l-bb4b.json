@@ -1,0 +1,72 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-20T12:00:00-05:00",
+  "first_seen": "2026-12-20T17:24:52.619878Z",
+  "geo": {
+    "lat": 52.13899,
+    "lon": -106.60402,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-01-queen-s-university-e-blueprints-curriculum-re-design-series-aligning-l-bb4b",
+  "last_seen": "2026-12-20T17:24:52.619878Z",
+  "last_verified": "2026-12-20T17:24:52.619878Z",
+  "location": {
+    "city": "Sutherland",
+    "country": "CA",
+    "region": "CA-SK",
+    "venue_name": null
+  },
+  "mode": "in_person",
+  "near_schools": [],
+  "obtained_via": [
+    "rss"
+  ],
+  "organizer": "Queen's University events calendar (RSS)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://www.queensu.ca/eventscalendar/events/blueprints-curriculum-re-design-series-aligning-learning-outcomes-assessment"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": null,
+  "sources": [
+    {
+      "adapter": "rss",
+      "fetched_at": "2026-12-20T17:24:52.619878Z",
+      "source_id": "queens-events-rss",
+      "url": "https://www.queensu.ca/eventscalendar/events/blueprints-curriculum-re-design-series-aligning-learning-outcomes-assessment"
+    }
+  ],
+  "start": "2027-01-20T10:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Workshop by Queen's University events calendar (RSS) in Sutherland.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Blueprints: Curriculum Re/Design Series | Aligning Learning Outcomes with Assessment",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "workshop"
+}

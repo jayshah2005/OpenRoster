@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-210 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+212 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -80,7 +80,9 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 19 | [Interviewing 101](https://openroster-seven.vercel.app/o/2027-01-bmo-interviewing-101-846b/) | BMO | Workshop | Online | attend |
 | Not listed | Jan 19 | [Geography, Tourism & Environmental Sustainability Alumni Career Night](https://openroster-seven.vercel.app/o/2027-01-department-of-geogra-geography-tourism-environmental-sustainability-al-004a/) | Department of Geography and Tourism Studies | Networking | St. Catharines, ON | attend |
 | Not listed | Jan 20 | [Mock Interviews: Uniformed Officer for York Regional Police](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-mock-interviews-uniformed-officer-for-york-region-0213/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
+| Not listed | Jan 20 | [Blueprints: Curriculum Re/Design Series \| Aligning Learning Outcomes with Assessment](https://openroster-seven.vercel.app/o/2027-01-queen-s-university-e-blueprints-curriculum-re-design-series-aligning-l-bb4b/) | Queen's University events calendar (RSS) | Workshop | Sutherland, SK | attend |
 | Not listed | Jan 20 | [Resume Boost Table in UC Courtyard](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-resume-boost-table-in-uc-courtyard-b947/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
+| Not listed | Jan 20 | [Engineering & Technology Fair](https://openroster-seven.vercel.app/o/2027-01-queen-s-university-e-engineering-technology-fair-dd8d/) | Queen's University events calendar (RSS) | Workshop | Kingston, ON | attend |
 | Not listed | Jan 20 | [Prepare for the Fair: Resume Pop-up](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-prepare-for-the-fair-resume-pop-up-cb2d/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
 | Not listed | Jan 20 | [AI Build Day: Info Session (virtual)](https://openroster-seven.vercel.app/o/2027-01-wetech-alliance-even-ai-build-day-info-session-virtual-4c45/) | WEtech Alliance events (Windsor-Essex) | Info session | Online | attend |
 | Not listed | Jan 20 | [Experience Expo Prep Sessions!](https://openroster-seven.vercel.app/o/2027-01-career-education-experience-expo-prep-sessions-07ae/) | Career Education | Workshop | St. Catharines, ON | attend |

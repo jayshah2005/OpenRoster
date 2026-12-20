@@ -144,17 +144,6 @@
       "url": "https://hackthe6ix.com"
     },
     {
-      "evidence": "Skip to Main Content Toggle navigation Toggle information Toggle search Search Site and People Info for Future Students Current Students Faculty and Staff Teachers and Counsellors Alumni Media Donors Future Students Current Students Faculty and Staff Teachers and Counsellors Alumni Media Donors Abou",
-      "key": "hackathon:hack-the-world-tmu|hackathon:hack-the-world-tmu",
-      "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
-      ],
-      "source_id": "hackathon:hack-the-world-tmu",
-      "title": "Hack the World (TMU)",
-      "url": "https://www.torontomu.ca/innovation-boost-zone/hacktheworld/"
-    },
-    {
       "evidence": "",
       "key": "hackathon:hacktrent|hackathon:hacktrent",
       "reasons": [
@@ -330,6 +319,12 @@
       "url": "https://alumni.utoronto.ca/events/deepfakes-cybercrime-and-staying-safe-digital-world"
     }
   ],
-  "possible_duplicates": [],
+  "possible_duplicates": [
+    {
+      "existing": "2027-01-university-of-guelph-engineering-job-fair-f71b",
+      "new": "2027-01-queen-s-university-e-engineering-technology-fair-dd8d",
+      "score": 88.9
+    }
+  ],
   "role_calls": []
 }
