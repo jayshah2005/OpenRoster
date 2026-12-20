@@ -570,11 +570,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 710,
+      "last_nonzero": 715,
       "last_ok": "2026-12-20",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 710,
+      "raw_count": 715,
       "refused": false
     },
     "carleton-career-events-api": {
@@ -1415,11 +1415,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 6,
+      "last_nonzero": 5,
       "last_ok": "2026-12-20",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 6,
+      "raw_count": 5,
       "refused": false
     },
     "luma-waterloo-tech-week": {
@@ -1449,7 +1449,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 129,
+      "consecutive_failures": 130,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-20&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1480,11 +1480,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 29,
+      "last_nonzero": 33,
       "last_ok": "2026-12-20",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 29,
+      "raw_count": 33,
       "refused": false
     },
     "scotiabank-campus-events": {
@@ -1540,7 +1540,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 26,
+      "consecutive_failures": 27,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1688,11 +1688,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 301,
+      "last_nonzero": 305,
       "last_ok": "2026-12-20",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 301,
+      "raw_count": 305,
       "refused": false
     },
     "western-events-json": {
