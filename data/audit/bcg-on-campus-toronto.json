@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T15:26:38.209453+00:00",
+  "checked": "2026-12-21T19:26:05.374193+00:00",
   "dated_items_in_html": 0,
   "feeds": [],
   "http_status": 200,
@@ -13,8 +13,8 @@
   ],
   "robots": "allowed",
   "sitemaps": [
-    "https://careers.bcg.com/global/en/sitemap_index.xml",
     "https://careers.bcg.com/ca/fr/sitemap_index.xml",
+    "https://careers.bcg.com/global/en/sitemap_index.xml",
     "https://careers.bcg.com/jp/ja/sitemap_index.xml"
   ],
   "terms_forbid_automated": true,
