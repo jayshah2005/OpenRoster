@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-queen-s-university-e-blueprints-curriculum-re-design-series-aligning-l-bb4b",
-  "last_seen": "2026-12-20T17:24:52.619878Z",
-  "last_verified": "2026-12-20T17:24:52.619878Z",
+  "last_seen": "2026-12-21T05:40:55.122759Z",
+  "last_verified": "2026-12-21T05:40:55.122759Z",
   "location": {
     "city": "Sutherland",
     "country": "CA",
@@ -53,7 +53,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-20T17:24:52.619878Z",
+      "fetched_at": "2026-12-21T05:40:55.122759Z",
       "source_id": "queens-events-rss",
       "url": "https://www.queensu.ca/eventscalendar/events/blueprints-curriculum-re-design-series-aligning-learning-outcomes-assessment"
     }
