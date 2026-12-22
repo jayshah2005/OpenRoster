@@ -16,7 +16,14 @@
     "lon": -79.83713,
     "source": "gazetteer"
   },
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-22T23:07:36.004178Z",
+      "field": "status",
+      "new": "cancelled",
+      "old": "scheduled"
+    }
+  ],
   "id": "2027-02-career-education-brock-university-teacher-recruitment-fair-winter-2-bb6d",
   "last_seen": "2026-12-22T00:36:44.829122Z",
   "last_verified": "2026-12-22T00:36:44.829122Z",
@@ -145,7 +152,7 @@
     }
   ],
   "start": "2027-02-03T11:00:00-05:00",
-  "status": "scheduled",
+  "status": "cancelled",
   "summary": "Free career fair by Career Education in Burlington.",
   "tags": [],
   "timezone": "America/Toronto",

@@ -135,8 +135,8 @@
   "review": null,
   "roles": [
     {
-      "closes": null,
-      "evidence": null,
+      "closes": "2027-01-08T23:59:00-05:00",
+      "evidence": "closed. Volunteer applications are still open. January 8–10, 2027 at Myhal Centre @Uo",
       "opens": null,
       "role": "participant",
       "status": "closed",
@@ -165,7 +165,7 @@
   ],
   "start": "2027-01-08T00:00:00-05:00",
   "status": "scheduled",
-  "summary": "Hackathon by Hack Canada in Toronto for high-school students. Beginners welcome. Also looking for volunteers.",
+  "summary": "Hackathon by Hack Canada in Toronto for high-school students. Beginners welcome. Apply by Jan 8. Also looking for volunteers.",
   "tags": [
     "beginner_friendly"
   ],

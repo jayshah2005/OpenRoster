@@ -1,0 +1,68 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-01-14T15:00:00-05:00",
+  "first_seen": "2026-12-22T23:07:36.004178Z",
+  "geo": null,
+  "history": [],
+  "id": "2027-01-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-02a6",
+  "last_seen": "2026-12-22T23:07:36.004178Z",
+  "last_verified": "2026-12-22T23:07:36.004178Z",
+  "location": {
+    "city": null,
+    "country": null,
+    "region": null,
+    "venue_name": "DC - William G. Davis Computer Research Centre 200 University Avenue West Online master’s thesis presentation Waterloo O"
+  },
+  "mode": "online",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Cheriton School of Computer Science events (iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-ai-ml-fermi-exploiting-relations-for-membership-inference-against-tabular-diffusion-models"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "uwaterloo-cs-events-ics:4a33d493036f",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-22T23:07:36.004178Z",
+      "source_id": "uwaterloo-cs-events-ics",
+      "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-ai-ml-fermi-exploiting-relations-for-membership-inference-against-tabular-diffusion-models"
+    }
+  ],
+  "start": "2027-01-14T14:00:00-05:00",
+  "status": "scheduled",
+  "summary": "Online event by Cheriton School of Computer Science events (iCal).",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Master’s Thesis Presentation • Artificial Intelligence | Machine Learning • FERMI: Exploiting Relations for Membership Inference Against Tabular Diffusion Models",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}

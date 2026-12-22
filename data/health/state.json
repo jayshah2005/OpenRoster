@@ -411,6 +411,7 @@
     "2026-12-cheriton-school-of-c-master-s-research-paper-presentation-bioinformati-8925": 2,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-algorithms-and-compl-374c": 2,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-8cd3": 1,
+    "2026-12-cheriton-school-of-c-master-s-thesis-presentation-cryptography-securit-928e": 1,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-cryptography-securit-b7c6": 2,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-formal-methods-rusmt-9978": 3,
     "2026-12-cheriton-school-of-c-master-s-thesis-presentation-human-computer-inter-3786": 2,
@@ -455,7 +456,7 @@
     "2026-12-u-of-t-central-event-brn-thought-leaders-approaches-to-ai-trust-and-co-c5a1": 2,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-1434": 2,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-8de9": 1,
-    "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b3a4": 1,
+    "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b3a4": 2,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-f85d": 1,
     "2026-12-u-of-t-central-event-computer-science-project-showcase-b94e": 2,
     "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa": 2,
@@ -509,22 +510,22 @@
   "pipeline": {
     "approved": 106,
     "configured": 118,
-    "failing": 2,
+    "failing": 4,
     "held_for_review": 30,
     "last_run": "2026-12-22",
     "listings": 218,
-    "runnable": 47
+    "runnable": 46
   },
   "sources": {
     "accelerator-centre-tribe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "count": 0,
-      "error": null,
+      "error": "FetchError: https://www.acceleratorcentre.com/wp-json/tribe/events/v1/events?start_date=2026-12-22&per_page=50: HTTP 403",
       "fingerprint": null,
-      "healthy_streak": 2,
+      "healthy_streak": 0,
       "last_nonzero": 1,
       "last_ok": "2026-12-22",
-      "ok": true,
+      "ok": false,
       "prev_fingerprint": null,
       "raw_count": 1,
       "refused": false
@@ -535,11 +536,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 59,
+      "last_nonzero": 60,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 59,
+      "raw_count": 60,
       "refused": false
     },
     "bmo-student-events": {
@@ -574,11 +575,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 716,
+      "last_nonzero": 717,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 716,
+      "raw_count": 717,
       "refused": false
     },
     "carleton-career-events-api": {
@@ -636,14 +637,14 @@
     "fsu-events-ics": {
       "consecutive_failures": 0,
       "count": 0,
-      "error": null,
+      "error": "response is not an iCalendar file",
       "fingerprint": null,
-      "healthy_streak": 2,
+      "healthy_streak": 0,
       "last_nonzero": 20,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 20,
+      "raw_count": 0,
       "refused": false
     },
     "hackathon:bearhacks": {
@@ -1141,14 +1142,14 @@
       "refused": false
     },
     "hackathon:spooky-game-jam-centre-for-digital-humanities": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "count": 0,
-      "error": null,
+      "error": "https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/: HTTP 403",
       "fingerprint": null,
-      "healthy_streak": 2,
+      "healthy_streak": 0,
       "last_nonzero": 1,
       "last_ok": "2026-12-22",
-      "ok": true,
+      "ok": false,
       "prev_fingerprint": null,
       "raw_count": 1,
       "refused": false
@@ -1453,7 +1454,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 134,
+      "consecutive_failures": 135,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-22&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1544,7 +1545,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1588,11 +1589,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 927,
+      "last_nonzero": 934,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 927,
+      "raw_count": 934,
       "refused": false
     },
     "uoguelph-news-events-tribe": {
@@ -1623,15 +1624,15 @@
     },
     "uwaterloo-cs-events-ics": {
       "consecutive_failures": 0,
-      "count": 4,
+      "count": 5,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 4,
+      "last_nonzero": 5,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 4,
+      "raw_count": 5,
       "refused": false
     },
     "uwaterloo-csclub-ics": {
@@ -1692,11 +1693,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 316,
+      "last_nonzero": 321,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 316,
+      "raw_count": 321,
       "refused": false
     },
     "western-events-json": {
