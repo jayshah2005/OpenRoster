@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-careerin-tech-societ-burnaby-tech-community-coffee-meetup-0958",
-  "last_seen": "2026-12-21T05:40:55.122759Z",
-  "last_verified": "2026-12-21T05:40:55.122759Z",
+  "last_seen": "2026-12-22T00:36:44.829122Z",
+  "last_verified": "2026-12-22T00:36:44.829122Z",
   "location": {
     "city": "Burnaby",
     "country": "CA",
@@ -53,7 +53,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-21T05:40:55.122759Z",
+      "fetched_at": "2026-12-22T00:36:44.829122Z",
       "source_id": "luma-careerin-tech-society",
       "url": "https://luma.com/BurnabyTechCoffee2027Jan30"
     }

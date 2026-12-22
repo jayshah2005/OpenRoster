@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-western-university-e-sex-disability-chronic-pain-webinar-3bb6",
-  "last_seen": "2026-12-21T05:40:55.122759Z",
-  "last_verified": "2026-12-21T05:40:55.122759Z",
+  "last_seen": "2026-12-22T00:36:44.829122Z",
+  "last_verified": "2026-12-22T00:36:44.829122Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -50,13 +50,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-21T05:40:55.122759Z",
+      "fetched_at": "2026-12-22T00:36:44.829122Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-21T05:40:55.122759Z",
+      "fetched_at": "2026-12-22T00:36:44.829122Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/se-sex-disability-chronic-pain-webinar.html"
     }
