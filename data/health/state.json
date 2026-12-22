@@ -430,7 +430,7 @@
     "2026-12-cheriton-school-of-c-phd-seminar-computer-graphics-real-time-subsurfac-e1f9": 2,
     "2026-12-cheriton-school-of-c-seminar-algorithms-and-complexity-characterizing-b083": 3,
     "2026-12-co-op-education-recharge-reset-ad7a": 1,
-    "2026-12-cosmo-hacks-4c8d": 1,
+    "2026-12-cosmo-hacks-4c8d": 2,
     "2026-12-creative-technologie-blender-workshop-make-your-own-low-poly-pok-mon-74b3": 2,
     "2026-12-durham-college-event-explore-dc-webinar-e98d": 2,
     "2026-12-durham-college-event-level-up-your-ai-generated-resum-and-cover-letter-10d5": 1,
@@ -455,6 +455,7 @@
     "2026-12-u-of-t-central-event-brn-thought-leaders-approaches-to-ai-trust-and-co-c5a1": 2,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-1434": 2,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-8de9": 1,
+    "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b3a4": 1,
     "2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-f85d": 1,
     "2026-12-u-of-t-central-event-computer-science-project-showcase-b94e": 2,
     "2026-12-u-of-t-central-event-free-webinar-unlocking-the-power-of-coaching-in-c8fa": 2,
@@ -511,7 +512,7 @@
     "failing": 2,
     "held_for_review": 30,
     "last_run": "2026-12-22",
-    "listings": 219,
+    "listings": 218,
     "runnable": 47
   },
   "sources": {
@@ -520,7 +521,7 @@
       "count": 0,
       "error": null,
       "fingerprint": null,
-      "healthy_streak": 1,
+      "healthy_streak": 2,
       "last_nonzero": 1,
       "last_ok": "2026-12-22",
       "ok": true,
@@ -1271,15 +1272,15 @@
     },
     "laurier-events-ics": {
       "consecutive_failures": 0,
-      "count": 11,
+      "count": 10,
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 121,
+      "last_nonzero": 120,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 121,
+      "raw_count": 120,
       "refused": false
     },
     "loyalist-events-tribe": {
@@ -1452,7 +1453,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 133,
+      "consecutive_failures": 134,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-22&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1543,7 +1544,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1587,11 +1588,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 913,
+      "last_nonzero": 927,
       "last_ok": "2026-12-22",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 913,
+      "raw_count": 927,
       "refused": false
     },
     "uoguelph-news-events-tribe": {

@@ -2,13 +2,12 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-212 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+211 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
 | Not listed | Dec 14 | [Syntax Hacks 2026](https://openroster-seven.vercel.app/o/2026-12-syntax-hacks-2026-069b/) | Syntax Hacks 2026 | Hackathon | Online | attend |
 | Not listed | Jan 16 | [McHacks](https://openroster-seven.vercel.app/o/2027-01-mchacks-bf85/) | McHacks | Hackathon | Montreal, QC | attend, judge |
-| Not listed | Dec 18 | [Cosmo Hacks](https://openroster-seven.vercel.app/o/2026-12-cosmo-hacks-4c8d/) | Cosmo Hacks | Hackathon | Online | attend |
 | Not listed | Dec 22 | [ChemE Master of Engineering (MEng) Online Application Support Drop-In](https://openroster-seven.vercel.app/o/2026-12-u-of-t-central-event-cheme-master-of-engineering-meng-online-applicati-b3a4/) | U of T central events aggregator | Other | Online | attend |
 | Not listed | Dec 22 | [Master’s Thesis Presentation • Cryptography, Security, and Privacy (CrySP) • Linear-Cost, Constant-Round Noise Sampling in Three-Party Computation](https://openroster-seven.vercel.app/o/2026-12-cheriton-school-of-c-master-s-thesis-presentation-cryptography-securit-928e/) | Cheriton School of Computer Science events (iCal) | Other | Waterloo, ON | attend |
 | Not listed | Dec 26 | [NextGen STEM Hackathon](https://openroster-seven.vercel.app/o/2026-12-nextgen-stem-hackathon-bb15/) | NextGen STEM Hackathon | Hackathon | Online | attend |
@@ -52,7 +51,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 13 | [MBG Presents: Let's Talk Co-op & Work Study](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-mbg-presents-let-s-talk-co-op-work-study-1e78/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | Guelph, ON | attend |
 | Jan 13 | Nov 18 | [Siemens Healthineers Innovation Think Tank](https://openroster-seven.vercel.app/o/2026-11-brock-linc-siemens-healthineers-innovation-think-tank-b8e0/) | Brock LINC | Other | St. Catharines, ON | attend |
 | Not listed | Jan 14 | [Prepare for the Fair: Resume and Cover Letter Clinic](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-prepare-for-the-fair-resume-and-cover-letter-clin-e488/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
-| Not listed | Jan 14 | [Careers in Communications Panel and 25th Anniversary Celebration](https://openroster-seven.vercel.app/o/2027-01-wilfrid-laurier-univ-careers-in-communications-panel-and-25th-annivers-6eda/) | Wilfrid Laurier University events calendar (iCal) | Tech talk | TBA | attend |
+| Not listed | Jan 14 | [Careers in Communications Panel and 25th Anniversary Celebration](https://openroster-seven.vercel.app/o/2027-01-wilfrid-laurier-univ-careers-in-communications-panel-and-25th-annivers-6eda/) | Wilfrid Laurier University events calendar (iCal) | Tech talk | Online | attend |
 | Not listed | Jan 14 | [Python Basics](https://openroster-seven.vercel.app/o/2027-01-brock-economics-stud-python-basics-2253/) | Brock Economics Students' Association | Workshop | St. Catharines, ON | attend |
 | Not listed | Jan 14 | [Experience Guelph Job Fair Day 2](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-experience-guelph-job-fair-day-2-8366/) | University of Guelph GryphLife (CampusGroups) public iCal | Career fair | Guelph, ON | attend |
 | Not listed | Jan 14 | [Research Data Management: A Comprehensive Introduction](https://openroster-seven.vercel.app/o/2027-01-brock-library-research-data-management-a-comprehensive-introduct-e212/) | Brock Library | Workshop | Online | attend |

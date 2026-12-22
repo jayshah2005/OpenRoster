@@ -55,7 +55,7 @@
     }
   ],
   "start": "2026-12-18T21:00:00Z",
-  "status": "scheduled",
+  "status": "past",
   "summary": "Online hackathon by Cosmo Hacks for mostly high-school students.",
   "tags": [
     "mostly_high_school"

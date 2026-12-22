@@ -16,7 +16,20 @@
     "lon": -80.25599,
     "source": "gazetteer"
   },
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-22T14:00:35.629088Z",
+      "field": "start",
+      "new": "2027-01-13T11:30:00-05:00",
+      "old": "2027-01-14T16:30:00+00:00"
+    },
+    {
+      "at": "2026-12-22T14:00:35.629088Z",
+      "field": "start",
+      "new": "2027-01-14T16:30:00+00:00",
+      "old": "2027-01-13T11:30:00-05:00"
+    }
+  ],
   "id": "2027-01-university-of-guelph-experience-guelph-job-fair-day-2-8366",
   "last_seen": "2026-12-22T00:36:44.829122Z",
   "last_verified": "2026-12-22T00:36:44.829122Z",
@@ -140,7 +153,7 @@
     }
   ],
   "start": "2027-01-14T16:30:00Z",
-  "status": "scheduled",
+  "status": "moved",
   "summary": "Career fair by University of Guelph GryphLife (CampusGroups) public iCal in Guelph.",
   "tags": [],
   "timezone": "America/Toronto",
