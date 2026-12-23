@@ -52,6 +52,12 @@
       "fetched_at": "2026-12-23T06:00:48.980626Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382272"
+    },
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-23T13:50:04.704830Z",
+      "source_id": "uoguelph-gryphlife-campusgroups-ics",
+      "url": "https://uoguelph.campusgroups.com/rsvp?id=382392"
     }
   ],
   "start": "2027-01-28T16:30:00Z",
