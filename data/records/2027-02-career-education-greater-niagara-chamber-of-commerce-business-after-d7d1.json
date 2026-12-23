@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-02-career-education-greater-niagara-chamber-of-commerce-business-after-d7d1",
-  "last_seen": "2026-12-22T00:36:44.829122Z",
-  "last_verified": "2026-12-22T00:36:44.829122Z",
+  "last_seen": "2026-12-23T06:00:48.980626Z",
+  "last_verified": "2026-12-23T06:00:48.980626Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-22T00:36:44.829122Z",
+      "fetched_at": "2026-12-23T06:00:48.980626Z",
       "source_id": "brock-experiencebu-rss",
       "url": "https://experiencebu.brocku.ca/event/340306"
     }

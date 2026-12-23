@@ -40,11 +40,23 @@
       "field": "start",
       "new": "2027-01-14T16:30:00+00:00",
       "old": "2027-01-13T11:30:00-05:00"
+    },
+    {
+      "at": "2026-12-23T06:00:48.980626Z",
+      "field": "start",
+      "new": "2027-01-13T11:30:00-05:00",
+      "old": "2027-01-14T16:30:00+00:00"
+    },
+    {
+      "at": "2026-12-23T06:00:48.980626Z",
+      "field": "start",
+      "new": "2027-01-14T16:30:00+00:00",
+      "old": "2027-01-13T11:30:00-05:00"
     }
   ],
   "id": "2027-01-university-of-guelph-experience-guelph-job-fair-day-2-8366",
-  "last_seen": "2026-12-22T00:36:44.829122Z",
-  "last_verified": "2026-12-22T00:36:44.829122Z",
+  "last_seen": "2026-12-23T06:00:48.980626Z",
+  "last_verified": "2026-12-23T06:00:48.980626Z",
   "location": {
     "city": "Guelph",
     "country": "CA",
@@ -153,13 +165,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-22T00:36:44.829122Z",
+      "fetched_at": "2026-12-23T06:00:48.980626Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382264"
     },
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-22T00:36:44.829122Z",
+      "fetched_at": "2026-12-23T06:00:48.980626Z",
       "source_id": "uoguelph-news-events-tribe",
       "url": "https://news.uoguelph.ca/event/experience-guelph-job-fair-day-1-2/"
     }
