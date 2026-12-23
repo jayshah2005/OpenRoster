@@ -8,10 +8,17 @@
   "eligibility": [
     "unknown"
   ],
-  "end": "2027-01-27T16:20:00Z",
+  "end": "2027-01-27T23:30:00Z",
   "first_seen": "2026-12-18T12:45:44.215841Z",
   "geo": null,
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-23T22:56:33.038989Z",
+      "field": "start",
+      "new": "2027-01-27T22:00:00+00:00",
+      "old": "2027-01-27T15:30:00+00:00"
+    }
+  ],
   "id": "2027-01-university-of-guelph-virtual-workshop-how-to-start-your-job-search-511d",
   "last_seen": "2026-12-23T06:00:48.980626Z",
   "last_verified": "2026-12-23T06:00:48.980626Z",
@@ -29,7 +36,7 @@
   "organizer": "University of Guelph GryphLife (CampusGroups) public iCal",
   "registration": {
     "route": "public_link",
-    "url": "https://uoguelph.campusgroups.com/rsvp?id=382271"
+    "url": "https://uoguelph.campusgroups.com/rsvp?id=382389"
   },
   "review": null,
   "roles": [
@@ -60,15 +67,15 @@
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382389"
     }
   ],
-  "start": "2027-01-27T15:30:00Z",
-  "status": "scheduled",
-  "summary": "Online workshop by University of Guelph GryphLife (CampusGroups) public iCal.",
+  "start": "2027-01-27T22:00:00Z",
+  "status": "moved",
+  "summary": "Event by University of Guelph GryphLife (CampusGroups) public iCal.",
   "tags": [],
   "timezone": "America/Toronto",
-  "title": "Virtual Workshop: How to Start Your Job Search",
+  "title": "International Student Career Week Series: Navigating Discrimination in the Workplace",
   "travel_support": {
     "note": null,
     "stated": false
   },
-  "type": "workshop"
+  "type": "other"
 }
