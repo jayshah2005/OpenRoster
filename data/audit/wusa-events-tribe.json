@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-22T17:14:32.106100+00:00",
+  "checked": "2026-12-24T16:51:36.209069+00:00",
   "dated_items_in_html": 0,
   "feeds": [],
-  "http_status": 403,
+  "http_status": null,
   "jsonld_events": 0,
   "known_verdict": null,
-  "login_wall": true,
+  "login_wall": false,
   "platform": "unknown",
   "reasons": [
-    "HTTP 403: login wall or bot protection; not bypassed"
+    "robots.txt disallows this path for our user agent"
   ],
-  "robots": "no_robots",
+  "robots": "disallowed",
   "sitemaps": [],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
