@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-western-university-e-rotman-lecture-sustainable-ai-is-a-myth-01b5",
-  "last_seen": "2026-12-23T06:00:48.980626Z",
-  "last_verified": "2026-12-23T06:00:48.980626Z",
+  "last_seen": "2026-12-24T06:04:56.100400Z",
+  "last_verified": "2026-12-24T06:04:56.100400Z",
   "location": {
     "city": "London",
     "country": "CA",
@@ -75,13 +75,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-23T06:00:48.980626Z",
+      "fetched_at": "2026-12-24T06:04:56.100400Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-23T06:00:48.980626Z",
+      "fetched_at": "2026-12-24T06:04:56.100400Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/01/sustainable-ai-is-a-myth.html"
     }

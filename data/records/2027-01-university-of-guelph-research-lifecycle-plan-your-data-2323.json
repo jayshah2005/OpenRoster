@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-university-of-guelph-research-lifecycle-plan-your-data-2323",
-  "last_seen": "2026-12-23T22:56:33.038989Z",
-  "last_verified": "2026-12-23T22:56:33.038989Z",
+  "last_seen": "2026-12-24T06:04:56.100400Z",
+  "last_verified": "2026-12-24T06:04:56.100400Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-23T22:56:33.038989Z",
+      "fetched_at": "2026-12-24T06:04:56.100400Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382393"
     }
