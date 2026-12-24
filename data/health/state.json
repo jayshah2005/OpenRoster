@@ -513,7 +513,7 @@
     "failing": 2,
     "held_for_review": 29,
     "last_run": "2026-12-24",
-    "listings": 223,
+    "listings": 222,
     "runnable": 45
   },
   "sources": {
@@ -1454,7 +1454,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 139,
+      "consecutive_failures": 140,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-24&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1537,15 +1537,15 @@
       "error": null,
       "fingerprint": "2582d80484a2",
       "healthy_streak": 2,
-      "last_nonzero": 100,
+      "last_nonzero": 101,
       "last_ok": "2026-12-24",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 100,
+      "raw_count": 101,
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 36,
+      "consecutive_failures": 37,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1589,11 +1589,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 948,
+      "last_nonzero": 949,
       "last_ok": "2026-12-24",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 948,
+      "raw_count": 949,
       "refused": false
     },
     "uoguelph-news-events-tribe": {
