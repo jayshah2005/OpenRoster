@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-02-university-of-guelph-winter-p4e-job-fair-a6ad",
-  "last_seen": "2026-12-24T06:04:56.100400Z",
-  "last_verified": "2026-12-24T06:04:56.100400Z",
+  "last_seen": "2026-12-25T06:00:18.289218Z",
+  "last_verified": "2026-12-25T06:00:18.289218Z",
   "location": {
     "city": "Kitchener",
     "country": "CA",
@@ -126,7 +126,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-24T06:04:56.100400Z",
+      "fetched_at": "2026-12-25T06:00:18.289218Z",
       "source_id": "uoguelph-news-events-tribe",
       "url": "https://news.uoguelph.ca/event/winter-p4e-job-fair/"
     }

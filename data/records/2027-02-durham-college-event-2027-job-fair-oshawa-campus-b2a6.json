@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-02-durham-college-event-2027-job-fair-oshawa-campus-b2a6",
-  "last_seen": "2026-12-24T06:04:56.100400Z",
-  "last_verified": "2026-12-24T06:04:56.100400Z",
+  "last_seen": "2026-12-25T06:00:18.289218Z",
+  "last_verified": "2026-12-25T06:00:18.289218Z",
   "location": {
     "city": "Oshawa",
     "country": "CA",
@@ -126,7 +126,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-24T06:04:56.100400Z",
+      "fetched_at": "2026-12-25T06:00:18.289218Z",
       "source_id": "durham-events",
       "url": "https://durhamcollege.ca/event/2027-job-fair-oshawa-campus"
     }
