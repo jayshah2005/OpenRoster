@@ -1454,7 +1454,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 142,
+      "consecutive_failures": 143,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-25&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1545,7 +1545,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 39,
+      "consecutive_failures": 40,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
