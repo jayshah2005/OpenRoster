@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-215 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+220 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 26 | [International Student Career Workshop Series: LinkedIn - Setting up, Utilizing and Optimizing your Profile](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-link-3001/) | Western University events calendar (iCal) | Workshop | TBA | attend |
 | Not listed | Jan 26 | [International Student Career Workshop Series: LinkedIn - Setting up, Utilizing and Optimizing your Profile](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-link-8095/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 26 | [Military-Connected Learner Information Webinar](https://openroster-seven.vercel.app/o/2027-01-durham-college-event-military-connected-learner-information-webinar-bca5/) | Durham College events calendar | Info session | Online | attend |
+| Not listed | Jan 26 | [Vancouver Tech Community: AI & Innovation Forum](https://openroster-seven.vercel.app/o/2027-01-careerin-tech-societ-vancouver-tech-community-ai-innovation-forum-1eba/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Jan 27 | [Experience Expo 2027](https://openroster-seven.vercel.app/o/2027-01-career-education-experience-expo-2027-f252/) | Career Education | Info session | St. Catharines, ON | attend |
 | Not listed | Jan 27 | [Info Session: Sustainable Systems Engineering (MEng)](https://openroster-seven.vercel.app/o/2027-01-faculty-of-graduate-info-session-sustainable-systems-engineering-meng-ab74/) | Faculty of Graduate Studies | Info session | Online | attend |
 | Not listed | Jan 27 | [MLA Summer 2027 Cohort – Students CfP info session](https://openroster-seven.vercel.app/o/2027-01-vector-institute-eve-mla-summer-2027-cohort-students-cfp-info-session-94d6/) | Vector Institute events (The Events Calendar REST) | Info session | TBA | attend |
@@ -172,6 +173,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Feb 11 | [Documenting Data with Confidence](https://openroster-seven.vercel.app/o/2027-02-brock-library-documenting-data-with-confidence-2480/) | Brock Library | Workshop | Online | attend |
 | Not listed | Feb 13 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-richmond-tech-community-coffee-meetup-22a4/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Feb 15 | [Winter Job Shadow Program Mentorship Sessions (FASS, FPGA & Science)](https://openroster-seven.vercel.app/o/2027-02-carleton-career-serv-winter-job-shadow-program-mentorship-sessions-fas-ae4d/) | Carleton Career Services events (WordPress REST) | Other | Ottawa, ON | attend |
+| Not listed | Feb 16 | [Vancouver Tech Community: AI & Innovation Forum](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-vancouver-tech-community-ai-innovation-forum-d3d9/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Feb 18 | [AI Build Day](https://openroster-seven.vercel.app/o/2027-02-wetech-alliance-ai-build-day-d066/) | WEtech Alliance | Info session | Windsor, | attend |
 | Not listed | Feb 19 | [Techstars Startup Weekend Vancouver 2027](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-techstars-startup-weekend-vancouver-2027-052b/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Feb 20 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-02-careerin-tech-societ-vancouver-tech-community-coffee-meetup-dd84/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
@@ -199,6 +201,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Mar 11 | [Research Data Management: A Comprehensive Introduction](https://openroster-seven.vercel.app/o/2027-03-brock-library-research-data-management-a-comprehensive-introduct-fba2/) | Brock Library | Workshop | Online | attend |
 | Not listed | Mar 13 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-03-careerin-tech-societ-richmond-tech-community-coffee-meetup-5340/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 | Not listed | Mar 16 | [Interviewing 101](https://openroster-seven.vercel.app/o/2027-03-bmo-interviewing-101-3fd2/) | BMO | Workshop | Online | attend |
+| Not listed | Mar 16 | [Vancouver Tech Community: AI & Innovation Forum](https://openroster-seven.vercel.app/o/2027-03-careerin-tech-societ-vancouver-tech-community-ai-innovation-forum-3e52/) | Careerin Tech Society (Luma iCal) | Other | Vancouver, BC | attend |
 | Not listed | Mar 20 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-03-careerin-tech-societ-vancouver-tech-community-coffee-meetup-a8d2/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Mar 22 | [Writing Resumes](https://openroster-seven.vercel.app/o/2027-03-western-university-e-writing-resumes-a15e/) | Western University events calendar (iCal) | Workshop | London, ON | attend |
 | Not listed | Mar 24 | [Quantum Colloquium and Public Talk by Physics Nobel Laureate Michel Devoret](https://openroster-seven.vercel.app/o/2027-03-u-of-t-central-event-quantum-colloquium-and-public-talk-by-physics-nob-2bed/) | U of T central events aggregator | Tech talk | TBA | attend |
@@ -221,4 +224,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Apr 17 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-vancouver-tech-community-coffee-meetup-6ef4/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Apr 21 | [Mature Student Webinar: Financing your Education](https://openroster-seven.vercel.app/o/2027-04-durham-college-event-mature-student-webinar-financing-your-education-a51c/) | Durham College events calendar | Workshop | Online | attend |
 | Not listed | Apr 22 | [AI for Earth Day 2027 – Biodiversity & Conservation](https://openroster-seven.vercel.app/o/2027-04-vector-institute-eve-ai-for-earth-day-2027-biodiversity-conservation-ed86/) | Vector Institute events (The Events Calendar REST) | Tech talk | Online | attend |
+| Not listed | Apr 24 | [Burnaby Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-burnaby-tech-community-coffee-meetup-bb63/) | Careerin Tech Society (Luma iCal) | Networking | Burnaby, BC | attend |
+| Not listed | Apr 24 | [Richmond Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-richmond-tech-community-coffee-meetup-6ec6/) | Careerin Tech Society (Luma iCal) | Networking | London, ON | attend |
 

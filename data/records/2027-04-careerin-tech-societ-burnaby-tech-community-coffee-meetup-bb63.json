@@ -1,0 +1,72 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-04-24T18:00:00Z",
+  "first_seen": "2026-12-25T22:55:28.412167Z",
+  "geo": {
+    "lat": 49.26636,
+    "lon": -122.95263,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-04-careerin-tech-societ-burnaby-tech-community-coffee-meetup-bb63",
+  "last_seen": "2026-12-25T22:55:28.412167Z",
+  "last_verified": "2026-12-25T22:55:28.412167Z",
+  "location": {
+    "city": "Burnaby",
+    "country": "CA",
+    "region": "CA-BC",
+    "venue_name": "Waves Coffee House - Kingsway, 4250 Kingsway #1, Burnaby, BC V5H 4T7, Canada"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Careerin Tech Society (Luma iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://luma.com/BurnabyTechCoffee2027Apr24"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "luma-careerin-tech-society:b24a09ef478d",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-25T22:55:28.412167Z",
+      "source_id": "luma-careerin-tech-society",
+      "url": "https://luma.com/BurnabyTechCoffee2027Apr24"
+    }
+  ],
+  "start": "2027-04-24T16:00:00Z",
+  "status": "scheduled",
+  "summary": "Networking event by Careerin Tech Society (Luma iCal) in Burnaby.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Burnaby Tech Community Coffee Meetup",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "networking"
+}
