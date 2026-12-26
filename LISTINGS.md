@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-222 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+221 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -107,7 +107,6 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 26 | [Using AI Tools for Literature Searches](https://openroster-seven.vercel.app/o/2027-01-western-university-e-using-ai-tools-for-literature-searches-253f/) | Western University events calendar (iCal) | Workshop | Online | attend |
 | Not listed | Jan 26 | [Experience Expo - Resume/CV Review Drop-in](https://openroster-seven.vercel.app/o/2027-01-career-education-experience-expo-resume-cv-review-drop-in-c8f0/) | Career Education | Workshop | St. Catharines, ON | attend |
 | Not listed | Jan 26 | [Student and Career Development Coffee Chat](https://openroster-seven.vercel.app/o/2027-01-durham-college-event-student-and-career-development-coffee-chat-82a6/) | Durham College events calendar | Info session | Whitby, ON | attend |
-| Not listed | Jan 26 | [Toronto Tech Week 2027 - Live Q&A January](https://openroster-seven.vercel.app/o/2027-01-toronto-tech-week-2027-live-q-a-january-1b76/) | Toronto Tech Week (Luma iCal) | Conference | Toronto, ON | attend |
 | Not listed | Jan 26 | [International Student Career Week Series: Working in Canada](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-international-student-career-week-series-working-c936/) | University of Guelph GryphLife (CampusGroups) public iCal | Other | TBA | attend |
 | Not listed | Jan 26 | [International Student Career Workshop Series: LinkedIn - Setting up, Utilizing and Optimizing your Profile](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-link-3001/) | Western University events calendar (iCal) | Workshop | TBA | attend |
 | Not listed | Jan 26 | [International Student Career Workshop Series: LinkedIn - Setting up, Utilizing and Optimizing your Profile](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-link-8095/) | Western University events calendar (iCal) | Workshop | Online | attend |
