@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-u-of-t-engineering-u-pey-co-op-last-day-for-year-2s-to-enrol-in-the-pe-88d2",
-  "last_seen": "2026-12-25T06:00:18.289218Z",
-  "last_verified": "2026-12-25T06:00:18.289218Z",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "uoft-engineering-undergrad-events",
       "url": "https://undergrad.engineering.utoronto.ca/event/pey-co-op-last-day-for-year-2s-to-enrol-in-the-pey-co-op-program/"
     }

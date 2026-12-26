@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-03-durham-college-event-student-and-career-development-coffee-chat-4b40",
-  "last_seen": "2026-12-25T06:00:18.289218Z",
-  "last_verified": "2026-12-25T06:00:18.289218Z",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
   "location": {
     "city": "Whitby",
     "country": "CA",
@@ -130,7 +130,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "durham-events",
       "url": "https://durhamcollege.ca/event/mature-student-coffee-chat-13"
     }

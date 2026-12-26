@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-cheriton-school-of-c-master-s-thesis-presentation-artificial-intellige-02a6",
-  "last_seen": "2026-12-25T06:00:18.289218Z",
-  "last_verified": "2026-12-25T06:00:18.289218Z",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
   "location": {
     "city": null,
     "country": null,
@@ -49,7 +49,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "uwaterloo-cs-events-ics",
       "url": "https://uwaterloo.ca/computer-science/events/masters-thesis-presentation-ai-ml-fermi-exploiting-relations-for-membership-inference-against-tabular-diffusion-models"
     }

@@ -177,7 +177,7 @@
       "url": "https://www.ignitionhacks.org"
     },
     {
-      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Friday, December 25, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHIVE",
+      "evidence": "Facebook Instagram X HOME NEWS FEATURES SPORTS ARTS OPINION VIDEOS Search Saturday, December 26, 2026 Facebook Instagram X Brock's Only Independent Student Newspaper One of the only worker-managed newspapers in Canada Search NEWS FEATURES SPORTS ARTS OPINION PODCAST MORE ABOUT Beginner’s Guide ARCHI",
       "key": "hackathon:mother-of-all-game-jams|hackathon:mother-of-all-game-jams",
       "reasons": [
         "no event date found with confidence (site may be JS-only or not updated)",
@@ -243,11 +243,20 @@
       "url": "https://students.senecapolytechnic.ca/spaces/14/school-of-information-technology-administration-security/wiki/view/7685/annual-hackathons"
     },
     {
-      "evidence": "Skip to content Skip to main navigation Skip to search Welcome to Brock University Information for Future students Current students International Co-op Professional and Continuing Studies Community partners Alumni and donors Academics Faculties & Departments Graduate Studies and Postdocs Teaching & ",
-      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|hackathon:spooky-game-jam-centre-for-digital-humanities",
+      "evidence": "",
+      "key": "hackathon:sheridan-adobe-design-hackathon|https://www.sheridancollege.ca/events/2026/02/hackathon|nodate|sheridan / adobe design hackathon",
       "reasons": [
-        "no event date found with confidence (site may be JS-only or not updated)",
-        "no date could be parsed with confidence"
+        "site could not be fetched: https://www.sheridancollege.ca/events/2026/02/hackathon: network error: The read operation timed out"
+      ],
+      "source_id": "hackathon:sheridan-adobe-design-hackathon",
+      "title": "Sheridan / Adobe Design Hackathon",
+      "url": "https://www.sheridancollege.ca/events/2026/02/hackathon"
+    },
+    {
+      "evidence": "",
+      "key": "hackathon:spooky-game-jam-centre-for-digital-humanities|https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/|nodate|spooky game jam (centre for digital humanities)",
+      "reasons": [
+        "site could not be fetched: https://brocku.ca/brock-news/in-focus/game-jam-a-spooktacular-success/: HTTP 403"
       ],
       "source_id": "hackathon:spooky-game-jam-centre-for-digital-humanities",
       "title": "Spooky Game Jam (Centre for Digital Humanities)",

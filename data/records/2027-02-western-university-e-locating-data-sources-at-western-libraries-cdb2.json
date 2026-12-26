@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-02-western-university-e-locating-data-sources-at-western-libraries-cdb2",
-  "last_seen": "2026-12-25T06:00:18.289218Z",
-  "last_verified": "2026-12-25T06:00:18.289218Z",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
   "location": {
     "city": null,
     "country": "CA",
@@ -50,13 +50,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "western-events-ics",
       "url": "https://www.uwo.ca/events/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "western-events-json",
       "url": "https://www.uwo.ca/events/2027/02/libraries-locating-data-sources-at-western-libraries.html"
     }

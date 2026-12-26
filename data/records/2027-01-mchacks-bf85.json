@@ -13,8 +13,8 @@
   "geo": null,
   "history": [],
   "id": "2027-01-mchacks-bf85",
-  "last_seen": "2026-12-25T06:00:18.289218Z",
-  "last_verified": "2026-12-25T06:00:18.289218Z",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
   "location": {
     "city": "Montreal",
     "country": "CA",
@@ -57,7 +57,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-25T06:00:18.289218Z",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
       "source_id": "hackathon:mchacks",
       "url": "https://mchacks.ca"
     }

@@ -1,0 +1,72 @@
+{
+  "ai_suggested": [],
+  "all_day": false,
+  "cost": {
+    "kind": "unknown",
+    "note": null
+  },
+  "eligibility": [
+    "unknown"
+  ],
+  "end": "2027-03-05T03:30:00Z",
+  "first_seen": "2026-12-26T05:53:46.305942Z",
+  "geo": {
+    "lat": 49.24966,
+    "lon": -123.11934,
+    "source": "gazetteer"
+  },
+  "history": [],
+  "id": "2027-03-careerin-tech-societ-vancouver-tech-community-connect-5f2d",
+  "last_seen": "2026-12-26T05:53:46.305942Z",
+  "last_verified": "2026-12-26T05:53:46.305942Z",
+  "location": {
+    "city": "Vancouver",
+    "country": "CA",
+    "region": "CA-BC",
+    "venue_name": "Convergence, 777 Hornby St #1500, Vancouver, BC V6Z 1S4, Canada"
+  },
+  "mode": "unknown",
+  "near_schools": [],
+  "obtained_via": [
+    "ics"
+  ],
+  "organizer": "Careerin Tech Society (Luma iCal)",
+  "registration": {
+    "route": "public_link",
+    "url": "https://luma.com/VancouverTech2027Mar4"
+  },
+  "review": null,
+  "roles": [
+    {
+      "closes": null,
+      "evidence": null,
+      "opens": null,
+      "role": "participant",
+      "status": "unknown",
+      "url": null
+    }
+  ],
+  "schools": [
+    "open_to_all"
+  ],
+  "series_id": "luma-careerin-tech-society:8e04a5752ac0",
+  "sources": [
+    {
+      "adapter": "ics",
+      "fetched_at": "2026-12-26T05:53:46.305942Z",
+      "source_id": "luma-careerin-tech-society",
+      "url": "https://luma.com/VancouverTech2027Mar4"
+    }
+  ],
+  "start": "2027-03-05T00:30:00Z",
+  "status": "scheduled",
+  "summary": "Event by Careerin Tech Society (Luma iCal) in Vancouver.",
+  "tags": [],
+  "timezone": "America/Toronto",
+  "title": "Vancouver Tech Community: Connect",
+  "travel_support": {
+    "note": null,
+    "stated": false
+  },
+  "type": "other"
+}
