@@ -18,8 +18,8 @@
   },
   "history": [],
   "id": "2027-01-queen-s-university-e-engineering-technology-fair-dd8d",
-  "last_seen": "2026-12-26T05:53:46.305942Z",
-  "last_verified": "2026-12-26T05:53:46.305942Z",
+  "last_seen": "2026-12-27T05:45:34.502348Z",
+  "last_verified": "2026-12-27T05:45:34.502348Z",
   "location": {
     "city": "Kingston",
     "country": "CA",
@@ -71,7 +71,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-26T05:53:46.305942Z",
+      "fetched_at": "2026-12-27T05:45:34.502348Z",
       "source_id": "queens-events-rss",
       "url": "https://www.queensu.ca/eventscalendar/events/engineering-technology-fair-1"
     }

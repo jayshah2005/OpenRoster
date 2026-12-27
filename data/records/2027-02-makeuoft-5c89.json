@@ -18,8 +18,8 @@
   },
   "history": [],
   "id": "2027-02-makeuoft-5c89",
-  "last_seen": "2026-12-26T05:53:46.305942Z",
-  "last_verified": "2026-12-26T05:53:46.305942Z",
+  "last_seen": "2026-12-27T05:45:34.502348Z",
+  "last_verified": "2026-12-27T05:45:34.502348Z",
   "location": {
     "city": "Toronto",
     "country": "CA",
@@ -159,7 +159,7 @@
   "sources": [
     {
       "adapter": "hackathon_site",
-      "fetched_at": "2026-12-26T05:53:46.305942Z",
+      "fetched_at": "2026-12-27T05:45:34.502348Z",
       "source_id": "hackathon:makeuoft",
       "url": "https://makeuoft.ca"
     }
