@@ -511,7 +511,7 @@
   "pipeline": {
     "approved": 106,
     "configured": 118,
-    "failing": 2,
+    "failing": 3,
     "held_for_review": 30,
     "last_run": "2026-12-27",
     "listings": 229,
@@ -576,11 +576,11 @@
       "error": null,
       "fingerprint": null,
       "healthy_streak": 2,
-      "last_nonzero": 732,
+      "last_nonzero": 734,
       "last_ok": "2026-12-27",
       "ok": true,
       "prev_fingerprint": null,
-      "raw_count": 732,
+      "raw_count": 734,
       "refused": false
     },
     "carleton-career-events-api": {
@@ -636,17 +636,17 @@
       "refused": false
     },
     "fsu-events-ics": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "count": 0,
-      "error": null,
+      "error": "https://www.fsu.ca/fsucalendar.ics: disallowed by robots.txt",
       "fingerprint": null,
-      "healthy_streak": 2,
+      "healthy_streak": 0,
       "last_nonzero": 20,
       "last_ok": "2026-12-27",
-      "ok": true,
+      "ok": false,
       "prev_fingerprint": null,
       "raw_count": 20,
-      "refused": false
+      "refused": true
     },
     "hackathon:bearhacks": {
       "consecutive_failures": 0,
@@ -1455,7 +1455,7 @@
       "refused": false
     },
     "niagara-college-events": {
-      "consecutive_failures": 148,
+      "consecutive_failures": 149,
       "count": 0,
       "error": "https://www.niagaracollege.ca/wp-json/tribe/events/v1/events?start_date=2026-12-27&per_page=50: disallowed by robots.txt",
       "fingerprint": null,
@@ -1546,7 +1546,7 @@
       "refused": false
     },
     "uoft-engineering-events": {
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "count": 2,
       "error": "ZoneInfoNotFoundError: 'No time zone found with key UTC+0'",
       "fingerprint": null,
@@ -1732,7 +1732,7 @@
       "count": 0,
       "error": null,
       "fingerprint": null,
-      "healthy_streak": 1,
+      "healthy_streak": 2,
       "last_nonzero": 24,
       "last_ok": "2026-12-27",
       "ok": true,
