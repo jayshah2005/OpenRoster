@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-221 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+222 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -217,6 +217,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Apr 3 | [Vancouver Tech Community Coffee Meetup](https://openroster-seven.vercel.app/o/2027-04-careerin-tech-societ-vancouver-tech-community-coffee-meetup-bdf9/) | Careerin Tech Society (Luma iCal) | Networking | Vancouver, BC | attend |
 | Not listed | Apr 5 | [Generative AI Community of Practice](https://openroster-seven.vercel.app/o/2027-04-western-university-e-generative-ai-community-of-practice-8392/) | Western University events (JSON) | Workshop | Online | attend |
 | Not listed | Apr 5 | [Learn how to build a great resume](https://openroster-seven.vercel.app/o/2027-04-bmo-learn-how-to-build-a-great-resume-0133/) | BMO | Workshop | Online | attend |
+| Not listed | Apr 6 | [Greater Niagara Chamber of Commerce - Business After 5pm Networking Session](https://openroster-seven.vercel.app/o/2027-04-career-education-greater-niagara-chamber-of-commerce-business-after-7519/) | Career Education | Networking | Online | attend |
 | Not listed | Apr 7 | [Webinar: Study Permit Support](https://openroster-seven.vercel.app/o/2027-04-wilfrid-laurier-univ-webinar-study-permit-support-ae2b/) | Wilfrid Laurier University events calendar (iCal) | Other | Online | attend |
 | Not listed | Apr 7 | [Meet our team](https://openroster-seven.vercel.app/o/2027-04-bmo-meet-our-team-9482/) | BMO | Info session | Online | attend |
 | Not listed | Apr 7 | [Mature Student Webinar: Newcomers to Canada](https://openroster-seven.vercel.app/o/2027-04-durham-college-event-mature-student-webinar-newcomers-to-canada-68ef/) | Durham College events calendar | Workshop | Online | attend |
