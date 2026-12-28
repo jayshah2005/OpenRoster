@@ -2,7 +2,7 @@
 
 Hackathons, info sessions, talks, career fairs, workshops, competitions and early-career programs for CS students, soonest deadline first. Filter, subscribe to a calendar, or see details at https://openroster-seven.vercel.app.
 
-222 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
+223 listed. This file updates every 6 hours. Something missing? [Add it](../../issues/new?template=submit-opportunity.yml).
 
 | Apply by | Starts | Opportunity | Organizer | Type | Where | Ways to take part |
 |---|---|---|---|---|---|---|
@@ -130,6 +130,7 @@ Hackathons, info sessions, talks, career fairs, workshops, competitions and earl
 | Not listed | Jan 28 | [Virtual Lunch & Learn: What They Don't Teach You in HR: The Judgement Gap. Why Being Human Matters More Than Ever in an Age of AI.](https://openroster-seven.vercel.app/o/2027-01-brock-university-alu-virtual-lunch-learn-what-they-don-t-teach-you-in-3016/) | Brock University Alumni Relations | Workshop | Online | attend |
 | Not listed | Jan 28 | [BMO: Kickstart Your Career](https://openroster-seven.vercel.app/o/2027-01-career-education-bmo-kickstart-your-career-1ca5/) | Career Education | Info session | St. Catharines, ON | attend |
 | Not listed | Jan 28 | [Sex, Disability & Chronic Pain Webinar](https://openroster-seven.vercel.app/o/2027-01-western-university-e-sex-disability-chronic-pain-webinar-3bb6/) | Western University events calendar (iCal) | Workshop | Online | attend |
+| Not listed | Jan 28 | [From Discovery to Impact: Commercializing Your Research (Chemical Engineering)](https://openroster-seven.vercel.app/o/2027-01-queen-s-university-e-from-discovery-to-impact-commercializing-your-res-6144/) | Queen's University events calendar (RSS) | Other | Kingston, ON | attend |
 | Not listed | Jan 28 | [Design & Build Career Expo](https://openroster-seven.vercel.app/o/2027-01-carleton-career-serv-design-build-career-expo-e8a7/) | Carleton Career Services events (WordPress REST) | Career fair | Ottawa, ON | attend |
 | Not listed | Jan 28 | [International Student Career Week Series: Getting Canadian Experience & Employer Expectations](https://openroster-seven.vercel.app/o/2027-01-university-of-guelph-workshop-how-to-prepare-for-a-job-fair-9470/) | University of Guelph GryphLife (CampusGroups) public iCal | Info session | TBA | attend |
 | Not listed | Jan 28 | [International Student Career Workshop Series: Interviewing Excellence](https://openroster-seven.vercel.app/o/2027-01-western-university-e-international-student-career-workshop-series-inte-2281/) | Western University events calendar (iCal) | Workshop | Online | attend |
