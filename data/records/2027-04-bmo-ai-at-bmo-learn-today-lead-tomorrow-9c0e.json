@@ -14,8 +14,8 @@
   "geo": null,
   "history": [],
   "id": "2027-04-bmo-ai-at-bmo-learn-today-lead-tomorrow-9c0e",
-  "last_seen": "2026-12-28T06:33:41.830529Z",
-  "last_verified": "2026-12-28T06:33:41.830529Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": null,
     "country": null,
@@ -50,7 +50,7 @@
   "sources": [
     {
       "adapter": "html",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "bmo-virtual-workshops",
       "url": "https://jobs.bmo.com/ca/en/event/6afb73a98d59321a470e119d/AI-at-BMO-Learn-Today-Lead-Tomorrow"
     }

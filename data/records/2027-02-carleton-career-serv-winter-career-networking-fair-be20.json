@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-02-carleton-career-serv-winter-career-networking-fair-be20",
-  "last_seen": "2026-12-28T06:33:41.830529Z",
-  "last_verified": "2026-12-28T06:33:41.830529Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": "Ottawa",
     "country": "CA",
@@ -70,19 +70,19 @@
   "sources": [
     {
       "adapter": "api",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "carleton-career-events-api",
       "url": "https://carleton.ca/career/event/winter-career-networking-fair/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "carleton-events-api",
       "url": "https://events.carleton.ca/event/winter-career-networking-fair/"
     },
     {
       "adapter": "api",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "carleton-scs-events-api",
       "url": "https://carleton.ca/scs/event/winter-career-networking-fair/"
     }

@@ -407,11 +407,23 @@
       "field": "start",
       "new": "2027-02-24T12:00:00-05:00",
       "old": "2027-02-24T19:00:00-05:00"
+    },
+    {
+      "at": "2026-12-29T07:07:44.900844Z",
+      "field": "start",
+      "new": "2027-02-24T19:00:00-05:00",
+      "old": "2027-02-24T12:00:00-05:00"
+    },
+    {
+      "at": "2026-12-29T07:07:44.900844Z",
+      "field": "start",
+      "new": "2027-02-24T12:00:00-05:00",
+      "old": "2027-02-24T19:00:00-05:00"
     }
   ],
   "id": "2027-02-wilfrid-laurier-univ-lazaridis-msc-in-management-analytics-information-8c81",
-  "last_seen": "2026-12-28T06:33:41.830529Z",
-  "last_verified": "2026-12-28T06:33:41.830529Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": null,
     "country": null,
@@ -446,7 +458,7 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "laurier-events-ics",
       "url": "https://events.wlu.ca/index.html"
     }

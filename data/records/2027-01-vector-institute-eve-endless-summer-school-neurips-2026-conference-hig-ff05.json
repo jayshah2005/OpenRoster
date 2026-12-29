@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-vector-institute-eve-endless-summer-school-neurips-2026-conference-hig-ff05",
-  "last_seen": "2026-12-28T06:33:41.830529Z",
-  "last_verified": "2026-12-28T06:33:41.830529Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": "Sydney",
     "country": "CA",
@@ -53,7 +53,7 @@
   "sources": [
     {
       "adapter": "tribe",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "vector-institute-events",
       "url": "https://vectorinstitute.ai/event/endless-summer-school-neurips-2026-conference-highlights/"
     }

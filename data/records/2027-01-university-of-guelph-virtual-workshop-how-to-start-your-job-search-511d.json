@@ -185,11 +185,23 @@
       "field": "start",
       "new": "2027-01-27T22:00:00+00:00",
       "old": "2027-01-27T15:30:00+00:00"
+    },
+    {
+      "at": "2026-12-29T07:07:44.900844Z",
+      "field": "start",
+      "new": "2027-01-27T15:30:00+00:00",
+      "old": "2027-01-27T22:00:00+00:00"
+    },
+    {
+      "at": "2026-12-29T07:07:44.900844Z",
+      "field": "start",
+      "new": "2027-01-27T22:00:00+00:00",
+      "old": "2027-01-27T15:30:00+00:00"
     }
   ],
   "id": "2027-01-university-of-guelph-virtual-workshop-how-to-start-your-job-search-511d",
-  "last_seen": "2026-12-28T06:33:41.830529Z",
-  "last_verified": "2026-12-28T06:33:41.830529Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": null,
     "country": null,
@@ -224,13 +236,13 @@
   "sources": [
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382271"
     },
     {
       "adapter": "ics",
-      "fetched_at": "2026-12-28T06:33:41.830529Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "uoguelph-gryphlife-campusgroups-ics",
       "url": "https://uoguelph.campusgroups.com/rsvp?id=382389"
     }

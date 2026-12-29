@@ -17,8 +17,8 @@
   },
   "history": [],
   "id": "2027-01-queen-s-university-e-from-discovery-to-impact-commercializing-your-res-6144",
-  "last_seen": "2026-12-28T22:28:38.453945Z",
-  "last_verified": "2026-12-28T22:28:38.453945Z",
+  "last_seen": "2026-12-29T07:07:44.900844Z",
+  "last_verified": "2026-12-29T07:07:44.900844Z",
   "location": {
     "city": "Kingston",
     "country": "CA",
@@ -70,7 +70,7 @@
   "sources": [
     {
       "adapter": "rss",
-      "fetched_at": "2026-12-28T22:28:38.453945Z",
+      "fetched_at": "2026-12-29T07:07:44.900844Z",
       "source_id": "queens-events-rss",
       "url": "https://www.queensu.ca/eventscalendar/events/discovery-impact-commercializing-your-research-chemical-engineering"
     }
