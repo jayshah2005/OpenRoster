@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-30T17:17:09.257133+00:00",
-  "dated_items_in_html": 25,
+  "checked": "2026-12-31T17:30:15.894632+00:00",
+  "dated_items_in_html": 23,
   "feeds": [],
   "http_status": 200,
   "jsonld_events": 0,
@@ -12,10 +12,10 @@
   ],
   "robots": "allowed",
   "sitemaps": [
-    "https://jobs.bmo.com/global/en/sitemap_index.xml",
-    "https://jobs.bmo.com/us/en/sitemap.xml",
+    "https://jobs.bmo.com/ca/en/sitemap_index.xml",
     "https://jobs.bmo.com/ca/fr/sitemap_index.xml",
-    "https://jobs.bmo.com/ca/en/sitemap_index.xml"
+    "https://jobs.bmo.com/us/en/sitemap.xml",
+    "https://jobs.bmo.com/global/en/sitemap_index.xml"
   ],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
