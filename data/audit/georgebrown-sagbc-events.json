@@ -1,21 +1,43 @@
 {
-  "checked": "2027-01-01T17:43:32.978025+00:00",
+  "checked": "2027-01-02T16:35:19.024532+00:00",
   "dated_items_in_html": 0,
   "feeds": [],
-  "http_status": 200,
+  "http_status": 404,
   "jsonld_events": 0,
   "known_verdict": null,
   "login_wall": false,
-  "platform": "html_no_dates",
+  "platform": "unknown",
   "reasons": [
-    "no terms-of-use link found on the page"
+    "page could not be fetched: https://studentassociation.ca/events: HTTP 404"
   ],
   "robots": "allowed",
-  "sitemaps": [],
+  "sitemaps": [
+    "https://www.studentassociation.ca/sitemap.xml",
+    "https://www.studentassociation.ca/sitemap327.xml",
+    "https://www.studentassociation.ca/sitemap478.xml",
+    "https://www.studentassociation.ca/sitemap238.xml",
+    "https://www.studentassociation.ca/sitemap857.xml",
+    "https://www.studentassociation.ca/sitemap560.xml",
+    "https://www.studentassociation.ca/sitemap790.xml",
+    "https://www.studentassociation.ca/sitemap439.xml",
+    "https://www.studentassociation.ca/sitemap569.xml",
+    "https://www.studentassociation.ca/sitemap583.xml",
+    "https://www.studentassociation.ca/sitemap312.xml",
+    "https://www.studentassociation.ca/sitemap303.xml",
+    "https://www.studentassociation.ca/sitemap711.xml",
+    "https://www.studentassociation.ca/sitemap313.xml",
+    "https://www.studentassociation.ca/sitemap846.xml",
+    "https://www.studentassociation.ca/sitemap666.xml",
+    "https://www.studentassociation.ca/sitemap765.xml",
+    "https://www.studentassociation.ca/sitemap464.xml",
+    "https://www.studentassociation.ca/sitemap244.xml",
+    "https://www.studentassociation.ca/sitemap428.xml",
+    "https://www.studentassociation.ca/sitemap588.xml"
+  ],
   "terms_forbid_automated": null,
   "terms_forbid_republish": null,
   "terms_quotes": [],
   "terms_url": null,
   "url": "https://studentassociation.ca/events",
-  "verdict": "allowed"
+  "verdict": "unknown"
 }
